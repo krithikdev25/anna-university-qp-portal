@@ -40,3 +40,4 @@ To really send, create backend/.env:
     QP_SMTP_PASSWORD=app-password
     QP_PUBLIC_URL=http://<address people open the portal at>
 Invite links use QP_PUBLIC_URL, so set it to the address external staff can reach.
+# anna-university-qp-portal
