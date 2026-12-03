@@ -1,0 +1,1079 @@
+role,name,college,department,designation,email,password
+HOD,Dr. Aravind Subramaniam,SRM Valliammai Engineering College,Agricultural Engineering,Professor & Head,hod.agri@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Balaji Gopalan,SRM Valliammai Engineering College,Agricultural Engineering,Professor,balaji.gopalan.agri@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Chitra Venkataraman,SRM Valliammai Engineering College,Agricultural Engineering,Associate Professor,chitra.venkataraman.agri@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Deepika Tamilarasan,SRM Valliammai Engineering College,Agricultural Engineering,Associate Professor,deepika.tamilarasan.agri@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Ezhilarasi Vairamuthu,SRM Valliammai Engineering College,Agricultural Engineering,Assistant Professor,ezhilarasi.vairamuthu.agri@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Ganesh Jayaprakash,SRM Valliammai Engineering College,Agricultural Engineering,Assistant Professor,ganesh.jayaprakash.agri@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Harikrishnan Krishnan,SRM Valliammai Engineering College,Agricultural Engineering,Assistant Professor,harikrishnan.krishnan.agri@srmvec.ac.in,Demo@Pass1234
+HOD,Dr. Indira Subramaniam,SRM Valliammai Engineering College,Artificial Intelligence and Data Science,Professor & Head,hod.aids@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Janakiraman Gopalan,SRM Valliammai Engineering College,Artificial Intelligence and Data Science,Professor,janakiraman.gopalan.aids@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Karthik Venkataraman,SRM Valliammai Engineering College,Artificial Intelligence and Data Science,Associate Professor,karthik.venkataraman.aids@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Lavanya Tamilarasan,SRM Valliammai Engineering College,Artificial Intelligence and Data Science,Associate Professor,lavanya.tamilarasan.aids@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Malathi Vairamuthu,SRM Valliammai Engineering College,Artificial Intelligence and Data Science,Assistant Professor,malathi.vairamuthu.aids@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Nandhini Jayaprakash,SRM Valliammai Engineering College,Artificial Intelligence and Data Science,Assistant Professor,nandhini.jayaprakash.aids@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Padma Krishnan,SRM Valliammai Engineering College,Artificial Intelligence and Data Science,Assistant Professor,padma.krishnan.aids@srmvec.ac.in,Demo@Pass1234
+HOD,Dr. Rajeshwari Subramaniam,SRM Valliammai Engineering College,Civil Engineering,Professor & Head,hod.civil@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Senthil Gopalan,SRM Valliammai Engineering College,Civil Engineering,Professor,senthil.gopalan.civil@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Thirunavukkarasu Venkataraman,SRM Valliammai Engineering College,Civil Engineering,Associate Professor,thirunavukkarasu.venkataraman.civil@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Usharani Tamilarasan,SRM Valliammai Engineering College,Civil Engineering,Associate Professor,usharani.tamilarasan.civil@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Venkatesan Vairamuthu,SRM Valliammai Engineering College,Civil Engineering,Assistant Professor,venkatesan.vairamuthu.civil@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Vidya Jayaprakash,SRM Valliammai Engineering College,Civil Engineering,Assistant Professor,vidya.jayaprakash.civil@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Anitha Krishnan,SRM Valliammai Engineering College,Civil Engineering,Assistant Professor,anitha.krishnan.civil@srmvec.ac.in,Demo@Pass1234
+HOD,Dr. Divya Subramaniam,SRM Valliammai Engineering College,Computer Science and Engineering,Professor & Head,hod.cse@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Nithya Gopalan,SRM Valliammai Engineering College,Computer Science and Engineering,Professor,nithya.gopalan.cse@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Suresh Venkataraman,SRM Valliammai Engineering College,Computer Science and Engineering,Associate Professor,suresh.venkataraman.cse@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Swathi Tamilarasan,SRM Valliammai Engineering College,Computer Science and Engineering,Associate Professor,swathi.tamilarasan.cse@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Vignesh Vairamuthu,SRM Valliammai Engineering College,Computer Science and Engineering,Assistant Professor,vignesh.vairamuthu.cse@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Manikandan Jayaprakash,SRM Valliammai Engineering College,Computer Science and Engineering,Assistant Professor,manikandan.jayaprakash.cse@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Pushpalatha Krishnan,SRM Valliammai Engineering College,Computer Science and Engineering,Assistant Professor,pushpalatha.krishnan.cse@srmvec.ac.in,Demo@Pass1234
+HOD,Dr. Chinnadurai Subramaniam,SRM Valliammai Engineering College,Cyber Security,Professor & Head,hod.cys@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Kamalakannan Gopalan,SRM Valliammai Engineering College,Cyber Security,Professor,kamalakannan.gopalan.cys@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Nithyasri Venkataraman,SRM Valliammai Engineering College,Cyber Security,Associate Professor,nithyasri.venkataraman.cys@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Karthikeyan Tamilarasan,SRM Valliammai Engineering College,Cyber Security,Associate Professor,karthikeyan.tamilarasan.cys@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Meenakshi Vairamuthu,SRM Valliammai Engineering College,Cyber Security,Assistant Professor,meenakshi.vairamuthu.cys@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Pradeep Jayaprakash,SRM Valliammai Engineering College,Cyber Security,Assistant Professor,pradeep.jayaprakash.cys@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Kavitha Krishnan,SRM Valliammai Engineering College,Cyber Security,Assistant Professor,kavitha.krishnan.cys@srmvec.ac.in,Demo@Pass1234
+HOD,Dr. Revathi Subramaniam,SRM Valliammai Engineering College,Electrical and Electronics Engineering,Professor & Head,hod.eee@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Saravanan Gopalan,SRM Valliammai Engineering College,Electrical and Electronics Engineering,Professor,saravanan.gopalan.eee@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Senthilkumar Venkataraman,SRM Valliammai Engineering College,Electrical and Electronics Engineering,Associate Professor,senthilkumar.venkataraman.eee@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Priya Tamilarasan,SRM Valliammai Engineering College,Electrical and Electronics Engineering,Associate Professor,priya.tamilarasan.eee@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Murugan Vairamuthu,SRM Valliammai Engineering College,Electrical and Electronics Engineering,Assistant Professor,murugan.vairamuthu.eee@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Sivakumar Jayaprakash,SRM Valliammai Engineering College,Electrical and Electronics Engineering,Assistant Professor,sivakumar.jayaprakash.eee@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Deepa Krishnan,SRM Valliammai Engineering College,Electrical and Electronics Engineering,Assistant Professor,deepa.krishnan.eee@srmvec.ac.in,Demo@Pass1234
+HOD,Dr. Uma Subramaniam,SRM Valliammai Engineering College,Electronics and Communication Engineering,Professor & Head,hod.ece@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Thangaraj Gopalan,SRM Valliammai Engineering College,Electronics and Communication Engineering,Professor,thangaraj.gopalan.ece@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Jayaprakash Venkataraman,SRM Valliammai Engineering College,Electronics and Communication Engineering,Associate Professor,jayaprakash.venkataraman.ece@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Subashini Tamilarasan,SRM Valliammai Engineering College,Electronics and Communication Engineering,Associate Professor,subashini.tamilarasan.ece@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Ramesh Vairamuthu,SRM Valliammai Engineering College,Electronics and Communication Engineering,Assistant Professor,ramesh.vairamuthu.ece@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Sundar Jayaprakash,SRM Valliammai Engineering College,Electronics and Communication Engineering,Assistant Professor,sundar.jayaprakash.ece@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Lakshmi Krishnan,SRM Valliammai Engineering College,Electronics and Communication Engineering,Assistant Professor,lakshmi.krishnan.ece@srmvec.ac.in,Demo@Pass1234
+HOD,Dr. Narayanan Subramaniam,SRM Valliammai Engineering College,Electronics and Instrumentation Engineering,Professor & Head,hod.eie@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Subramanian Gopalan,SRM Valliammai Engineering College,Electronics and Instrumentation Engineering,Professor,subramanian.gopalan.eie@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Krishnamoorthy Venkataraman,SRM Valliammai Engineering College,Electronics and Instrumentation Engineering,Associate Professor,krishnamoorthy.venkataraman.eie@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Chandrasekaran Tamilarasan,SRM Valliammai Engineering College,Electronics and Instrumentation Engineering,Associate Professor,chandrasekaran.tamilarasan.eie@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Anand Vairamuthu,SRM Valliammai Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,anand.vairamuthu.eie@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Bharathi Jayaprakash,SRM Valliammai Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,bharathi.jayaprakash.eie@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Dinesh Krishnan,SRM Valliammai Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,dinesh.krishnan.eie@srmvec.ac.in,Demo@Pass1234
+HOD,Dr. Gayathri Subramaniam,SRM Valliammai Engineering College,Information Technology,Professor & Head,hod.it@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Hemalatha Gopalan,SRM Valliammai Engineering College,Information Technology,Professor,hemalatha.gopalan.it@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Jagadish Venkataraman,SRM Valliammai Engineering College,Information Technology,Associate Professor,jagadish.venkataraman.it@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Kalpana Tamilarasan,SRM Valliammai Engineering College,Information Technology,Associate Professor,kalpana.tamilarasan.it@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Logesh Vairamuthu,SRM Valliammai Engineering College,Information Technology,Assistant Professor,logesh.vairamuthu.it@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Mohan Jayaprakash,SRM Valliammai Engineering College,Information Technology,Assistant Professor,mohan.jayaprakash.it@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Nirmala Krishnan,SRM Valliammai Engineering College,Information Technology,Assistant Professor,nirmala.krishnan.it@srmvec.ac.in,Demo@Pass1234
+HOD,Dr. Prakash Subramaniam,SRM Valliammai Engineering College,Mechanical Engineering,Professor & Head,hod.mech@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Radhika Gopalan,SRM Valliammai Engineering College,Mechanical Engineering,Professor,radhika.gopalan.mech@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Sathish Venkataraman,SRM Valliammai Engineering College,Mechanical Engineering,Associate Professor,sathish.venkataraman.mech@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Tamilselvi Tamilarasan,SRM Valliammai Engineering College,Mechanical Engineering,Associate Professor,tamilselvi.tamilarasan.mech@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Vasanth Vairamuthu,SRM Valliammai Engineering College,Mechanical Engineering,Assistant Professor,vasanth.vairamuthu.mech@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Yamuna Jayaprakash,SRM Valliammai Engineering College,Mechanical Engineering,Assistant Professor,yamuna.jayaprakash.mech@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Aravind Raghavan,SRM Valliammai Engineering College,Mechanical Engineering,Assistant Professor,aravind.raghavan.mech@srmvec.ac.in,Demo@Pass1234
+HOD,Dr. Balaji Natarajan,SRM Valliammai Engineering College,Medical Electronics,Professor & Head,hod.mede@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Chitra Nair,SRM Valliammai Engineering College,Medical Electronics,Professor,chitra.nair.mede@srmvec.ac.in,Demo@Pass1234
+STAFF,Dr. Deepika Vijayakumar,SRM Valliammai Engineering College,Medical Electronics,Associate Professor,deepika.vijayakumar.mede@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Ezhilarasi Pillai,SRM Valliammai Engineering College,Medical Electronics,Associate Professor,ezhilarasi.pillai.mede@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Ganesh Palanikumar,SRM Valliammai Engineering College,Medical Electronics,Assistant Professor,ganesh.palanikumar.mede@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Harikrishnan Selvam,SRM Valliammai Engineering College,Medical Electronics,Assistant Professor,harikrishnan.selvam.mede@srmvec.ac.in,Demo@Pass1234
+STAFF,Prof. Indira Raghavan,SRM Valliammai Engineering College,Medical Electronics,Assistant Professor,indira.raghavan.mede@srmvec.ac.in,Demo@Pass1234
+HOD,Dr. Janakiraman Natarajan,Panimalar Engineering College,Agricultural Engineering,Professor & Head,hod.agri@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Karthik Nair,Panimalar Engineering College,Agricultural Engineering,Professor,karthik.nair.agri@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Lavanya Vijayakumar,Panimalar Engineering College,Agricultural Engineering,Associate Professor,lavanya.vijayakumar.agri@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Malathi Pillai,Panimalar Engineering College,Agricultural Engineering,Associate Professor,malathi.pillai.agri@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Nandhini Palanikumar,Panimalar Engineering College,Agricultural Engineering,Assistant Professor,nandhini.palanikumar.agri@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Padma Selvam,Panimalar Engineering College,Agricultural Engineering,Assistant Professor,padma.selvam.agri@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Rajeshwari Raghavan,Panimalar Engineering College,Agricultural Engineering,Assistant Professor,rajeshwari.raghavan.agri@panimalar.ac.in,Demo@Pass1234
+HOD,Dr. Senthil Natarajan,Panimalar Engineering College,Artificial Intelligence and Data Science,Professor & Head,hod.aids@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Thirunavukkarasu Nair,Panimalar Engineering College,Artificial Intelligence and Data Science,Professor,thirunavukkarasu.nair.aids@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Usharani Vijayakumar,Panimalar Engineering College,Artificial Intelligence and Data Science,Associate Professor,usharani.vijayakumar.aids@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Venkatesan Pillai,Panimalar Engineering College,Artificial Intelligence and Data Science,Associate Professor,venkatesan.pillai.aids@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Vidya Palanikumar,Panimalar Engineering College,Artificial Intelligence and Data Science,Assistant Professor,vidya.palanikumar.aids@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Anitha Selvam,Panimalar Engineering College,Artificial Intelligence and Data Science,Assistant Professor,anitha.selvam.aids@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Divya Raghavan,Panimalar Engineering College,Artificial Intelligence and Data Science,Assistant Professor,divya.raghavan.aids@panimalar.ac.in,Demo@Pass1234
+HOD,Dr. Nithya Natarajan,Panimalar Engineering College,Civil Engineering,Professor & Head,hod.civil@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Suresh Nair,Panimalar Engineering College,Civil Engineering,Professor,suresh.nair.civil@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Swathi Vijayakumar,Panimalar Engineering College,Civil Engineering,Associate Professor,swathi.vijayakumar.civil@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Vignesh Pillai,Panimalar Engineering College,Civil Engineering,Associate Professor,vignesh.pillai.civil@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Manikandan Palanikumar,Panimalar Engineering College,Civil Engineering,Assistant Professor,manikandan.palanikumar.civil@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Pushpalatha Selvam,Panimalar Engineering College,Civil Engineering,Assistant Professor,pushpalatha.selvam.civil@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Chinnadurai Raghavan,Panimalar Engineering College,Civil Engineering,Assistant Professor,chinnadurai.raghavan.civil@panimalar.ac.in,Demo@Pass1234
+HOD,Dr. Kamalakannan Natarajan,Panimalar Engineering College,Computer Science and Engineering,Professor & Head,hod.cse@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Nithyasri Nair,Panimalar Engineering College,Computer Science and Engineering,Professor,nithyasri.nair.cse@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Karthikeyan Vijayakumar,Panimalar Engineering College,Computer Science and Engineering,Associate Professor,karthikeyan.vijayakumar.cse@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Meenakshi Pillai,Panimalar Engineering College,Computer Science and Engineering,Associate Professor,meenakshi.pillai.cse@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Pradeep Palanikumar,Panimalar Engineering College,Computer Science and Engineering,Assistant Professor,pradeep.palanikumar.cse@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Kavitha Selvam,Panimalar Engineering College,Computer Science and Engineering,Assistant Professor,kavitha.selvam.cse@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Revathi Raghavan,Panimalar Engineering College,Computer Science and Engineering,Assistant Professor,revathi.raghavan.cse@panimalar.ac.in,Demo@Pass1234
+HOD,Dr. Saravanan Natarajan,Panimalar Engineering College,Cyber Security,Professor & Head,hod.cys@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Senthilkumar Nair,Panimalar Engineering College,Cyber Security,Professor,senthilkumar.nair.cys@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Priya Vijayakumar,Panimalar Engineering College,Cyber Security,Associate Professor,priya.vijayakumar.cys@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Murugan Pillai,Panimalar Engineering College,Cyber Security,Associate Professor,murugan.pillai.cys@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Sivakumar Palanikumar,Panimalar Engineering College,Cyber Security,Assistant Professor,sivakumar.palanikumar.cys@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Deepa Selvam,Panimalar Engineering College,Cyber Security,Assistant Professor,deepa.selvam.cys@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Uma Raghavan,Panimalar Engineering College,Cyber Security,Assistant Professor,uma.raghavan.cys@panimalar.ac.in,Demo@Pass1234
+HOD,Dr. Thangaraj Natarajan,Panimalar Engineering College,Electrical and Electronics Engineering,Professor & Head,hod.eee@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Jayaprakash Nair,Panimalar Engineering College,Electrical and Electronics Engineering,Professor,jayaprakash.nair.eee@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Subashini Vijayakumar,Panimalar Engineering College,Electrical and Electronics Engineering,Associate Professor,subashini.vijayakumar.eee@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Ramesh Pillai,Panimalar Engineering College,Electrical and Electronics Engineering,Associate Professor,ramesh.pillai.eee@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Sundar Palanikumar,Panimalar Engineering College,Electrical and Electronics Engineering,Assistant Professor,sundar.palanikumar.eee@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Lakshmi Selvam,Panimalar Engineering College,Electrical and Electronics Engineering,Assistant Professor,lakshmi.selvam.eee@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Narayanan Raghavan,Panimalar Engineering College,Electrical and Electronics Engineering,Assistant Professor,narayanan.raghavan.eee@panimalar.ac.in,Demo@Pass1234
+HOD,Dr. Subramanian Natarajan,Panimalar Engineering College,Electronics and Communication Engineering,Professor & Head,hod.ece@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Krishnamoorthy Nair,Panimalar Engineering College,Electronics and Communication Engineering,Professor,krishnamoorthy.nair.ece@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Chandrasekaran Vijayakumar,Panimalar Engineering College,Electronics and Communication Engineering,Associate Professor,chandrasekaran.vijayakumar.ece@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Anand Pillai,Panimalar Engineering College,Electronics and Communication Engineering,Associate Professor,anand.pillai.ece@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Bharathi Palanikumar,Panimalar Engineering College,Electronics and Communication Engineering,Assistant Professor,bharathi.palanikumar.ece@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Dinesh Selvam,Panimalar Engineering College,Electronics and Communication Engineering,Assistant Professor,dinesh.selvam.ece@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Gayathri Raghavan,Panimalar Engineering College,Electronics and Communication Engineering,Assistant Professor,gayathri.raghavan.ece@panimalar.ac.in,Demo@Pass1234
+HOD,Dr. Hemalatha Natarajan,Panimalar Engineering College,Electronics and Instrumentation Engineering,Professor & Head,hod.eie@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Jagadish Nair,Panimalar Engineering College,Electronics and Instrumentation Engineering,Professor,jagadish.nair.eie@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Kalpana Vijayakumar,Panimalar Engineering College,Electronics and Instrumentation Engineering,Associate Professor,kalpana.vijayakumar.eie@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Logesh Pillai,Panimalar Engineering College,Electronics and Instrumentation Engineering,Associate Professor,logesh.pillai.eie@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Mohan Palanikumar,Panimalar Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,mohan.palanikumar.eie@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Nirmala Selvam,Panimalar Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,nirmala.selvam.eie@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Prakash Raghavan,Panimalar Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,prakash.raghavan.eie@panimalar.ac.in,Demo@Pass1234
+HOD,Dr. Radhika Natarajan,Panimalar Engineering College,Information Technology,Professor & Head,hod.it@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Sathish Nair,Panimalar Engineering College,Information Technology,Professor,sathish.nair.it@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Tamilselvi Vijayakumar,Panimalar Engineering College,Information Technology,Associate Professor,tamilselvi.vijayakumar.it@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Vasanth Pillai,Panimalar Engineering College,Information Technology,Associate Professor,vasanth.pillai.it@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Yamuna Palanikumar,Panimalar Engineering College,Information Technology,Assistant Professor,yamuna.palanikumar.it@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Aravind Shankar,Panimalar Engineering College,Information Technology,Assistant Professor,aravind.shankar.it@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Balaji Venkatesh,Panimalar Engineering College,Information Technology,Assistant Professor,balaji.venkatesh.it@panimalar.ac.in,Demo@Pass1234
+HOD,Dr. Chitra Rajan,Panimalar Engineering College,Mechanical Engineering,Professor & Head,hod.mech@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Deepika Ravichandran,Panimalar Engineering College,Mechanical Engineering,Professor,deepika.ravichandran.mech@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Ezhilarasi Chandrasekaran,Panimalar Engineering College,Mechanical Engineering,Associate Professor,ezhilarasi.chandrasekaran.mech@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Ganesh Kumar,Panimalar Engineering College,Mechanical Engineering,Associate Professor,ganesh.kumar.mech@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Harikrishnan Aravind,Panimalar Engineering College,Mechanical Engineering,Assistant Professor,harikrishnan.aravind.mech@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Indira Shankar,Panimalar Engineering College,Mechanical Engineering,Assistant Professor,indira.shankar.mech@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Janakiraman Venkatesh,Panimalar Engineering College,Mechanical Engineering,Assistant Professor,janakiraman.venkatesh.mech@panimalar.ac.in,Demo@Pass1234
+HOD,Dr. Karthik Rajan,Panimalar Engineering College,Medical Electronics,Professor & Head,hod.mede@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Lavanya Ravichandran,Panimalar Engineering College,Medical Electronics,Professor,lavanya.ravichandran.mede@panimalar.ac.in,Demo@Pass1234
+STAFF,Dr. Malathi Chandrasekaran,Panimalar Engineering College,Medical Electronics,Associate Professor,malathi.chandrasekaran.mede@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Nandhini Kumar,Panimalar Engineering College,Medical Electronics,Associate Professor,nandhini.kumar.mede@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Padma Aravind,Panimalar Engineering College,Medical Electronics,Assistant Professor,padma.aravind.mede@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Rajeshwari Shankar,Panimalar Engineering College,Medical Electronics,Assistant Professor,rajeshwari.shankar.mede@panimalar.ac.in,Demo@Pass1234
+STAFF,Prof. Senthil Venkatesh,Panimalar Engineering College,Medical Electronics,Assistant Professor,senthil.venkatesh.mede@panimalar.ac.in,Demo@Pass1234
+HOD,Dr. Thirunavukkarasu Rajan,Saveetha Engineering College,Agricultural Engineering,Professor & Head,hod.agri@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Usharani Ravichandran,Saveetha Engineering College,Agricultural Engineering,Professor,usharani.ravichandran.agri@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Venkatesan Chandrasekaran,Saveetha Engineering College,Agricultural Engineering,Associate Professor,venkatesan.chandrasekaran.agri@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Vidya Kumar,Saveetha Engineering College,Agricultural Engineering,Associate Professor,vidya.kumar.agri@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Anitha Aravind,Saveetha Engineering College,Agricultural Engineering,Assistant Professor,anitha.aravind.agri@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Divya Shankar,Saveetha Engineering College,Agricultural Engineering,Assistant Professor,divya.shankar.agri@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Nithya Venkatesh,Saveetha Engineering College,Agricultural Engineering,Assistant Professor,nithya.venkatesh.agri@saveetha.ac.in,Demo@Pass1234
+HOD,Dr. Suresh Rajan,Saveetha Engineering College,Artificial Intelligence and Data Science,Professor & Head,hod.aids@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Swathi Ravichandran,Saveetha Engineering College,Artificial Intelligence and Data Science,Professor,swathi.ravichandran.aids@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Vignesh Chandrasekaran,Saveetha Engineering College,Artificial Intelligence and Data Science,Associate Professor,vignesh.chandrasekaran.aids@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Manikandan Kumar,Saveetha Engineering College,Artificial Intelligence and Data Science,Associate Professor,manikandan.kumar.aids@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Pushpalatha Aravind,Saveetha Engineering College,Artificial Intelligence and Data Science,Assistant Professor,pushpalatha.aravind.aids@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Chinnadurai Shankar,Saveetha Engineering College,Artificial Intelligence and Data Science,Assistant Professor,chinnadurai.shankar.aids@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Kamalakannan Venkatesh,Saveetha Engineering College,Artificial Intelligence and Data Science,Assistant Professor,kamalakannan.venkatesh.aids@saveetha.ac.in,Demo@Pass1234
+HOD,Dr. Nithyasri Rajan,Saveetha Engineering College,Civil Engineering,Professor & Head,hod.civil@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Karthikeyan Ravichandran,Saveetha Engineering College,Civil Engineering,Professor,karthikeyan.ravichandran.civil@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Meenakshi Chandrasekaran,Saveetha Engineering College,Civil Engineering,Associate Professor,meenakshi.chandrasekaran.civil@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Pradeep Kumar,Saveetha Engineering College,Civil Engineering,Associate Professor,pradeep.kumar.civil@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Kavitha Aravind,Saveetha Engineering College,Civil Engineering,Assistant Professor,kavitha.aravind.civil@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Revathi Shankar,Saveetha Engineering College,Civil Engineering,Assistant Professor,revathi.shankar.civil@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Saravanan Venkatesh,Saveetha Engineering College,Civil Engineering,Assistant Professor,saravanan.venkatesh.civil@saveetha.ac.in,Demo@Pass1234
+HOD,Dr. Senthilkumar Rajan,Saveetha Engineering College,Computer Science and Engineering,Professor & Head,hod.cse@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Priya Ravichandran,Saveetha Engineering College,Computer Science and Engineering,Professor,priya.ravichandran.cse@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Murugan Chandrasekaran,Saveetha Engineering College,Computer Science and Engineering,Associate Professor,murugan.chandrasekaran.cse@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Sivakumar Kumar,Saveetha Engineering College,Computer Science and Engineering,Associate Professor,sivakumar.kumar.cse@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Deepa Aravind,Saveetha Engineering College,Computer Science and Engineering,Assistant Professor,deepa.aravind.cse@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Uma Shankar,Saveetha Engineering College,Computer Science and Engineering,Assistant Professor,uma.shankar.cse@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Thangaraj Venkatesh,Saveetha Engineering College,Computer Science and Engineering,Assistant Professor,thangaraj.venkatesh.cse@saveetha.ac.in,Demo@Pass1234
+HOD,Dr. Jayaprakash Rajan,Saveetha Engineering College,Cyber Security,Professor & Head,hod.cys@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Subashini Ravichandran,Saveetha Engineering College,Cyber Security,Professor,subashini.ravichandran.cys@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Ramesh Chandrasekaran,Saveetha Engineering College,Cyber Security,Associate Professor,ramesh.chandrasekaran.cys@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Sundar Kumar,Saveetha Engineering College,Cyber Security,Associate Professor,sundar.kumar.cys@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Lakshmi Aravind,Saveetha Engineering College,Cyber Security,Assistant Professor,lakshmi.aravind.cys@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Narayanan Shankar,Saveetha Engineering College,Cyber Security,Assistant Professor,narayanan.shankar.cys@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Subramanian Venkatesh,Saveetha Engineering College,Cyber Security,Assistant Professor,subramanian.venkatesh.cys@saveetha.ac.in,Demo@Pass1234
+HOD,Dr. Krishnamoorthy Rajan,Saveetha Engineering College,Electrical and Electronics Engineering,Professor & Head,hod.eee@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Chandrasekaran Ravichandran,Saveetha Engineering College,Electrical and Electronics Engineering,Professor,chandrasekaran.ravichandran.eee@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Anand Chandrasekaran,Saveetha Engineering College,Electrical and Electronics Engineering,Associate Professor,anand.chandrasekaran.eee@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Bharathi Kumar,Saveetha Engineering College,Electrical and Electronics Engineering,Associate Professor,bharathi.kumar.eee@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Dinesh Aravind,Saveetha Engineering College,Electrical and Electronics Engineering,Assistant Professor,dinesh.aravind.eee@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Gayathri Shankar,Saveetha Engineering College,Electrical and Electronics Engineering,Assistant Professor,gayathri.shankar.eee@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Hemalatha Venkatesh,Saveetha Engineering College,Electrical and Electronics Engineering,Assistant Professor,hemalatha.venkatesh.eee@saveetha.ac.in,Demo@Pass1234
+HOD,Dr. Jagadish Rajan,Saveetha Engineering College,Electronics and Communication Engineering,Professor & Head,hod.ece@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Kalpana Ravichandran,Saveetha Engineering College,Electronics and Communication Engineering,Professor,kalpana.ravichandran.ece@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Logesh Chandrasekaran,Saveetha Engineering College,Electronics and Communication Engineering,Associate Professor,logesh.chandrasekaran.ece@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Mohan Kumar,Saveetha Engineering College,Electronics and Communication Engineering,Associate Professor,mohan.kumar.ece@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Nirmala Aravind,Saveetha Engineering College,Electronics and Communication Engineering,Assistant Professor,nirmala.aravind.ece@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Prakash Shankar,Saveetha Engineering College,Electronics and Communication Engineering,Assistant Professor,prakash.shankar.ece@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Radhika Venkatesh,Saveetha Engineering College,Electronics and Communication Engineering,Assistant Professor,radhika.venkatesh.ece@saveetha.ac.in,Demo@Pass1234
+HOD,Dr. Sathish Rajan,Saveetha Engineering College,Electronics and Instrumentation Engineering,Professor & Head,hod.eie@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Tamilselvi Ravichandran,Saveetha Engineering College,Electronics and Instrumentation Engineering,Professor,tamilselvi.ravichandran.eie@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Vasanth Chandrasekaran,Saveetha Engineering College,Electronics and Instrumentation Engineering,Associate Professor,vasanth.chandrasekaran.eie@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Yamuna Kumar,Saveetha Engineering College,Electronics and Instrumentation Engineering,Associate Professor,yamuna.kumar.eie@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Aravind Murugan,Saveetha Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,aravind.murugan.eie@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Balaji Iyer,Saveetha Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,balaji.iyer.eie@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Chitra Ganesan,Saveetha Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,chitra.ganesan.eie@saveetha.ac.in,Demo@Pass1234
+HOD,Dr. Deepika Balasubramanian,Saveetha Engineering College,Information Technology,Professor & Head,hod.it@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Ezhilarasi Sundaram,Saveetha Engineering College,Information Technology,Professor,ezhilarasi.sundaram.it@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Ganesh Raman,Saveetha Engineering College,Information Technology,Associate Professor,ganesh.raman.it@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Harikrishnan Sivaprakasam,Saveetha Engineering College,Information Technology,Associate Professor,harikrishnan.sivaprakasam.it@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Indira Murugan,Saveetha Engineering College,Information Technology,Assistant Professor,indira.murugan.it@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Janakiraman Iyer,Saveetha Engineering College,Information Technology,Assistant Professor,janakiraman.iyer.it@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Karthik Ganesan,Saveetha Engineering College,Information Technology,Assistant Professor,karthik.ganesan.it@saveetha.ac.in,Demo@Pass1234
+HOD,Dr. Lavanya Balasubramanian,Saveetha Engineering College,Mechanical Engineering,Professor & Head,hod.mech@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Malathi Sundaram,Saveetha Engineering College,Mechanical Engineering,Professor,malathi.sundaram.mech@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Nandhini Raman,Saveetha Engineering College,Mechanical Engineering,Associate Professor,nandhini.raman.mech@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Padma Sivaprakasam,Saveetha Engineering College,Mechanical Engineering,Associate Professor,padma.sivaprakasam.mech@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Rajeshwari Murugan,Saveetha Engineering College,Mechanical Engineering,Assistant Professor,rajeshwari.murugan.mech@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Senthil Iyer,Saveetha Engineering College,Mechanical Engineering,Assistant Professor,senthil.iyer.mech@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Thirunavukkarasu Ganesan,Saveetha Engineering College,Mechanical Engineering,Assistant Professor,thirunavukkarasu.ganesan.mech@saveetha.ac.in,Demo@Pass1234
+HOD,Dr. Usharani Balasubramanian,Saveetha Engineering College,Medical Electronics,Professor & Head,hod.mede@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Venkatesan Sundaram,Saveetha Engineering College,Medical Electronics,Professor,venkatesan.sundaram.mede@saveetha.ac.in,Demo@Pass1234
+STAFF,Dr. Vidya Raman,Saveetha Engineering College,Medical Electronics,Associate Professor,vidya.raman.mede@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Anitha Sivaprakasam,Saveetha Engineering College,Medical Electronics,Associate Professor,anitha.sivaprakasam.mede@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Divya Murugan,Saveetha Engineering College,Medical Electronics,Assistant Professor,divya.murugan.mede@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Nithya Iyer,Saveetha Engineering College,Medical Electronics,Assistant Professor,nithya.iyer.mede@saveetha.ac.in,Demo@Pass1234
+STAFF,Prof. Suresh Ganesan,Saveetha Engineering College,Medical Electronics,Assistant Professor,suresh.ganesan.mede@saveetha.ac.in,Demo@Pass1234
+HOD,Dr. Swathi Balasubramanian,Rajalakshmi Engineering College (REC),Agricultural Engineering,Professor & Head,hod.agri@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Vignesh Sundaram,Rajalakshmi Engineering College (REC),Agricultural Engineering,Professor,vignesh.sundaram.agri@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Manikandan Raman,Rajalakshmi Engineering College (REC),Agricultural Engineering,Associate Professor,manikandan.raman.agri@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Pushpalatha Sivaprakasam,Rajalakshmi Engineering College (REC),Agricultural Engineering,Associate Professor,pushpalatha.sivaprakasam.agri@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Chinnadurai Murugan,Rajalakshmi Engineering College (REC),Agricultural Engineering,Assistant Professor,chinnadurai.murugan.agri@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Kamalakannan Iyer,Rajalakshmi Engineering College (REC),Agricultural Engineering,Assistant Professor,kamalakannan.iyer.agri@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Nithyasri Ganesan,Rajalakshmi Engineering College (REC),Agricultural Engineering,Assistant Professor,nithyasri.ganesan.agri@rajalakshmi.edu.in,Demo@Pass1234
+HOD,Dr. Karthikeyan Balasubramanian,Rajalakshmi Engineering College (REC),Artificial Intelligence and Data Science,Professor & Head,hod.aids@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Meenakshi Sundaram,Rajalakshmi Engineering College (REC),Artificial Intelligence and Data Science,Professor,meenakshi.sundaram.aids@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Pradeep Raman,Rajalakshmi Engineering College (REC),Artificial Intelligence and Data Science,Associate Professor,pradeep.raman.aids@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Kavitha Sivaprakasam,Rajalakshmi Engineering College (REC),Artificial Intelligence and Data Science,Associate Professor,kavitha.sivaprakasam.aids@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Revathi Murugan,Rajalakshmi Engineering College (REC),Artificial Intelligence and Data Science,Assistant Professor,revathi.murugan.aids@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Saravanan Iyer,Rajalakshmi Engineering College (REC),Artificial Intelligence and Data Science,Assistant Professor,saravanan.iyer.aids@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Senthilkumar Ganesan,Rajalakshmi Engineering College (REC),Artificial Intelligence and Data Science,Assistant Professor,senthilkumar.ganesan.aids@rajalakshmi.edu.in,Demo@Pass1234
+HOD,Dr. Priya Balasubramanian,Rajalakshmi Engineering College (REC),Civil Engineering,Professor & Head,hod.civil@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Murugan Sundaram,Rajalakshmi Engineering College (REC),Civil Engineering,Professor,murugan.sundaram.civil@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Sivakumar Raman,Rajalakshmi Engineering College (REC),Civil Engineering,Associate Professor,sivakumar.raman.civil@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Deepa Sivaprakasam,Rajalakshmi Engineering College (REC),Civil Engineering,Associate Professor,deepa.sivaprakasam.civil@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Uma Murugan,Rajalakshmi Engineering College (REC),Civil Engineering,Assistant Professor,uma.murugan.civil@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Thangaraj Iyer,Rajalakshmi Engineering College (REC),Civil Engineering,Assistant Professor,thangaraj.iyer.civil@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Jayaprakash Ganesan,Rajalakshmi Engineering College (REC),Civil Engineering,Assistant Professor,jayaprakash.ganesan.civil@rajalakshmi.edu.in,Demo@Pass1234
+HOD,Dr. Subashini Balasubramanian,Rajalakshmi Engineering College (REC),Computer Science and Engineering,Professor & Head,hod.cse@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Ramesh Sundaram,Rajalakshmi Engineering College (REC),Computer Science and Engineering,Professor,ramesh.sundaram.cse@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Sundar Raman,Rajalakshmi Engineering College (REC),Computer Science and Engineering,Associate Professor,sundar.raman.cse@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Lakshmi Sivaprakasam,Rajalakshmi Engineering College (REC),Computer Science and Engineering,Associate Professor,lakshmi.sivaprakasam.cse@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Narayanan Murugan,Rajalakshmi Engineering College (REC),Computer Science and Engineering,Assistant Professor,narayanan.murugan.cse@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Subramanian Iyer,Rajalakshmi Engineering College (REC),Computer Science and Engineering,Assistant Professor,subramanian.iyer.cse@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Krishnamoorthy Ganesan,Rajalakshmi Engineering College (REC),Computer Science and Engineering,Assistant Professor,krishnamoorthy.ganesan.cse@rajalakshmi.edu.in,Demo@Pass1234
+HOD,Dr. Chandrasekaran Balasubramanian,Rajalakshmi Engineering College (REC),Cyber Security,Professor & Head,hod.cys@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Anand Sundaram,Rajalakshmi Engineering College (REC),Cyber Security,Professor,anand.sundaram.cys@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Bharathi Raman,Rajalakshmi Engineering College (REC),Cyber Security,Associate Professor,bharathi.raman.cys@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Dinesh Sivaprakasam,Rajalakshmi Engineering College (REC),Cyber Security,Associate Professor,dinesh.sivaprakasam.cys@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Gayathri Murugan,Rajalakshmi Engineering College (REC),Cyber Security,Assistant Professor,gayathri.murugan.cys@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Hemalatha Iyer,Rajalakshmi Engineering College (REC),Cyber Security,Assistant Professor,hemalatha.iyer.cys@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Jagadish Ganesan,Rajalakshmi Engineering College (REC),Cyber Security,Assistant Professor,jagadish.ganesan.cys@rajalakshmi.edu.in,Demo@Pass1234
+HOD,Dr. Kalpana Balasubramanian,Rajalakshmi Engineering College (REC),Electrical and Electronics Engineering,Professor & Head,hod.eee@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Logesh Sundaram,Rajalakshmi Engineering College (REC),Electrical and Electronics Engineering,Professor,logesh.sundaram.eee@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Mohan Raman,Rajalakshmi Engineering College (REC),Electrical and Electronics Engineering,Associate Professor,mohan.raman.eee@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Nirmala Sivaprakasam,Rajalakshmi Engineering College (REC),Electrical and Electronics Engineering,Associate Professor,nirmala.sivaprakasam.eee@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Prakash Murugan,Rajalakshmi Engineering College (REC),Electrical and Electronics Engineering,Assistant Professor,prakash.murugan.eee@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Radhika Iyer,Rajalakshmi Engineering College (REC),Electrical and Electronics Engineering,Assistant Professor,radhika.iyer.eee@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Sathish Ganesan,Rajalakshmi Engineering College (REC),Electrical and Electronics Engineering,Assistant Professor,sathish.ganesan.eee@rajalakshmi.edu.in,Demo@Pass1234
+HOD,Dr. Tamilselvi Balasubramanian,Rajalakshmi Engineering College (REC),Electronics and Communication Engineering,Professor & Head,hod.ece@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Vasanth Sundaram,Rajalakshmi Engineering College (REC),Electronics and Communication Engineering,Professor,vasanth.sundaram.ece@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Yamuna Raman,Rajalakshmi Engineering College (REC),Electronics and Communication Engineering,Associate Professor,yamuna.raman.ece@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Aravind Annadurai,Rajalakshmi Engineering College (REC),Electronics and Communication Engineering,Associate Professor,aravind.annadurai.ece@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Balaji Maheswari,Rajalakshmi Engineering College (REC),Electronics and Communication Engineering,Assistant Professor,balaji.maheswari.ece@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Chitra Menon,Rajalakshmi Engineering College (REC),Electronics and Communication Engineering,Assistant Professor,chitra.menon.ece@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Deepika Muthukumar,Rajalakshmi Engineering College (REC),Electronics and Communication Engineering,Assistant Professor,deepika.muthukumar.ece@rajalakshmi.edu.in,Demo@Pass1234
+HOD,Dr. Ezhilarasi Srinivasan,Rajalakshmi Engineering College (REC),Electronics and Instrumentation Engineering,Professor & Head,hod.eie@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Ganesh Perumal,Rajalakshmi Engineering College (REC),Electronics and Instrumentation Engineering,Professor,ganesh.perumal.eie@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Harikrishnan Krishnamoorthy,Rajalakshmi Engineering College (REC),Electronics and Instrumentation Engineering,Associate Professor,harikrishnan.krishnamoorthy.eie@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Indira Annadurai,Rajalakshmi Engineering College (REC),Electronics and Instrumentation Engineering,Associate Professor,indira.annadurai.eie@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Janakiraman Maheswari,Rajalakshmi Engineering College (REC),Electronics and Instrumentation Engineering,Assistant Professor,janakiraman.maheswari.eie@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Karthik Menon,Rajalakshmi Engineering College (REC),Electronics and Instrumentation Engineering,Assistant Professor,karthik.menon.eie@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Lavanya Muthukumar,Rajalakshmi Engineering College (REC),Electronics and Instrumentation Engineering,Assistant Professor,lavanya.muthukumar.eie@rajalakshmi.edu.in,Demo@Pass1234
+HOD,Dr. Malathi Srinivasan,Rajalakshmi Engineering College (REC),Information Technology,Professor & Head,hod.it@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Nandhini Perumal,Rajalakshmi Engineering College (REC),Information Technology,Professor,nandhini.perumal.it@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Padma Krishnamoorthy,Rajalakshmi Engineering College (REC),Information Technology,Associate Professor,padma.krishnamoorthy.it@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Rajeshwari Annadurai,Rajalakshmi Engineering College (REC),Information Technology,Associate Professor,rajeshwari.annadurai.it@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Senthil Maheswari,Rajalakshmi Engineering College (REC),Information Technology,Assistant Professor,senthil.maheswari.it@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Thirunavukkarasu Menon,Rajalakshmi Engineering College (REC),Information Technology,Assistant Professor,thirunavukkarasu.menon.it@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Usharani Muthukumar,Rajalakshmi Engineering College (REC),Information Technology,Assistant Professor,usharani.muthukumar.it@rajalakshmi.edu.in,Demo@Pass1234
+HOD,Dr. Venkatesan Srinivasan,Rajalakshmi Engineering College (REC),Mechanical Engineering,Professor & Head,hod.mech@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Vidya Perumal,Rajalakshmi Engineering College (REC),Mechanical Engineering,Professor,vidya.perumal.mech@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Anitha Krishnamoorthy,Rajalakshmi Engineering College (REC),Mechanical Engineering,Associate Professor,anitha.krishnamoorthy.mech@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Divya Annadurai,Rajalakshmi Engineering College (REC),Mechanical Engineering,Associate Professor,divya.annadurai.mech@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Nithya Maheswari,Rajalakshmi Engineering College (REC),Mechanical Engineering,Assistant Professor,nithya.maheswari.mech@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Suresh Menon,Rajalakshmi Engineering College (REC),Mechanical Engineering,Assistant Professor,suresh.menon.mech@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Swathi Muthukumar,Rajalakshmi Engineering College (REC),Mechanical Engineering,Assistant Professor,swathi.muthukumar.mech@rajalakshmi.edu.in,Demo@Pass1234
+HOD,Dr. Vignesh Srinivasan,Rajalakshmi Engineering College (REC),Medical Electronics,Professor & Head,hod.mede@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Manikandan Perumal,Rajalakshmi Engineering College (REC),Medical Electronics,Professor,manikandan.perumal.mede@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Dr. Pushpalatha Krishnamoorthy,Rajalakshmi Engineering College (REC),Medical Electronics,Associate Professor,pushpalatha.krishnamoorthy.mede@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Chinnadurai Annadurai,Rajalakshmi Engineering College (REC),Medical Electronics,Associate Professor,chinnadurai.annadurai.mede@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Kamalakannan Maheswari,Rajalakshmi Engineering College (REC),Medical Electronics,Assistant Professor,kamalakannan.maheswari.mede@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Nithyasri Menon,Rajalakshmi Engineering College (REC),Medical Electronics,Assistant Professor,nithyasri.menon.mede@rajalakshmi.edu.in,Demo@Pass1234
+STAFF,Prof. Karthikeyan Muthukumar,Rajalakshmi Engineering College (REC),Medical Electronics,Assistant Professor,karthikeyan.muthukumar.mede@rajalakshmi.edu.in,Demo@Pass1234
+HOD,Dr. Meenakshi Srinivasan,Rajalakshmi Institute of Technology (RIT),Agricultural Engineering,Professor & Head,hod.agri@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Pradeep Perumal,Rajalakshmi Institute of Technology (RIT),Agricultural Engineering,Professor,pradeep.perumal.agri@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Kavitha Krishnamoorthy,Rajalakshmi Institute of Technology (RIT),Agricultural Engineering,Associate Professor,kavitha.krishnamoorthy.agri@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Revathi Annadurai,Rajalakshmi Institute of Technology (RIT),Agricultural Engineering,Associate Professor,revathi.annadurai.agri@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Saravanan Maheswari,Rajalakshmi Institute of Technology (RIT),Agricultural Engineering,Assistant Professor,saravanan.maheswari.agri@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Senthilkumar Menon,Rajalakshmi Institute of Technology (RIT),Agricultural Engineering,Assistant Professor,senthilkumar.menon.agri@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Priya Muthukumar,Rajalakshmi Institute of Technology (RIT),Agricultural Engineering,Assistant Professor,priya.muthukumar.agri@ritchennai.edu.in,Demo@Pass1234
+HOD,Dr. Murugan Srinivasan,Rajalakshmi Institute of Technology (RIT),Artificial Intelligence and Data Science,Professor & Head,hod.aids@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Sivakumar Perumal,Rajalakshmi Institute of Technology (RIT),Artificial Intelligence and Data Science,Professor,sivakumar.perumal.aids@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Deepa Krishnamoorthy,Rajalakshmi Institute of Technology (RIT),Artificial Intelligence and Data Science,Associate Professor,deepa.krishnamoorthy.aids@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Uma Annadurai,Rajalakshmi Institute of Technology (RIT),Artificial Intelligence and Data Science,Associate Professor,uma.annadurai.aids@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Thangaraj Maheswari,Rajalakshmi Institute of Technology (RIT),Artificial Intelligence and Data Science,Assistant Professor,thangaraj.maheswari.aids@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Jayaprakash Menon,Rajalakshmi Institute of Technology (RIT),Artificial Intelligence and Data Science,Assistant Professor,jayaprakash.menon.aids@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Subashini Muthukumar,Rajalakshmi Institute of Technology (RIT),Artificial Intelligence and Data Science,Assistant Professor,subashini.muthukumar.aids@ritchennai.edu.in,Demo@Pass1234
+HOD,Dr. Ramesh Srinivasan,Rajalakshmi Institute of Technology (RIT),Civil Engineering,Professor & Head,hod.civil@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Sundar Perumal,Rajalakshmi Institute of Technology (RIT),Civil Engineering,Professor,sundar.perumal.civil@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Lakshmi Krishnamoorthy,Rajalakshmi Institute of Technology (RIT),Civil Engineering,Associate Professor,lakshmi.krishnamoorthy.civil@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Narayanan Annadurai,Rajalakshmi Institute of Technology (RIT),Civil Engineering,Associate Professor,narayanan.annadurai.civil@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Subramanian Maheswari,Rajalakshmi Institute of Technology (RIT),Civil Engineering,Assistant Professor,subramanian.maheswari.civil@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Krishnamoorthy Menon,Rajalakshmi Institute of Technology (RIT),Civil Engineering,Assistant Professor,krishnamoorthy.menon.civil@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Chandrasekaran Muthukumar,Rajalakshmi Institute of Technology (RIT),Civil Engineering,Assistant Professor,chandrasekaran.muthukumar.civil@ritchennai.edu.in,Demo@Pass1234
+HOD,Dr. Anand Srinivasan,Rajalakshmi Institute of Technology (RIT),Computer Science and Engineering,Professor & Head,hod.cse@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Bharathi Perumal,Rajalakshmi Institute of Technology (RIT),Computer Science and Engineering,Professor,bharathi.perumal.cse@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Dinesh Krishnamoorthy,Rajalakshmi Institute of Technology (RIT),Computer Science and Engineering,Associate Professor,dinesh.krishnamoorthy.cse@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Gayathri Annadurai,Rajalakshmi Institute of Technology (RIT),Computer Science and Engineering,Associate Professor,gayathri.annadurai.cse@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Hemalatha Maheswari,Rajalakshmi Institute of Technology (RIT),Computer Science and Engineering,Assistant Professor,hemalatha.maheswari.cse@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Jagadish Menon,Rajalakshmi Institute of Technology (RIT),Computer Science and Engineering,Assistant Professor,jagadish.menon.cse@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Kalpana Muthukumar,Rajalakshmi Institute of Technology (RIT),Computer Science and Engineering,Assistant Professor,kalpana.muthukumar.cse@ritchennai.edu.in,Demo@Pass1234
+HOD,Dr. Logesh Srinivasan,Rajalakshmi Institute of Technology (RIT),Cyber Security,Professor & Head,hod.cys@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Mohan Perumal,Rajalakshmi Institute of Technology (RIT),Cyber Security,Professor,mohan.perumal.cys@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Nirmala Krishnamoorthy,Rajalakshmi Institute of Technology (RIT),Cyber Security,Associate Professor,nirmala.krishnamoorthy.cys@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Prakash Annadurai,Rajalakshmi Institute of Technology (RIT),Cyber Security,Associate Professor,prakash.annadurai.cys@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Radhika Maheswari,Rajalakshmi Institute of Technology (RIT),Cyber Security,Assistant Professor,radhika.maheswari.cys@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Sathish Menon,Rajalakshmi Institute of Technology (RIT),Cyber Security,Assistant Professor,sathish.menon.cys@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Tamilselvi Muthukumar,Rajalakshmi Institute of Technology (RIT),Cyber Security,Assistant Professor,tamilselvi.muthukumar.cys@ritchennai.edu.in,Demo@Pass1234
+HOD,Dr. Vasanth Srinivasan,Rajalakshmi Institute of Technology (RIT),Electrical and Electronics Engineering,Professor & Head,hod.eee@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Yamuna Perumal,Rajalakshmi Institute of Technology (RIT),Electrical and Electronics Engineering,Professor,yamuna.perumal.eee@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Aravind Tamilarasan,Rajalakshmi Institute of Technology (RIT),Electrical and Electronics Engineering,Associate Professor,aravind.tamilarasan.eee@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Balaji Vairamuthu,Rajalakshmi Institute of Technology (RIT),Electrical and Electronics Engineering,Associate Professor,balaji.vairamuthu.eee@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Chitra Jayaprakash,Rajalakshmi Institute of Technology (RIT),Electrical and Electronics Engineering,Assistant Professor,chitra.jayaprakash.eee@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Deepika Krishnan,Rajalakshmi Institute of Technology (RIT),Electrical and Electronics Engineering,Assistant Professor,deepika.krishnan.eee@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Ezhilarasi Subramaniam,Rajalakshmi Institute of Technology (RIT),Electrical and Electronics Engineering,Assistant Professor,ezhilarasi.subramaniam.eee@ritchennai.edu.in,Demo@Pass1234
+HOD,Dr. Ganesh Gopalan,Rajalakshmi Institute of Technology (RIT),Electronics and Communication Engineering,Professor & Head,hod.ece@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Harikrishnan Venkataraman,Rajalakshmi Institute of Technology (RIT),Electronics and Communication Engineering,Professor,harikrishnan.venkataraman.ece@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Indira Tamilarasan,Rajalakshmi Institute of Technology (RIT),Electronics and Communication Engineering,Associate Professor,indira.tamilarasan.ece@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Janakiraman Vairamuthu,Rajalakshmi Institute of Technology (RIT),Electronics and Communication Engineering,Associate Professor,janakiraman.vairamuthu.ece@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Karthik Jayaprakash,Rajalakshmi Institute of Technology (RIT),Electronics and Communication Engineering,Assistant Professor,karthik.jayaprakash.ece@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Lavanya Krishnan,Rajalakshmi Institute of Technology (RIT),Electronics and Communication Engineering,Assistant Professor,lavanya.krishnan.ece@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Malathi Subramaniam,Rajalakshmi Institute of Technology (RIT),Electronics and Communication Engineering,Assistant Professor,malathi.subramaniam.ece@ritchennai.edu.in,Demo@Pass1234
+HOD,Dr. Nandhini Gopalan,Rajalakshmi Institute of Technology (RIT),Electronics and Instrumentation Engineering,Professor & Head,hod.eie@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Padma Venkataraman,Rajalakshmi Institute of Technology (RIT),Electronics and Instrumentation Engineering,Professor,padma.venkataraman.eie@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Rajeshwari Tamilarasan,Rajalakshmi Institute of Technology (RIT),Electronics and Instrumentation Engineering,Associate Professor,rajeshwari.tamilarasan.eie@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Senthil Vairamuthu,Rajalakshmi Institute of Technology (RIT),Electronics and Instrumentation Engineering,Associate Professor,senthil.vairamuthu.eie@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Thirunavukkarasu Jayaprakash,Rajalakshmi Institute of Technology (RIT),Electronics and Instrumentation Engineering,Assistant Professor,thirunavukkarasu.jayaprakash.eie@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Usharani Krishnan,Rajalakshmi Institute of Technology (RIT),Electronics and Instrumentation Engineering,Assistant Professor,usharani.krishnan.eie@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Venkatesan Subramaniam,Rajalakshmi Institute of Technology (RIT),Electronics and Instrumentation Engineering,Assistant Professor,venkatesan.subramaniam.eie@ritchennai.edu.in,Demo@Pass1234
+HOD,Dr. Vidya Gopalan,Rajalakshmi Institute of Technology (RIT),Information Technology,Professor & Head,hod.it@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Anitha Venkataraman,Rajalakshmi Institute of Technology (RIT),Information Technology,Professor,anitha.venkataraman.it@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Divya Tamilarasan,Rajalakshmi Institute of Technology (RIT),Information Technology,Associate Professor,divya.tamilarasan.it@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Nithya Vairamuthu,Rajalakshmi Institute of Technology (RIT),Information Technology,Associate Professor,nithya.vairamuthu.it@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Suresh Jayaprakash,Rajalakshmi Institute of Technology (RIT),Information Technology,Assistant Professor,suresh.jayaprakash.it@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Swathi Krishnan,Rajalakshmi Institute of Technology (RIT),Information Technology,Assistant Professor,swathi.krishnan.it@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Vignesh Subramaniam,Rajalakshmi Institute of Technology (RIT),Information Technology,Assistant Professor,vignesh.subramaniam.it@ritchennai.edu.in,Demo@Pass1234
+HOD,Dr. Manikandan Gopalan,Rajalakshmi Institute of Technology (RIT),Mechanical Engineering,Professor & Head,hod.mech@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Pushpalatha Venkataraman,Rajalakshmi Institute of Technology (RIT),Mechanical Engineering,Professor,pushpalatha.venkataraman.mech@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Chinnadurai Tamilarasan,Rajalakshmi Institute of Technology (RIT),Mechanical Engineering,Associate Professor,chinnadurai.tamilarasan.mech@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Kamalakannan Vairamuthu,Rajalakshmi Institute of Technology (RIT),Mechanical Engineering,Associate Professor,kamalakannan.vairamuthu.mech@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Nithyasri Jayaprakash,Rajalakshmi Institute of Technology (RIT),Mechanical Engineering,Assistant Professor,nithyasri.jayaprakash.mech@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Karthikeyan Krishnan,Rajalakshmi Institute of Technology (RIT),Mechanical Engineering,Assistant Professor,karthikeyan.krishnan.mech@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Meenakshi Subramaniam,Rajalakshmi Institute of Technology (RIT),Mechanical Engineering,Assistant Professor,meenakshi.subramaniam.mech@ritchennai.edu.in,Demo@Pass1234
+HOD,Dr. Pradeep Gopalan,Rajalakshmi Institute of Technology (RIT),Medical Electronics,Professor & Head,hod.mede@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Kavitha Venkataraman,Rajalakshmi Institute of Technology (RIT),Medical Electronics,Professor,kavitha.venkataraman.mede@ritchennai.edu.in,Demo@Pass1234
+STAFF,Dr. Revathi Tamilarasan,Rajalakshmi Institute of Technology (RIT),Medical Electronics,Associate Professor,revathi.tamilarasan.mede@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Saravanan Vairamuthu,Rajalakshmi Institute of Technology (RIT),Medical Electronics,Associate Professor,saravanan.vairamuthu.mede@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Senthilkumar Jayaprakash,Rajalakshmi Institute of Technology (RIT),Medical Electronics,Assistant Professor,senthilkumar.jayaprakash.mede@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Priya Krishnan,Rajalakshmi Institute of Technology (RIT),Medical Electronics,Assistant Professor,priya.krishnan.mede@ritchennai.edu.in,Demo@Pass1234
+STAFF,Prof. Murugan Subramaniam,Rajalakshmi Institute of Technology (RIT),Medical Electronics,Assistant Professor,murugan.subramaniam.mede@ritchennai.edu.in,Demo@Pass1234
+HOD,Dr. Sivakumar Gopalan,Jeppiaar Institute of Technology (JIT),Agricultural Engineering,Professor & Head,hod.agri@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Deepa Venkataraman,Jeppiaar Institute of Technology (JIT),Agricultural Engineering,Professor,deepa.venkataraman.agri@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Uma Tamilarasan,Jeppiaar Institute of Technology (JIT),Agricultural Engineering,Associate Professor,uma.tamilarasan.agri@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Thangaraj Vairamuthu,Jeppiaar Institute of Technology (JIT),Agricultural Engineering,Associate Professor,thangaraj.vairamuthu.agri@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Jayaprakash Jayaprakash,Jeppiaar Institute of Technology (JIT),Agricultural Engineering,Assistant Professor,jayaprakash.jayaprakash.agri@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Subashini Krishnan,Jeppiaar Institute of Technology (JIT),Agricultural Engineering,Assistant Professor,subashini.krishnan.agri@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Ramesh Subramaniam,Jeppiaar Institute of Technology (JIT),Agricultural Engineering,Assistant Professor,ramesh.subramaniam.agri@jeppiaarinstitute.org,Demo@Pass1234
+HOD,Dr. Sundar Gopalan,Jeppiaar Institute of Technology (JIT),Artificial Intelligence and Data Science,Professor & Head,hod.aids@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Lakshmi Venkataraman,Jeppiaar Institute of Technology (JIT),Artificial Intelligence and Data Science,Professor,lakshmi.venkataraman.aids@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Narayanan Tamilarasan,Jeppiaar Institute of Technology (JIT),Artificial Intelligence and Data Science,Associate Professor,narayanan.tamilarasan.aids@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Subramanian Vairamuthu,Jeppiaar Institute of Technology (JIT),Artificial Intelligence and Data Science,Associate Professor,subramanian.vairamuthu.aids@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Krishnamoorthy Jayaprakash,Jeppiaar Institute of Technology (JIT),Artificial Intelligence and Data Science,Assistant Professor,krishnamoorthy.jayaprakash.aids@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Chandrasekaran Krishnan,Jeppiaar Institute of Technology (JIT),Artificial Intelligence and Data Science,Assistant Professor,chandrasekaran.krishnan.aids@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Anand Subramaniam,Jeppiaar Institute of Technology (JIT),Artificial Intelligence and Data Science,Assistant Professor,anand.subramaniam.aids@jeppiaarinstitute.org,Demo@Pass1234
+HOD,Dr. Bharathi Gopalan,Jeppiaar Institute of Technology (JIT),Civil Engineering,Professor & Head,hod.civil@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Dinesh Venkataraman,Jeppiaar Institute of Technology (JIT),Civil Engineering,Professor,dinesh.venkataraman.civil@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Gayathri Tamilarasan,Jeppiaar Institute of Technology (JIT),Civil Engineering,Associate Professor,gayathri.tamilarasan.civil@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Hemalatha Vairamuthu,Jeppiaar Institute of Technology (JIT),Civil Engineering,Associate Professor,hemalatha.vairamuthu.civil@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Jagadish Jayaprakash,Jeppiaar Institute of Technology (JIT),Civil Engineering,Assistant Professor,jagadish.jayaprakash.civil@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Kalpana Krishnan,Jeppiaar Institute of Technology (JIT),Civil Engineering,Assistant Professor,kalpana.krishnan.civil@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Logesh Subramaniam,Jeppiaar Institute of Technology (JIT),Civil Engineering,Assistant Professor,logesh.subramaniam.civil@jeppiaarinstitute.org,Demo@Pass1234
+HOD,Dr. Mohan Gopalan,Jeppiaar Institute of Technology (JIT),Computer Science and Engineering,Professor & Head,hod.cse@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Nirmala Venkataraman,Jeppiaar Institute of Technology (JIT),Computer Science and Engineering,Professor,nirmala.venkataraman.cse@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Prakash Tamilarasan,Jeppiaar Institute of Technology (JIT),Computer Science and Engineering,Associate Professor,prakash.tamilarasan.cse@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Radhika Vairamuthu,Jeppiaar Institute of Technology (JIT),Computer Science and Engineering,Associate Professor,radhika.vairamuthu.cse@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Sathish Jayaprakash,Jeppiaar Institute of Technology (JIT),Computer Science and Engineering,Assistant Professor,sathish.jayaprakash.cse@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Tamilselvi Krishnan,Jeppiaar Institute of Technology (JIT),Computer Science and Engineering,Assistant Professor,tamilselvi.krishnan.cse@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Vasanth Subramaniam,Jeppiaar Institute of Technology (JIT),Computer Science and Engineering,Assistant Professor,vasanth.subramaniam.cse@jeppiaarinstitute.org,Demo@Pass1234
+HOD,Dr. Yamuna Gopalan,Jeppiaar Institute of Technology (JIT),Cyber Security,Professor & Head,hod.cys@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Aravind Vijayakumar,Jeppiaar Institute of Technology (JIT),Cyber Security,Professor,aravind.vijayakumar.cys@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Balaji Pillai,Jeppiaar Institute of Technology (JIT),Cyber Security,Associate Professor,balaji.pillai.cys@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Chitra Palanikumar,Jeppiaar Institute of Technology (JIT),Cyber Security,Associate Professor,chitra.palanikumar.cys@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Deepika Selvam,Jeppiaar Institute of Technology (JIT),Cyber Security,Assistant Professor,deepika.selvam.cys@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Ezhilarasi Raghavan,Jeppiaar Institute of Technology (JIT),Cyber Security,Assistant Professor,ezhilarasi.raghavan.cys@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Ganesh Natarajan,Jeppiaar Institute of Technology (JIT),Cyber Security,Assistant Professor,ganesh.natarajan.cys@jeppiaarinstitute.org,Demo@Pass1234
+HOD,Dr. Harikrishnan Nair,Jeppiaar Institute of Technology (JIT),Electrical and Electronics Engineering,Professor & Head,hod.eee@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Indira Vijayakumar,Jeppiaar Institute of Technology (JIT),Electrical and Electronics Engineering,Professor,indira.vijayakumar.eee@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Janakiraman Pillai,Jeppiaar Institute of Technology (JIT),Electrical and Electronics Engineering,Associate Professor,janakiraman.pillai.eee@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Karthik Palanikumar,Jeppiaar Institute of Technology (JIT),Electrical and Electronics Engineering,Associate Professor,karthik.palanikumar.eee@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Lavanya Selvam,Jeppiaar Institute of Technology (JIT),Electrical and Electronics Engineering,Assistant Professor,lavanya.selvam.eee@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Malathi Raghavan,Jeppiaar Institute of Technology (JIT),Electrical and Electronics Engineering,Assistant Professor,malathi.raghavan.eee@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Nandhini Natarajan,Jeppiaar Institute of Technology (JIT),Electrical and Electronics Engineering,Assistant Professor,nandhini.natarajan.eee@jeppiaarinstitute.org,Demo@Pass1234
+HOD,Dr. Padma Nair,Jeppiaar Institute of Technology (JIT),Electronics and Communication Engineering,Professor & Head,hod.ece@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Rajeshwari Vijayakumar,Jeppiaar Institute of Technology (JIT),Electronics and Communication Engineering,Professor,rajeshwari.vijayakumar.ece@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Senthil Pillai,Jeppiaar Institute of Technology (JIT),Electronics and Communication Engineering,Associate Professor,senthil.pillai.ece@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Thirunavukkarasu Palanikumar,Jeppiaar Institute of Technology (JIT),Electronics and Communication Engineering,Associate Professor,thirunavukkarasu.palanikumar.ece@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Usharani Selvam,Jeppiaar Institute of Technology (JIT),Electronics and Communication Engineering,Assistant Professor,usharani.selvam.ece@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Venkatesan Raghavan,Jeppiaar Institute of Technology (JIT),Electronics and Communication Engineering,Assistant Professor,venkatesan.raghavan.ece@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Vidya Natarajan,Jeppiaar Institute of Technology (JIT),Electronics and Communication Engineering,Assistant Professor,vidya.natarajan.ece@jeppiaarinstitute.org,Demo@Pass1234
+HOD,Dr. Anitha Nair,Jeppiaar Institute of Technology (JIT),Electronics and Instrumentation Engineering,Professor & Head,hod.eie@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Divya Vijayakumar,Jeppiaar Institute of Technology (JIT),Electronics and Instrumentation Engineering,Professor,divya.vijayakumar.eie@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Nithya Pillai,Jeppiaar Institute of Technology (JIT),Electronics and Instrumentation Engineering,Associate Professor,nithya.pillai.eie@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Suresh Palanikumar,Jeppiaar Institute of Technology (JIT),Electronics and Instrumentation Engineering,Associate Professor,suresh.palanikumar.eie@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Swathi Selvam,Jeppiaar Institute of Technology (JIT),Electronics and Instrumentation Engineering,Assistant Professor,swathi.selvam.eie@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Vignesh Raghavan,Jeppiaar Institute of Technology (JIT),Electronics and Instrumentation Engineering,Assistant Professor,vignesh.raghavan.eie@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Manikandan Natarajan,Jeppiaar Institute of Technology (JIT),Electronics and Instrumentation Engineering,Assistant Professor,manikandan.natarajan.eie@jeppiaarinstitute.org,Demo@Pass1234
+HOD,Dr. Pushpalatha Nair,Jeppiaar Institute of Technology (JIT),Information Technology,Professor & Head,hod.it@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Chinnadurai Vijayakumar,Jeppiaar Institute of Technology (JIT),Information Technology,Professor,chinnadurai.vijayakumar.it@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Kamalakannan Pillai,Jeppiaar Institute of Technology (JIT),Information Technology,Associate Professor,kamalakannan.pillai.it@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Nithyasri Palanikumar,Jeppiaar Institute of Technology (JIT),Information Technology,Associate Professor,nithyasri.palanikumar.it@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Karthikeyan Selvam,Jeppiaar Institute of Technology (JIT),Information Technology,Assistant Professor,karthikeyan.selvam.it@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Meenakshi Raghavan,Jeppiaar Institute of Technology (JIT),Information Technology,Assistant Professor,meenakshi.raghavan.it@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Pradeep Natarajan,Jeppiaar Institute of Technology (JIT),Information Technology,Assistant Professor,pradeep.natarajan.it@jeppiaarinstitute.org,Demo@Pass1234
+HOD,Dr. Kavitha Nair,Jeppiaar Institute of Technology (JIT),Mechanical Engineering,Professor & Head,hod.mech@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Revathi Vijayakumar,Jeppiaar Institute of Technology (JIT),Mechanical Engineering,Professor,revathi.vijayakumar.mech@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Saravanan Pillai,Jeppiaar Institute of Technology (JIT),Mechanical Engineering,Associate Professor,saravanan.pillai.mech@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Senthilkumar Palanikumar,Jeppiaar Institute of Technology (JIT),Mechanical Engineering,Associate Professor,senthilkumar.palanikumar.mech@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Priya Selvam,Jeppiaar Institute of Technology (JIT),Mechanical Engineering,Assistant Professor,priya.selvam.mech@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Murugan Raghavan,Jeppiaar Institute of Technology (JIT),Mechanical Engineering,Assistant Professor,murugan.raghavan.mech@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Sivakumar Natarajan,Jeppiaar Institute of Technology (JIT),Mechanical Engineering,Assistant Professor,sivakumar.natarajan.mech@jeppiaarinstitute.org,Demo@Pass1234
+HOD,Dr. Deepa Nair,Jeppiaar Institute of Technology (JIT),Medical Electronics,Professor & Head,hod.mede@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Uma Vijayakumar,Jeppiaar Institute of Technology (JIT),Medical Electronics,Professor,uma.vijayakumar.mede@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Dr. Thangaraj Pillai,Jeppiaar Institute of Technology (JIT),Medical Electronics,Associate Professor,thangaraj.pillai.mede@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Jayaprakash Palanikumar,Jeppiaar Institute of Technology (JIT),Medical Electronics,Associate Professor,jayaprakash.palanikumar.mede@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Subashini Selvam,Jeppiaar Institute of Technology (JIT),Medical Electronics,Assistant Professor,subashini.selvam.mede@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Ramesh Raghavan,Jeppiaar Institute of Technology (JIT),Medical Electronics,Assistant Professor,ramesh.raghavan.mede@jeppiaarinstitute.org,Demo@Pass1234
+STAFF,Prof. Sundar Natarajan,Jeppiaar Institute of Technology (JIT),Medical Electronics,Assistant Professor,sundar.natarajan.mede@jeppiaarinstitute.org,Demo@Pass1234
+HOD,Dr. Lakshmi Nair,Prince Shri Venkateshwara Padmavathy Engineering College,Agricultural Engineering,Professor & Head,hod.agri@psvpec.in,Demo@Pass1234
+STAFF,Dr. Narayanan Vijayakumar,Prince Shri Venkateshwara Padmavathy Engineering College,Agricultural Engineering,Professor,narayanan.vijayakumar.agri@psvpec.in,Demo@Pass1234
+STAFF,Dr. Subramanian Pillai,Prince Shri Venkateshwara Padmavathy Engineering College,Agricultural Engineering,Associate Professor,subramanian.pillai.agri@psvpec.in,Demo@Pass1234
+STAFF,Prof. Krishnamoorthy Palanikumar,Prince Shri Venkateshwara Padmavathy Engineering College,Agricultural Engineering,Associate Professor,krishnamoorthy.palanikumar.agri@psvpec.in,Demo@Pass1234
+STAFF,Prof. Chandrasekaran Selvam,Prince Shri Venkateshwara Padmavathy Engineering College,Agricultural Engineering,Assistant Professor,chandrasekaran.selvam.agri@psvpec.in,Demo@Pass1234
+STAFF,Prof. Anand Raghavan,Prince Shri Venkateshwara Padmavathy Engineering College,Agricultural Engineering,Assistant Professor,anand.raghavan.agri@psvpec.in,Demo@Pass1234
+STAFF,Prof. Bharathi Natarajan,Prince Shri Venkateshwara Padmavathy Engineering College,Agricultural Engineering,Assistant Professor,bharathi.natarajan.agri@psvpec.in,Demo@Pass1234
+HOD,Dr. Dinesh Nair,Prince Shri Venkateshwara Padmavathy Engineering College,Artificial Intelligence and Data Science,Professor & Head,hod.aids@psvpec.in,Demo@Pass1234
+STAFF,Dr. Gayathri Vijayakumar,Prince Shri Venkateshwara Padmavathy Engineering College,Artificial Intelligence and Data Science,Professor,gayathri.vijayakumar.aids@psvpec.in,Demo@Pass1234
+STAFF,Dr. Hemalatha Pillai,Prince Shri Venkateshwara Padmavathy Engineering College,Artificial Intelligence and Data Science,Associate Professor,hemalatha.pillai.aids@psvpec.in,Demo@Pass1234
+STAFF,Prof. Jagadish Palanikumar,Prince Shri Venkateshwara Padmavathy Engineering College,Artificial Intelligence and Data Science,Associate Professor,jagadish.palanikumar.aids@psvpec.in,Demo@Pass1234
+STAFF,Prof. Kalpana Selvam,Prince Shri Venkateshwara Padmavathy Engineering College,Artificial Intelligence and Data Science,Assistant Professor,kalpana.selvam.aids@psvpec.in,Demo@Pass1234
+STAFF,Prof. Logesh Raghavan,Prince Shri Venkateshwara Padmavathy Engineering College,Artificial Intelligence and Data Science,Assistant Professor,logesh.raghavan.aids@psvpec.in,Demo@Pass1234
+STAFF,Prof. Mohan Natarajan,Prince Shri Venkateshwara Padmavathy Engineering College,Artificial Intelligence and Data Science,Assistant Professor,mohan.natarajan.aids@psvpec.in,Demo@Pass1234
+HOD,Dr. Nirmala Nair,Prince Shri Venkateshwara Padmavathy Engineering College,Civil Engineering,Professor & Head,hod.civil@psvpec.in,Demo@Pass1234
+STAFF,Dr. Prakash Vijayakumar,Prince Shri Venkateshwara Padmavathy Engineering College,Civil Engineering,Professor,prakash.vijayakumar.civil@psvpec.in,Demo@Pass1234
+STAFF,Dr. Radhika Pillai,Prince Shri Venkateshwara Padmavathy Engineering College,Civil Engineering,Associate Professor,radhika.pillai.civil@psvpec.in,Demo@Pass1234
+STAFF,Prof. Sathish Palanikumar,Prince Shri Venkateshwara Padmavathy Engineering College,Civil Engineering,Associate Professor,sathish.palanikumar.civil@psvpec.in,Demo@Pass1234
+STAFF,Prof. Tamilselvi Selvam,Prince Shri Venkateshwara Padmavathy Engineering College,Civil Engineering,Assistant Professor,tamilselvi.selvam.civil@psvpec.in,Demo@Pass1234
+STAFF,Prof. Vasanth Raghavan,Prince Shri Venkateshwara Padmavathy Engineering College,Civil Engineering,Assistant Professor,vasanth.raghavan.civil@psvpec.in,Demo@Pass1234
+STAFF,Prof. Yamuna Natarajan,Prince Shri Venkateshwara Padmavathy Engineering College,Civil Engineering,Assistant Professor,yamuna.natarajan.civil@psvpec.in,Demo@Pass1234
+HOD,Dr. Aravind Ravichandran,Prince Shri Venkateshwara Padmavathy Engineering College,Computer Science and Engineering,Professor & Head,hod.cse@psvpec.in,Demo@Pass1234
+STAFF,Dr. Balaji Chandrasekaran,Prince Shri Venkateshwara Padmavathy Engineering College,Computer Science and Engineering,Professor,balaji.chandrasekaran.cse@psvpec.in,Demo@Pass1234
+STAFF,Dr. Chitra Kumar,Prince Shri Venkateshwara Padmavathy Engineering College,Computer Science and Engineering,Associate Professor,chitra.kumar.cse@psvpec.in,Demo@Pass1234
+STAFF,Prof. Deepika Aravind,Prince Shri Venkateshwara Padmavathy Engineering College,Computer Science and Engineering,Associate Professor,deepika.aravind.cse@psvpec.in,Demo@Pass1234
+STAFF,Prof. Ezhilarasi Shankar,Prince Shri Venkateshwara Padmavathy Engineering College,Computer Science and Engineering,Assistant Professor,ezhilarasi.shankar.cse@psvpec.in,Demo@Pass1234
+STAFF,Prof. Ganesh Venkatesh,Prince Shri Venkateshwara Padmavathy Engineering College,Computer Science and Engineering,Assistant Professor,ganesh.venkatesh.cse@psvpec.in,Demo@Pass1234
+STAFF,Prof. Harikrishnan Rajan,Prince Shri Venkateshwara Padmavathy Engineering College,Computer Science and Engineering,Assistant Professor,harikrishnan.rajan.cse@psvpec.in,Demo@Pass1234
+HOD,Dr. Indira Ravichandran,Prince Shri Venkateshwara Padmavathy Engineering College,Cyber Security,Professor & Head,hod.cys@psvpec.in,Demo@Pass1234
+STAFF,Dr. Janakiraman Chandrasekaran,Prince Shri Venkateshwara Padmavathy Engineering College,Cyber Security,Professor,janakiraman.chandrasekaran.cys@psvpec.in,Demo@Pass1234
+STAFF,Dr. Karthik Kumar,Prince Shri Venkateshwara Padmavathy Engineering College,Cyber Security,Associate Professor,karthik.kumar.cys@psvpec.in,Demo@Pass1234
+STAFF,Prof. Lavanya Aravind,Prince Shri Venkateshwara Padmavathy Engineering College,Cyber Security,Associate Professor,lavanya.aravind.cys@psvpec.in,Demo@Pass1234
+STAFF,Prof. Malathi Shankar,Prince Shri Venkateshwara Padmavathy Engineering College,Cyber Security,Assistant Professor,malathi.shankar.cys@psvpec.in,Demo@Pass1234
+STAFF,Prof. Nandhini Venkatesh,Prince Shri Venkateshwara Padmavathy Engineering College,Cyber Security,Assistant Professor,nandhini.venkatesh.cys@psvpec.in,Demo@Pass1234
+STAFF,Prof. Padma Rajan,Prince Shri Venkateshwara Padmavathy Engineering College,Cyber Security,Assistant Professor,padma.rajan.cys@psvpec.in,Demo@Pass1234
+HOD,Dr. Rajeshwari Ravichandran,Prince Shri Venkateshwara Padmavathy Engineering College,Electrical and Electronics Engineering,Professor & Head,hod.eee@psvpec.in,Demo@Pass1234
+STAFF,Dr. Senthil Chandrasekaran,Prince Shri Venkateshwara Padmavathy Engineering College,Electrical and Electronics Engineering,Professor,senthil.chandrasekaran.eee@psvpec.in,Demo@Pass1234
+STAFF,Dr. Thirunavukkarasu Kumar,Prince Shri Venkateshwara Padmavathy Engineering College,Electrical and Electronics Engineering,Associate Professor,thirunavukkarasu.kumar.eee@psvpec.in,Demo@Pass1234
+STAFF,Prof. Usharani Aravind,Prince Shri Venkateshwara Padmavathy Engineering College,Electrical and Electronics Engineering,Associate Professor,usharani.aravind.eee@psvpec.in,Demo@Pass1234
+STAFF,Prof. Venkatesan Shankar,Prince Shri Venkateshwara Padmavathy Engineering College,Electrical and Electronics Engineering,Assistant Professor,venkatesan.shankar.eee@psvpec.in,Demo@Pass1234
+STAFF,Prof. Vidya Venkatesh,Prince Shri Venkateshwara Padmavathy Engineering College,Electrical and Electronics Engineering,Assistant Professor,vidya.venkatesh.eee@psvpec.in,Demo@Pass1234
+STAFF,Prof. Anitha Rajan,Prince Shri Venkateshwara Padmavathy Engineering College,Electrical and Electronics Engineering,Assistant Professor,anitha.rajan.eee@psvpec.in,Demo@Pass1234
+HOD,Dr. Divya Ravichandran,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Communication Engineering,Professor & Head,hod.ece@psvpec.in,Demo@Pass1234
+STAFF,Dr. Nithya Chandrasekaran,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Communication Engineering,Professor,nithya.chandrasekaran.ece@psvpec.in,Demo@Pass1234
+STAFF,Dr. Suresh Kumar,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Communication Engineering,Associate Professor,suresh.kumar.ece@psvpec.in,Demo@Pass1234
+STAFF,Prof. Swathi Aravind,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Communication Engineering,Associate Professor,swathi.aravind.ece@psvpec.in,Demo@Pass1234
+STAFF,Prof. Vignesh Shankar,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Communication Engineering,Assistant Professor,vignesh.shankar.ece@psvpec.in,Demo@Pass1234
+STAFF,Prof. Manikandan Venkatesh,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Communication Engineering,Assistant Professor,manikandan.venkatesh.ece@psvpec.in,Demo@Pass1234
+STAFF,Prof. Pushpalatha Rajan,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Communication Engineering,Assistant Professor,pushpalatha.rajan.ece@psvpec.in,Demo@Pass1234
+HOD,Dr. Chinnadurai Ravichandran,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Instrumentation Engineering,Professor & Head,hod.eie@psvpec.in,Demo@Pass1234
+STAFF,Dr. Kamalakannan Chandrasekaran,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Instrumentation Engineering,Professor,kamalakannan.chandrasekaran.eie@psvpec.in,Demo@Pass1234
+STAFF,Dr. Nithyasri Kumar,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Instrumentation Engineering,Associate Professor,nithyasri.kumar.eie@psvpec.in,Demo@Pass1234
+STAFF,Prof. Karthikeyan Aravind,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Instrumentation Engineering,Associate Professor,karthikeyan.aravind.eie@psvpec.in,Demo@Pass1234
+STAFF,Prof. Meenakshi Shankar,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,meenakshi.shankar.eie@psvpec.in,Demo@Pass1234
+STAFF,Prof. Pradeep Venkatesh,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,pradeep.venkatesh.eie@psvpec.in,Demo@Pass1234
+STAFF,Prof. Kavitha Rajan,Prince Shri Venkateshwara Padmavathy Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,kavitha.rajan.eie@psvpec.in,Demo@Pass1234
+HOD,Dr. Revathi Ravichandran,Prince Shri Venkateshwara Padmavathy Engineering College,Information Technology,Professor & Head,hod.it@psvpec.in,Demo@Pass1234
+STAFF,Dr. Saravanan Chandrasekaran,Prince Shri Venkateshwara Padmavathy Engineering College,Information Technology,Professor,saravanan.chandrasekaran.it@psvpec.in,Demo@Pass1234
+STAFF,Dr. Senthilkumar Kumar,Prince Shri Venkateshwara Padmavathy Engineering College,Information Technology,Associate Professor,senthilkumar.kumar.it@psvpec.in,Demo@Pass1234
+STAFF,Prof. Priya Aravind,Prince Shri Venkateshwara Padmavathy Engineering College,Information Technology,Associate Professor,priya.aravind.it@psvpec.in,Demo@Pass1234
+STAFF,Prof. Murugan Shankar,Prince Shri Venkateshwara Padmavathy Engineering College,Information Technology,Assistant Professor,murugan.shankar.it@psvpec.in,Demo@Pass1234
+STAFF,Prof. Sivakumar Venkatesh,Prince Shri Venkateshwara Padmavathy Engineering College,Information Technology,Assistant Professor,sivakumar.venkatesh.it@psvpec.in,Demo@Pass1234
+STAFF,Prof. Deepa Rajan,Prince Shri Venkateshwara Padmavathy Engineering College,Information Technology,Assistant Professor,deepa.rajan.it@psvpec.in,Demo@Pass1234
+HOD,Dr. Uma Ravichandran,Prince Shri Venkateshwara Padmavathy Engineering College,Mechanical Engineering,Professor & Head,hod.mech@psvpec.in,Demo@Pass1234
+STAFF,Dr. Thangaraj Chandrasekaran,Prince Shri Venkateshwara Padmavathy Engineering College,Mechanical Engineering,Professor,thangaraj.chandrasekaran.mech@psvpec.in,Demo@Pass1234
+STAFF,Dr. Jayaprakash Kumar,Prince Shri Venkateshwara Padmavathy Engineering College,Mechanical Engineering,Associate Professor,jayaprakash.kumar.mech@psvpec.in,Demo@Pass1234
+STAFF,Prof. Subashini Aravind,Prince Shri Venkateshwara Padmavathy Engineering College,Mechanical Engineering,Associate Professor,subashini.aravind.mech@psvpec.in,Demo@Pass1234
+STAFF,Prof. Ramesh Shankar,Prince Shri Venkateshwara Padmavathy Engineering College,Mechanical Engineering,Assistant Professor,ramesh.shankar.mech@psvpec.in,Demo@Pass1234
+STAFF,Prof. Sundar Venkatesh,Prince Shri Venkateshwara Padmavathy Engineering College,Mechanical Engineering,Assistant Professor,sundar.venkatesh.mech@psvpec.in,Demo@Pass1234
+STAFF,Prof. Lakshmi Rajan,Prince Shri Venkateshwara Padmavathy Engineering College,Mechanical Engineering,Assistant Professor,lakshmi.rajan.mech@psvpec.in,Demo@Pass1234
+HOD,Dr. Narayanan Ravichandran,Prince Shri Venkateshwara Padmavathy Engineering College,Medical Electronics,Professor & Head,hod.mede@psvpec.in,Demo@Pass1234
+STAFF,Dr. Subramanian Chandrasekaran,Prince Shri Venkateshwara Padmavathy Engineering College,Medical Electronics,Professor,subramanian.chandrasekaran.mede@psvpec.in,Demo@Pass1234
+STAFF,Dr. Krishnamoorthy Kumar,Prince Shri Venkateshwara Padmavathy Engineering College,Medical Electronics,Associate Professor,krishnamoorthy.kumar.mede@psvpec.in,Demo@Pass1234
+STAFF,Prof. Chandrasekaran Aravind,Prince Shri Venkateshwara Padmavathy Engineering College,Medical Electronics,Associate Professor,chandrasekaran.aravind.mede@psvpec.in,Demo@Pass1234
+STAFF,Prof. Anand Shankar,Prince Shri Venkateshwara Padmavathy Engineering College,Medical Electronics,Assistant Professor,anand.shankar.mede@psvpec.in,Demo@Pass1234
+STAFF,Prof. Bharathi Venkatesh,Prince Shri Venkateshwara Padmavathy Engineering College,Medical Electronics,Assistant Professor,bharathi.venkatesh.mede@psvpec.in,Demo@Pass1234
+STAFF,Prof. Dinesh Rajan,Prince Shri Venkateshwara Padmavathy Engineering College,Medical Electronics,Assistant Professor,dinesh.rajan.mede@psvpec.in,Demo@Pass1234
+HOD,Dr. Gayathri Ravichandran,Easwari Engineering College,Agricultural Engineering,Professor & Head,hod.agri@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Hemalatha Chandrasekaran,Easwari Engineering College,Agricultural Engineering,Professor,hemalatha.chandrasekaran.agri@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Jagadish Kumar,Easwari Engineering College,Agricultural Engineering,Associate Professor,jagadish.kumar.agri@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Kalpana Aravind,Easwari Engineering College,Agricultural Engineering,Associate Professor,kalpana.aravind.agri@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Logesh Shankar,Easwari Engineering College,Agricultural Engineering,Assistant Professor,logesh.shankar.agri@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Mohan Venkatesh,Easwari Engineering College,Agricultural Engineering,Assistant Professor,mohan.venkatesh.agri@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Nirmala Rajan,Easwari Engineering College,Agricultural Engineering,Assistant Professor,nirmala.rajan.agri@eec.srmrmp.edu.in,Demo@Pass1234
+HOD,Dr. Prakash Ravichandran,Easwari Engineering College,Artificial Intelligence and Data Science,Professor & Head,hod.aids@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Radhika Chandrasekaran,Easwari Engineering College,Artificial Intelligence and Data Science,Professor,radhika.chandrasekaran.aids@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Sathish Kumar,Easwari Engineering College,Artificial Intelligence and Data Science,Associate Professor,sathish.kumar.aids@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Tamilselvi Aravind,Easwari Engineering College,Artificial Intelligence and Data Science,Associate Professor,tamilselvi.aravind.aids@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Vasanth Shankar,Easwari Engineering College,Artificial Intelligence and Data Science,Assistant Professor,vasanth.shankar.aids@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Yamuna Venkatesh,Easwari Engineering College,Artificial Intelligence and Data Science,Assistant Professor,yamuna.venkatesh.aids@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Aravind Balasubramanian,Easwari Engineering College,Artificial Intelligence and Data Science,Assistant Professor,aravind.balasubramanian.aids@eec.srmrmp.edu.in,Demo@Pass1234
+HOD,Dr. Balaji Sundaram,Easwari Engineering College,Civil Engineering,Professor & Head,hod.civil@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Chitra Raman,Easwari Engineering College,Civil Engineering,Professor,chitra.raman.civil@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Deepika Sivaprakasam,Easwari Engineering College,Civil Engineering,Associate Professor,deepika.sivaprakasam.civil@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Ezhilarasi Murugan,Easwari Engineering College,Civil Engineering,Associate Professor,ezhilarasi.murugan.civil@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Ganesh Iyer,Easwari Engineering College,Civil Engineering,Assistant Professor,ganesh.iyer.civil@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Harikrishnan Ganesan,Easwari Engineering College,Civil Engineering,Assistant Professor,harikrishnan.ganesan.civil@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Indira Balasubramanian,Easwari Engineering College,Civil Engineering,Assistant Professor,indira.balasubramanian.civil@eec.srmrmp.edu.in,Demo@Pass1234
+HOD,Dr. Janakiraman Sundaram,Easwari Engineering College,Computer Science and Engineering,Professor & Head,hod.cse@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Karthik Raman,Easwari Engineering College,Computer Science and Engineering,Professor,karthik.raman.cse@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Lavanya Sivaprakasam,Easwari Engineering College,Computer Science and Engineering,Associate Professor,lavanya.sivaprakasam.cse@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Malathi Murugan,Easwari Engineering College,Computer Science and Engineering,Associate Professor,malathi.murugan.cse@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Nandhini Iyer,Easwari Engineering College,Computer Science and Engineering,Assistant Professor,nandhini.iyer.cse@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Padma Ganesan,Easwari Engineering College,Computer Science and Engineering,Assistant Professor,padma.ganesan.cse@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Rajeshwari Balasubramanian,Easwari Engineering College,Computer Science and Engineering,Assistant Professor,rajeshwari.balasubramanian.cse@eec.srmrmp.edu.in,Demo@Pass1234
+HOD,Dr. Senthil Sundaram,Easwari Engineering College,Cyber Security,Professor & Head,hod.cys@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Thirunavukkarasu Raman,Easwari Engineering College,Cyber Security,Professor,thirunavukkarasu.raman.cys@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Usharani Sivaprakasam,Easwari Engineering College,Cyber Security,Associate Professor,usharani.sivaprakasam.cys@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Venkatesan Murugan,Easwari Engineering College,Cyber Security,Associate Professor,venkatesan.murugan.cys@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Vidya Iyer,Easwari Engineering College,Cyber Security,Assistant Professor,vidya.iyer.cys@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Anitha Ganesan,Easwari Engineering College,Cyber Security,Assistant Professor,anitha.ganesan.cys@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Divya Balasubramanian,Easwari Engineering College,Cyber Security,Assistant Professor,divya.balasubramanian.cys@eec.srmrmp.edu.in,Demo@Pass1234
+HOD,Dr. Nithya Sundaram,Easwari Engineering College,Electrical and Electronics Engineering,Professor & Head,hod.eee@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Suresh Raman,Easwari Engineering College,Electrical and Electronics Engineering,Professor,suresh.raman.eee@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Swathi Sivaprakasam,Easwari Engineering College,Electrical and Electronics Engineering,Associate Professor,swathi.sivaprakasam.eee@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Vignesh Murugan,Easwari Engineering College,Electrical and Electronics Engineering,Associate Professor,vignesh.murugan.eee@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Manikandan Iyer,Easwari Engineering College,Electrical and Electronics Engineering,Assistant Professor,manikandan.iyer.eee@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Pushpalatha Ganesan,Easwari Engineering College,Electrical and Electronics Engineering,Assistant Professor,pushpalatha.ganesan.eee@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Chinnadurai Balasubramanian,Easwari Engineering College,Electrical and Electronics Engineering,Assistant Professor,chinnadurai.balasubramanian.eee@eec.srmrmp.edu.in,Demo@Pass1234
+HOD,Dr. Kamalakannan Sundaram,Easwari Engineering College,Electronics and Communication Engineering,Professor & Head,hod.ece@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Nithyasri Raman,Easwari Engineering College,Electronics and Communication Engineering,Professor,nithyasri.raman.ece@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Karthikeyan Sivaprakasam,Easwari Engineering College,Electronics and Communication Engineering,Associate Professor,karthikeyan.sivaprakasam.ece@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Meenakshi Murugan,Easwari Engineering College,Electronics and Communication Engineering,Associate Professor,meenakshi.murugan.ece@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Pradeep Iyer,Easwari Engineering College,Electronics and Communication Engineering,Assistant Professor,pradeep.iyer.ece@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Kavitha Ganesan,Easwari Engineering College,Electronics and Communication Engineering,Assistant Professor,kavitha.ganesan.ece@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Revathi Balasubramanian,Easwari Engineering College,Electronics and Communication Engineering,Assistant Professor,revathi.balasubramanian.ece@eec.srmrmp.edu.in,Demo@Pass1234
+HOD,Dr. Saravanan Sundaram,Easwari Engineering College,Electronics and Instrumentation Engineering,Professor & Head,hod.eie@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Senthilkumar Raman,Easwari Engineering College,Electronics and Instrumentation Engineering,Professor,senthilkumar.raman.eie@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Priya Sivaprakasam,Easwari Engineering College,Electronics and Instrumentation Engineering,Associate Professor,priya.sivaprakasam.eie@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Murugan Murugan,Easwari Engineering College,Electronics and Instrumentation Engineering,Associate Professor,murugan.murugan.eie@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Sivakumar Iyer,Easwari Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,sivakumar.iyer.eie@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Deepa Ganesan,Easwari Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,deepa.ganesan.eie@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Uma Balasubramanian,Easwari Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,uma.balasubramanian.eie@eec.srmrmp.edu.in,Demo@Pass1234
+HOD,Dr. Thangaraj Sundaram,Easwari Engineering College,Information Technology,Professor & Head,hod.it@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Jayaprakash Raman,Easwari Engineering College,Information Technology,Professor,jayaprakash.raman.it@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Subashini Sivaprakasam,Easwari Engineering College,Information Technology,Associate Professor,subashini.sivaprakasam.it@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Ramesh Murugan,Easwari Engineering College,Information Technology,Associate Professor,ramesh.murugan.it@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Sundar Iyer,Easwari Engineering College,Information Technology,Assistant Professor,sundar.iyer.it@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Lakshmi Ganesan,Easwari Engineering College,Information Technology,Assistant Professor,lakshmi.ganesan.it@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Narayanan Balasubramanian,Easwari Engineering College,Information Technology,Assistant Professor,narayanan.balasubramanian.it@eec.srmrmp.edu.in,Demo@Pass1234
+HOD,Dr. Subramanian Sundaram,Easwari Engineering College,Mechanical Engineering,Professor & Head,hod.mech@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Krishnamoorthy Raman,Easwari Engineering College,Mechanical Engineering,Professor,krishnamoorthy.raman.mech@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Chandrasekaran Sivaprakasam,Easwari Engineering College,Mechanical Engineering,Associate Professor,chandrasekaran.sivaprakasam.mech@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Anand Murugan,Easwari Engineering College,Mechanical Engineering,Associate Professor,anand.murugan.mech@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Bharathi Iyer,Easwari Engineering College,Mechanical Engineering,Assistant Professor,bharathi.iyer.mech@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Dinesh Ganesan,Easwari Engineering College,Mechanical Engineering,Assistant Professor,dinesh.ganesan.mech@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Gayathri Balasubramanian,Easwari Engineering College,Mechanical Engineering,Assistant Professor,gayathri.balasubramanian.mech@eec.srmrmp.edu.in,Demo@Pass1234
+HOD,Dr. Hemalatha Sundaram,Easwari Engineering College,Medical Electronics,Professor & Head,hod.mede@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Jagadish Raman,Easwari Engineering College,Medical Electronics,Professor,jagadish.raman.mede@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Dr. Kalpana Sivaprakasam,Easwari Engineering College,Medical Electronics,Associate Professor,kalpana.sivaprakasam.mede@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Logesh Murugan,Easwari Engineering College,Medical Electronics,Associate Professor,logesh.murugan.mede@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Mohan Iyer,Easwari Engineering College,Medical Electronics,Assistant Professor,mohan.iyer.mede@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Nirmala Ganesan,Easwari Engineering College,Medical Electronics,Assistant Professor,nirmala.ganesan.mede@eec.srmrmp.edu.in,Demo@Pass1234
+STAFF,Prof. Prakash Balasubramanian,Easwari Engineering College,Medical Electronics,Assistant Professor,prakash.balasubramanian.mede@eec.srmrmp.edu.in,Demo@Pass1234
+HOD,Dr. Radhika Sundaram,Sri Sairam Engineering College,Agricultural Engineering,Professor & Head,hod.agri@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Sathish Raman,Sri Sairam Engineering College,Agricultural Engineering,Professor,sathish.raman.agri@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Tamilselvi Sivaprakasam,Sri Sairam Engineering College,Agricultural Engineering,Associate Professor,tamilselvi.sivaprakasam.agri@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Vasanth Murugan,Sri Sairam Engineering College,Agricultural Engineering,Associate Professor,vasanth.murugan.agri@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Yamuna Iyer,Sri Sairam Engineering College,Agricultural Engineering,Assistant Professor,yamuna.iyer.agri@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Aravind Muthukumar,Sri Sairam Engineering College,Agricultural Engineering,Assistant Professor,aravind.muthukumar.agri@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Balaji Srinivasan,Sri Sairam Engineering College,Agricultural Engineering,Assistant Professor,balaji.srinivasan.agri@sairam.edu.in,Demo@Pass1234
+HOD,Dr. Chitra Perumal,Sri Sairam Engineering College,Artificial Intelligence and Data Science,Professor & Head,hod.aids@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Deepika Krishnamoorthy,Sri Sairam Engineering College,Artificial Intelligence and Data Science,Professor,deepika.krishnamoorthy.aids@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Ezhilarasi Annadurai,Sri Sairam Engineering College,Artificial Intelligence and Data Science,Associate Professor,ezhilarasi.annadurai.aids@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Ganesh Maheswari,Sri Sairam Engineering College,Artificial Intelligence and Data Science,Associate Professor,ganesh.maheswari.aids@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Harikrishnan Menon,Sri Sairam Engineering College,Artificial Intelligence and Data Science,Assistant Professor,harikrishnan.menon.aids@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Indira Muthukumar,Sri Sairam Engineering College,Artificial Intelligence and Data Science,Assistant Professor,indira.muthukumar.aids@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Janakiraman Srinivasan,Sri Sairam Engineering College,Artificial Intelligence and Data Science,Assistant Professor,janakiraman.srinivasan.aids@sairam.edu.in,Demo@Pass1234
+HOD,Dr. Karthik Perumal,Sri Sairam Engineering College,Civil Engineering,Professor & Head,hod.civil@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Lavanya Krishnamoorthy,Sri Sairam Engineering College,Civil Engineering,Professor,lavanya.krishnamoorthy.civil@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Malathi Annadurai,Sri Sairam Engineering College,Civil Engineering,Associate Professor,malathi.annadurai.civil@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Nandhini Maheswari,Sri Sairam Engineering College,Civil Engineering,Associate Professor,nandhini.maheswari.civil@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Padma Menon,Sri Sairam Engineering College,Civil Engineering,Assistant Professor,padma.menon.civil@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Rajeshwari Muthukumar,Sri Sairam Engineering College,Civil Engineering,Assistant Professor,rajeshwari.muthukumar.civil@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Senthil Srinivasan,Sri Sairam Engineering College,Civil Engineering,Assistant Professor,senthil.srinivasan.civil@sairam.edu.in,Demo@Pass1234
+HOD,Dr. Thirunavukkarasu Perumal,Sri Sairam Engineering College,Computer Science and Engineering,Professor & Head,hod.cse@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Usharani Krishnamoorthy,Sri Sairam Engineering College,Computer Science and Engineering,Professor,usharani.krishnamoorthy.cse@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Venkatesan Annadurai,Sri Sairam Engineering College,Computer Science and Engineering,Associate Professor,venkatesan.annadurai.cse@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Vidya Maheswari,Sri Sairam Engineering College,Computer Science and Engineering,Associate Professor,vidya.maheswari.cse@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Anitha Menon,Sri Sairam Engineering College,Computer Science and Engineering,Assistant Professor,anitha.menon.cse@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Divya Muthukumar,Sri Sairam Engineering College,Computer Science and Engineering,Assistant Professor,divya.muthukumar.cse@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Nithya Srinivasan,Sri Sairam Engineering College,Computer Science and Engineering,Assistant Professor,nithya.srinivasan.cse@sairam.edu.in,Demo@Pass1234
+HOD,Dr. Suresh Perumal,Sri Sairam Engineering College,Cyber Security,Professor & Head,hod.cys@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Swathi Krishnamoorthy,Sri Sairam Engineering College,Cyber Security,Professor,swathi.krishnamoorthy.cys@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Vignesh Annadurai,Sri Sairam Engineering College,Cyber Security,Associate Professor,vignesh.annadurai.cys@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Manikandan Maheswari,Sri Sairam Engineering College,Cyber Security,Associate Professor,manikandan.maheswari.cys@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Pushpalatha Menon,Sri Sairam Engineering College,Cyber Security,Assistant Professor,pushpalatha.menon.cys@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Chinnadurai Muthukumar,Sri Sairam Engineering College,Cyber Security,Assistant Professor,chinnadurai.muthukumar.cys@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Kamalakannan Srinivasan,Sri Sairam Engineering College,Cyber Security,Assistant Professor,kamalakannan.srinivasan.cys@sairam.edu.in,Demo@Pass1234
+HOD,Dr. Nithyasri Perumal,Sri Sairam Engineering College,Electrical and Electronics Engineering,Professor & Head,hod.eee@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Karthikeyan Krishnamoorthy,Sri Sairam Engineering College,Electrical and Electronics Engineering,Professor,karthikeyan.krishnamoorthy.eee@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Meenakshi Annadurai,Sri Sairam Engineering College,Electrical and Electronics Engineering,Associate Professor,meenakshi.annadurai.eee@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Pradeep Maheswari,Sri Sairam Engineering College,Electrical and Electronics Engineering,Associate Professor,pradeep.maheswari.eee@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Kavitha Menon,Sri Sairam Engineering College,Electrical and Electronics Engineering,Assistant Professor,kavitha.menon.eee@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Revathi Muthukumar,Sri Sairam Engineering College,Electrical and Electronics Engineering,Assistant Professor,revathi.muthukumar.eee@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Saravanan Srinivasan,Sri Sairam Engineering College,Electrical and Electronics Engineering,Assistant Professor,saravanan.srinivasan.eee@sairam.edu.in,Demo@Pass1234
+HOD,Dr. Senthilkumar Perumal,Sri Sairam Engineering College,Electronics and Communication Engineering,Professor & Head,hod.ece@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Priya Krishnamoorthy,Sri Sairam Engineering College,Electronics and Communication Engineering,Professor,priya.krishnamoorthy.ece@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Murugan Annadurai,Sri Sairam Engineering College,Electronics and Communication Engineering,Associate Professor,murugan.annadurai.ece@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Sivakumar Maheswari,Sri Sairam Engineering College,Electronics and Communication Engineering,Associate Professor,sivakumar.maheswari.ece@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Deepa Menon,Sri Sairam Engineering College,Electronics and Communication Engineering,Assistant Professor,deepa.menon.ece@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Uma Muthukumar,Sri Sairam Engineering College,Electronics and Communication Engineering,Assistant Professor,uma.muthukumar.ece@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Thangaraj Srinivasan,Sri Sairam Engineering College,Electronics and Communication Engineering,Assistant Professor,thangaraj.srinivasan.ece@sairam.edu.in,Demo@Pass1234
+HOD,Dr. Jayaprakash Perumal,Sri Sairam Engineering College,Electronics and Instrumentation Engineering,Professor & Head,hod.eie@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Subashini Krishnamoorthy,Sri Sairam Engineering College,Electronics and Instrumentation Engineering,Professor,subashini.krishnamoorthy.eie@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Ramesh Annadurai,Sri Sairam Engineering College,Electronics and Instrumentation Engineering,Associate Professor,ramesh.annadurai.eie@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Sundar Maheswari,Sri Sairam Engineering College,Electronics and Instrumentation Engineering,Associate Professor,sundar.maheswari.eie@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Lakshmi Menon,Sri Sairam Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,lakshmi.menon.eie@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Narayanan Muthukumar,Sri Sairam Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,narayanan.muthukumar.eie@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Subramanian Srinivasan,Sri Sairam Engineering College,Electronics and Instrumentation Engineering,Assistant Professor,subramanian.srinivasan.eie@sairam.edu.in,Demo@Pass1234
+HOD,Dr. Krishnamoorthy Perumal,Sri Sairam Engineering College,Information Technology,Professor & Head,hod.it@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Chandrasekaran Krishnamoorthy,Sri Sairam Engineering College,Information Technology,Professor,chandrasekaran.krishnamoorthy.it@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Anand Annadurai,Sri Sairam Engineering College,Information Technology,Associate Professor,anand.annadurai.it@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Bharathi Maheswari,Sri Sairam Engineering College,Information Technology,Associate Professor,bharathi.maheswari.it@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Dinesh Menon,Sri Sairam Engineering College,Information Technology,Assistant Professor,dinesh.menon.it@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Gayathri Muthukumar,Sri Sairam Engineering College,Information Technology,Assistant Professor,gayathri.muthukumar.it@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Hemalatha Srinivasan,Sri Sairam Engineering College,Information Technology,Assistant Professor,hemalatha.srinivasan.it@sairam.edu.in,Demo@Pass1234
+HOD,Dr. Jagadish Perumal,Sri Sairam Engineering College,Mechanical Engineering,Professor & Head,hod.mech@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Kalpana Krishnamoorthy,Sri Sairam Engineering College,Mechanical Engineering,Professor,kalpana.krishnamoorthy.mech@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Logesh Annadurai,Sri Sairam Engineering College,Mechanical Engineering,Associate Professor,logesh.annadurai.mech@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Mohan Maheswari,Sri Sairam Engineering College,Mechanical Engineering,Associate Professor,mohan.maheswari.mech@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Nirmala Menon,Sri Sairam Engineering College,Mechanical Engineering,Assistant Professor,nirmala.menon.mech@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Prakash Muthukumar,Sri Sairam Engineering College,Mechanical Engineering,Assistant Professor,prakash.muthukumar.mech@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Radhika Srinivasan,Sri Sairam Engineering College,Mechanical Engineering,Assistant Professor,radhika.srinivasan.mech@sairam.edu.in,Demo@Pass1234
+HOD,Dr. Sathish Perumal,Sri Sairam Engineering College,Medical Electronics,Professor & Head,hod.mede@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Tamilselvi Krishnamoorthy,Sri Sairam Engineering College,Medical Electronics,Professor,tamilselvi.krishnamoorthy.mede@sairam.edu.in,Demo@Pass1234
+STAFF,Dr. Vasanth Annadurai,Sri Sairam Engineering College,Medical Electronics,Associate Professor,vasanth.annadurai.mede@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Yamuna Maheswari,Sri Sairam Engineering College,Medical Electronics,Associate Professor,yamuna.maheswari.mede@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Aravind Krishnan,Sri Sairam Engineering College,Medical Electronics,Assistant Professor,aravind.krishnan.mede@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Balaji Subramaniam,Sri Sairam Engineering College,Medical Electronics,Assistant Professor,balaji.subramaniam.mede@sairam.edu.in,Demo@Pass1234
+STAFF,Prof. Chitra Gopalan,Sri Sairam Engineering College,Medical Electronics,Assistant Professor,chitra.gopalan.mede@sairam.edu.in,Demo@Pass1234
+HOD,Dr. Deepika Venkataraman,"Anna University Regional Campus, Coimbatore",Agricultural Engineering,Professor & Head,hod.agri@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Ezhilarasi Tamilarasan,"Anna University Regional Campus, Coimbatore",Agricultural Engineering,Professor,ezhilarasi.tamilarasan.agri@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Ganesh Vairamuthu,"Anna University Regional Campus, Coimbatore",Agricultural Engineering,Associate Professor,ganesh.vairamuthu.agri@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Harikrishnan Jayaprakash,"Anna University Regional Campus, Coimbatore",Agricultural Engineering,Associate Professor,harikrishnan.jayaprakash.agri@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Indira Krishnan,"Anna University Regional Campus, Coimbatore",Agricultural Engineering,Assistant Professor,indira.krishnan.agri@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Janakiraman Subramaniam,"Anna University Regional Campus, Coimbatore",Agricultural Engineering,Assistant Professor,janakiraman.subramaniam.agri@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Karthik Gopalan,"Anna University Regional Campus, Coimbatore",Agricultural Engineering,Assistant Professor,karthik.gopalan.agri@aurcc.ac.in,Demo@Pass1234
+HOD,Dr. Lavanya Venkataraman,"Anna University Regional Campus, Coimbatore",Artificial Intelligence and Data Science,Professor & Head,hod.aids@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Malathi Tamilarasan,"Anna University Regional Campus, Coimbatore",Artificial Intelligence and Data Science,Professor,malathi.tamilarasan.aids@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Nandhini Vairamuthu,"Anna University Regional Campus, Coimbatore",Artificial Intelligence and Data Science,Associate Professor,nandhini.vairamuthu.aids@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Padma Jayaprakash,"Anna University Regional Campus, Coimbatore",Artificial Intelligence and Data Science,Associate Professor,padma.jayaprakash.aids@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Rajeshwari Krishnan,"Anna University Regional Campus, Coimbatore",Artificial Intelligence and Data Science,Assistant Professor,rajeshwari.krishnan.aids@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Senthil Subramaniam,"Anna University Regional Campus, Coimbatore",Artificial Intelligence and Data Science,Assistant Professor,senthil.subramaniam.aids@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Thirunavukkarasu Gopalan,"Anna University Regional Campus, Coimbatore",Artificial Intelligence and Data Science,Assistant Professor,thirunavukkarasu.gopalan.aids@aurcc.ac.in,Demo@Pass1234
+HOD,Dr. Usharani Venkataraman,"Anna University Regional Campus, Coimbatore",Civil Engineering,Professor & Head,hod.civil@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Venkatesan Tamilarasan,"Anna University Regional Campus, Coimbatore",Civil Engineering,Professor,venkatesan.tamilarasan.civil@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Vidya Vairamuthu,"Anna University Regional Campus, Coimbatore",Civil Engineering,Associate Professor,vidya.vairamuthu.civil@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Anitha Jayaprakash,"Anna University Regional Campus, Coimbatore",Civil Engineering,Associate Professor,anitha.jayaprakash.civil@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Divya Krishnan,"Anna University Regional Campus, Coimbatore",Civil Engineering,Assistant Professor,divya.krishnan.civil@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Nithya Subramaniam,"Anna University Regional Campus, Coimbatore",Civil Engineering,Assistant Professor,nithya.subramaniam.civil@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Suresh Gopalan,"Anna University Regional Campus, Coimbatore",Civil Engineering,Assistant Professor,suresh.gopalan.civil@aurcc.ac.in,Demo@Pass1234
+HOD,Dr. Swathi Venkataraman,"Anna University Regional Campus, Coimbatore",Computer Science and Engineering,Professor & Head,hod.cse@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Vignesh Tamilarasan,"Anna University Regional Campus, Coimbatore",Computer Science and Engineering,Professor,vignesh.tamilarasan.cse@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Manikandan Vairamuthu,"Anna University Regional Campus, Coimbatore",Computer Science and Engineering,Associate Professor,manikandan.vairamuthu.cse@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Pushpalatha Jayaprakash,"Anna University Regional Campus, Coimbatore",Computer Science and Engineering,Associate Professor,pushpalatha.jayaprakash.cse@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Chinnadurai Krishnan,"Anna University Regional Campus, Coimbatore",Computer Science and Engineering,Assistant Professor,chinnadurai.krishnan.cse@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Kamalakannan Subramaniam,"Anna University Regional Campus, Coimbatore",Computer Science and Engineering,Assistant Professor,kamalakannan.subramaniam.cse@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Nithyasri Gopalan,"Anna University Regional Campus, Coimbatore",Computer Science and Engineering,Assistant Professor,nithyasri.gopalan.cse@aurcc.ac.in,Demo@Pass1234
+HOD,Dr. Karthikeyan Venkataraman,"Anna University Regional Campus, Coimbatore",Cyber Security,Professor & Head,hod.cys@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Meenakshi Tamilarasan,"Anna University Regional Campus, Coimbatore",Cyber Security,Professor,meenakshi.tamilarasan.cys@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Pradeep Vairamuthu,"Anna University Regional Campus, Coimbatore",Cyber Security,Associate Professor,pradeep.vairamuthu.cys@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Kavitha Jayaprakash,"Anna University Regional Campus, Coimbatore",Cyber Security,Associate Professor,kavitha.jayaprakash.cys@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Revathi Krishnan,"Anna University Regional Campus, Coimbatore",Cyber Security,Assistant Professor,revathi.krishnan.cys@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Saravanan Subramaniam,"Anna University Regional Campus, Coimbatore",Cyber Security,Assistant Professor,saravanan.subramaniam.cys@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Senthilkumar Gopalan,"Anna University Regional Campus, Coimbatore",Cyber Security,Assistant Professor,senthilkumar.gopalan.cys@aurcc.ac.in,Demo@Pass1234
+HOD,Dr. Priya Venkataraman,"Anna University Regional Campus, Coimbatore",Electrical and Electronics Engineering,Professor & Head,hod.eee@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Murugan Tamilarasan,"Anna University Regional Campus, Coimbatore",Electrical and Electronics Engineering,Professor,murugan.tamilarasan.eee@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Sivakumar Vairamuthu,"Anna University Regional Campus, Coimbatore",Electrical and Electronics Engineering,Associate Professor,sivakumar.vairamuthu.eee@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Deepa Jayaprakash,"Anna University Regional Campus, Coimbatore",Electrical and Electronics Engineering,Associate Professor,deepa.jayaprakash.eee@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Uma Krishnan,"Anna University Regional Campus, Coimbatore",Electrical and Electronics Engineering,Assistant Professor,uma.krishnan.eee@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Thangaraj Subramaniam,"Anna University Regional Campus, Coimbatore",Electrical and Electronics Engineering,Assistant Professor,thangaraj.subramaniam.eee@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Jayaprakash Gopalan,"Anna University Regional Campus, Coimbatore",Electrical and Electronics Engineering,Assistant Professor,jayaprakash.gopalan.eee@aurcc.ac.in,Demo@Pass1234
+HOD,Dr. Subashini Venkataraman,"Anna University Regional Campus, Coimbatore",Electronics and Communication Engineering,Professor & Head,hod.ece@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Ramesh Tamilarasan,"Anna University Regional Campus, Coimbatore",Electronics and Communication Engineering,Professor,ramesh.tamilarasan.ece@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Sundar Vairamuthu,"Anna University Regional Campus, Coimbatore",Electronics and Communication Engineering,Associate Professor,sundar.vairamuthu.ece@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Lakshmi Jayaprakash,"Anna University Regional Campus, Coimbatore",Electronics and Communication Engineering,Associate Professor,lakshmi.jayaprakash.ece@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Narayanan Krishnan,"Anna University Regional Campus, Coimbatore",Electronics and Communication Engineering,Assistant Professor,narayanan.krishnan.ece@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Subramanian Subramaniam,"Anna University Regional Campus, Coimbatore",Electronics and Communication Engineering,Assistant Professor,subramanian.subramaniam.ece@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Krishnamoorthy Gopalan,"Anna University Regional Campus, Coimbatore",Electronics and Communication Engineering,Assistant Professor,krishnamoorthy.gopalan.ece@aurcc.ac.in,Demo@Pass1234
+HOD,Dr. Chandrasekaran Venkataraman,"Anna University Regional Campus, Coimbatore",Electronics and Instrumentation Engineering,Professor & Head,hod.eie@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Anand Tamilarasan,"Anna University Regional Campus, Coimbatore",Electronics and Instrumentation Engineering,Professor,anand.tamilarasan.eie@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Bharathi Vairamuthu,"Anna University Regional Campus, Coimbatore",Electronics and Instrumentation Engineering,Associate Professor,bharathi.vairamuthu.eie@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Dinesh Jayaprakash,"Anna University Regional Campus, Coimbatore",Electronics and Instrumentation Engineering,Associate Professor,dinesh.jayaprakash.eie@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Gayathri Krishnan,"Anna University Regional Campus, Coimbatore",Electronics and Instrumentation Engineering,Assistant Professor,gayathri.krishnan.eie@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Hemalatha Subramaniam,"Anna University Regional Campus, Coimbatore",Electronics and Instrumentation Engineering,Assistant Professor,hemalatha.subramaniam.eie@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Jagadish Gopalan,"Anna University Regional Campus, Coimbatore",Electronics and Instrumentation Engineering,Assistant Professor,jagadish.gopalan.eie@aurcc.ac.in,Demo@Pass1234
+HOD,Dr. Kalpana Venkataraman,"Anna University Regional Campus, Coimbatore",Information Technology,Professor & Head,hod.it@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Logesh Tamilarasan,"Anna University Regional Campus, Coimbatore",Information Technology,Professor,logesh.tamilarasan.it@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Mohan Vairamuthu,"Anna University Regional Campus, Coimbatore",Information Technology,Associate Professor,mohan.vairamuthu.it@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Nirmala Jayaprakash,"Anna University Regional Campus, Coimbatore",Information Technology,Associate Professor,nirmala.jayaprakash.it@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Prakash Krishnan,"Anna University Regional Campus, Coimbatore",Information Technology,Assistant Professor,prakash.krishnan.it@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Radhika Subramaniam,"Anna University Regional Campus, Coimbatore",Information Technology,Assistant Professor,radhika.subramaniam.it@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Sathish Gopalan,"Anna University Regional Campus, Coimbatore",Information Technology,Assistant Professor,sathish.gopalan.it@aurcc.ac.in,Demo@Pass1234
+HOD,Dr. Tamilselvi Venkataraman,"Anna University Regional Campus, Coimbatore",Mechanical Engineering,Professor & Head,hod.mech@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Vasanth Tamilarasan,"Anna University Regional Campus, Coimbatore",Mechanical Engineering,Professor,vasanth.tamilarasan.mech@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Yamuna Vairamuthu,"Anna University Regional Campus, Coimbatore",Mechanical Engineering,Associate Professor,yamuna.vairamuthu.mech@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Aravind Selvam,"Anna University Regional Campus, Coimbatore",Mechanical Engineering,Associate Professor,aravind.selvam.mech@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Balaji Raghavan,"Anna University Regional Campus, Coimbatore",Mechanical Engineering,Assistant Professor,balaji.raghavan.mech@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Chitra Natarajan,"Anna University Regional Campus, Coimbatore",Mechanical Engineering,Assistant Professor,chitra.natarajan.mech@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Deepika Nair,"Anna University Regional Campus, Coimbatore",Mechanical Engineering,Assistant Professor,deepika.nair.mech@aurcc.ac.in,Demo@Pass1234
+HOD,Dr. Ezhilarasi Vijayakumar,"Anna University Regional Campus, Coimbatore",Medical Electronics,Professor & Head,hod.mede@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Ganesh Pillai,"Anna University Regional Campus, Coimbatore",Medical Electronics,Professor,ganesh.pillai.mede@aurcc.ac.in,Demo@Pass1234
+STAFF,Dr. Harikrishnan Palanikumar,"Anna University Regional Campus, Coimbatore",Medical Electronics,Associate Professor,harikrishnan.palanikumar.mede@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Indira Selvam,"Anna University Regional Campus, Coimbatore",Medical Electronics,Associate Professor,indira.selvam.mede@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Janakiraman Raghavan,"Anna University Regional Campus, Coimbatore",Medical Electronics,Assistant Professor,janakiraman.raghavan.mede@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Karthik Natarajan,"Anna University Regional Campus, Coimbatore",Medical Electronics,Assistant Professor,karthik.natarajan.mede@aurcc.ac.in,Demo@Pass1234
+STAFF,Prof. Lavanya Nair,"Anna University Regional Campus, Coimbatore",Medical Electronics,Assistant Professor,lavanya.nair.mede@aurcc.ac.in,Demo@Pass1234
+HOD,Dr. Malathi Vijayakumar,"Anna University Regional Campus, Madurai",Agricultural Engineering,Professor & Head,hod.agri@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Nandhini Pillai,"Anna University Regional Campus, Madurai",Agricultural Engineering,Professor,nandhini.pillai.agri@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Padma Palanikumar,"Anna University Regional Campus, Madurai",Agricultural Engineering,Associate Professor,padma.palanikumar.agri@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Rajeshwari Selvam,"Anna University Regional Campus, Madurai",Agricultural Engineering,Associate Professor,rajeshwari.selvam.agri@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Senthil Raghavan,"Anna University Regional Campus, Madurai",Agricultural Engineering,Assistant Professor,senthil.raghavan.agri@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Thirunavukkarasu Natarajan,"Anna University Regional Campus, Madurai",Agricultural Engineering,Assistant Professor,thirunavukkarasu.natarajan.agri@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Usharani Nair,"Anna University Regional Campus, Madurai",Agricultural Engineering,Assistant Professor,usharani.nair.agri@autmdu.ac.in,Demo@Pass1234
+HOD,Dr. Venkatesan Vijayakumar,"Anna University Regional Campus, Madurai",Artificial Intelligence and Data Science,Professor & Head,hod.aids@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Vidya Pillai,"Anna University Regional Campus, Madurai",Artificial Intelligence and Data Science,Professor,vidya.pillai.aids@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Anitha Palanikumar,"Anna University Regional Campus, Madurai",Artificial Intelligence and Data Science,Associate Professor,anitha.palanikumar.aids@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Divya Selvam,"Anna University Regional Campus, Madurai",Artificial Intelligence and Data Science,Associate Professor,divya.selvam.aids@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Nithya Raghavan,"Anna University Regional Campus, Madurai",Artificial Intelligence and Data Science,Assistant Professor,nithya.raghavan.aids@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Suresh Natarajan,"Anna University Regional Campus, Madurai",Artificial Intelligence and Data Science,Assistant Professor,suresh.natarajan.aids@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Swathi Nair,"Anna University Regional Campus, Madurai",Artificial Intelligence and Data Science,Assistant Professor,swathi.nair.aids@autmdu.ac.in,Demo@Pass1234
+HOD,Dr. Vignesh Vijayakumar,"Anna University Regional Campus, Madurai",Civil Engineering,Professor & Head,hod.civil@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Manikandan Pillai,"Anna University Regional Campus, Madurai",Civil Engineering,Professor,manikandan.pillai.civil@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Pushpalatha Palanikumar,"Anna University Regional Campus, Madurai",Civil Engineering,Associate Professor,pushpalatha.palanikumar.civil@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Chinnadurai Selvam,"Anna University Regional Campus, Madurai",Civil Engineering,Associate Professor,chinnadurai.selvam.civil@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Kamalakannan Raghavan,"Anna University Regional Campus, Madurai",Civil Engineering,Assistant Professor,kamalakannan.raghavan.civil@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Nithyasri Natarajan,"Anna University Regional Campus, Madurai",Civil Engineering,Assistant Professor,nithyasri.natarajan.civil@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Karthikeyan Nair,"Anna University Regional Campus, Madurai",Civil Engineering,Assistant Professor,karthikeyan.nair.civil@autmdu.ac.in,Demo@Pass1234
+HOD,Dr. Meenakshi Vijayakumar,"Anna University Regional Campus, Madurai",Computer Science and Engineering,Professor & Head,hod.cse@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Pradeep Pillai,"Anna University Regional Campus, Madurai",Computer Science and Engineering,Professor,pradeep.pillai.cse@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Kavitha Palanikumar,"Anna University Regional Campus, Madurai",Computer Science and Engineering,Associate Professor,kavitha.palanikumar.cse@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Revathi Selvam,"Anna University Regional Campus, Madurai",Computer Science and Engineering,Associate Professor,revathi.selvam.cse@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Saravanan Raghavan,"Anna University Regional Campus, Madurai",Computer Science and Engineering,Assistant Professor,saravanan.raghavan.cse@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Senthilkumar Natarajan,"Anna University Regional Campus, Madurai",Computer Science and Engineering,Assistant Professor,senthilkumar.natarajan.cse@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Priya Nair,"Anna University Regional Campus, Madurai",Computer Science and Engineering,Assistant Professor,priya.nair.cse@autmdu.ac.in,Demo@Pass1234
+HOD,Dr. Murugan Vijayakumar,"Anna University Regional Campus, Madurai",Cyber Security,Professor & Head,hod.cys@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Sivakumar Pillai,"Anna University Regional Campus, Madurai",Cyber Security,Professor,sivakumar.pillai.cys@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Deepa Palanikumar,"Anna University Regional Campus, Madurai",Cyber Security,Associate Professor,deepa.palanikumar.cys@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Uma Selvam,"Anna University Regional Campus, Madurai",Cyber Security,Associate Professor,uma.selvam.cys@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Thangaraj Raghavan,"Anna University Regional Campus, Madurai",Cyber Security,Assistant Professor,thangaraj.raghavan.cys@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Jayaprakash Natarajan,"Anna University Regional Campus, Madurai",Cyber Security,Assistant Professor,jayaprakash.natarajan.cys@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Subashini Nair,"Anna University Regional Campus, Madurai",Cyber Security,Assistant Professor,subashini.nair.cys@autmdu.ac.in,Demo@Pass1234
+HOD,Dr. Ramesh Vijayakumar,"Anna University Regional Campus, Madurai",Electrical and Electronics Engineering,Professor & Head,hod.eee@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Sundar Pillai,"Anna University Regional Campus, Madurai",Electrical and Electronics Engineering,Professor,sundar.pillai.eee@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Lakshmi Palanikumar,"Anna University Regional Campus, Madurai",Electrical and Electronics Engineering,Associate Professor,lakshmi.palanikumar.eee@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Narayanan Selvam,"Anna University Regional Campus, Madurai",Electrical and Electronics Engineering,Associate Professor,narayanan.selvam.eee@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Subramanian Raghavan,"Anna University Regional Campus, Madurai",Electrical and Electronics Engineering,Assistant Professor,subramanian.raghavan.eee@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Krishnamoorthy Natarajan,"Anna University Regional Campus, Madurai",Electrical and Electronics Engineering,Assistant Professor,krishnamoorthy.natarajan.eee@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Chandrasekaran Nair,"Anna University Regional Campus, Madurai",Electrical and Electronics Engineering,Assistant Professor,chandrasekaran.nair.eee@autmdu.ac.in,Demo@Pass1234
+HOD,Dr. Anand Vijayakumar,"Anna University Regional Campus, Madurai",Electronics and Communication Engineering,Professor & Head,hod.ece@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Bharathi Pillai,"Anna University Regional Campus, Madurai",Electronics and Communication Engineering,Professor,bharathi.pillai.ece@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Dinesh Palanikumar,"Anna University Regional Campus, Madurai",Electronics and Communication Engineering,Associate Professor,dinesh.palanikumar.ece@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Gayathri Selvam,"Anna University Regional Campus, Madurai",Electronics and Communication Engineering,Associate Professor,gayathri.selvam.ece@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Hemalatha Raghavan,"Anna University Regional Campus, Madurai",Electronics and Communication Engineering,Assistant Professor,hemalatha.raghavan.ece@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Jagadish Natarajan,"Anna University Regional Campus, Madurai",Electronics and Communication Engineering,Assistant Professor,jagadish.natarajan.ece@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Kalpana Nair,"Anna University Regional Campus, Madurai",Electronics and Communication Engineering,Assistant Professor,kalpana.nair.ece@autmdu.ac.in,Demo@Pass1234
+HOD,Dr. Logesh Vijayakumar,"Anna University Regional Campus, Madurai",Electronics and Instrumentation Engineering,Professor & Head,hod.eie@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Mohan Pillai,"Anna University Regional Campus, Madurai",Electronics and Instrumentation Engineering,Professor,mohan.pillai.eie@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Nirmala Palanikumar,"Anna University Regional Campus, Madurai",Electronics and Instrumentation Engineering,Associate Professor,nirmala.palanikumar.eie@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Prakash Selvam,"Anna University Regional Campus, Madurai",Electronics and Instrumentation Engineering,Associate Professor,prakash.selvam.eie@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Radhika Raghavan,"Anna University Regional Campus, Madurai",Electronics and Instrumentation Engineering,Assistant Professor,radhika.raghavan.eie@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Sathish Natarajan,"Anna University Regional Campus, Madurai",Electronics and Instrumentation Engineering,Assistant Professor,sathish.natarajan.eie@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Tamilselvi Nair,"Anna University Regional Campus, Madurai",Electronics and Instrumentation Engineering,Assistant Professor,tamilselvi.nair.eie@autmdu.ac.in,Demo@Pass1234
+HOD,Dr. Vasanth Vijayakumar,"Anna University Regional Campus, Madurai",Information Technology,Professor & Head,hod.it@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Yamuna Pillai,"Anna University Regional Campus, Madurai",Information Technology,Professor,yamuna.pillai.it@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Aravind Aravind,"Anna University Regional Campus, Madurai",Information Technology,Associate Professor,aravind.aravind.it@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Balaji Shankar,"Anna University Regional Campus, Madurai",Information Technology,Associate Professor,balaji.shankar.it@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Chitra Venkatesh,"Anna University Regional Campus, Madurai",Information Technology,Assistant Professor,chitra.venkatesh.it@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Deepika Rajan,"Anna University Regional Campus, Madurai",Information Technology,Assistant Professor,deepika.rajan.it@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Ezhilarasi Ravichandran,"Anna University Regional Campus, Madurai",Information Technology,Assistant Professor,ezhilarasi.ravichandran.it@autmdu.ac.in,Demo@Pass1234
+HOD,Dr. Ganesh Chandrasekaran,"Anna University Regional Campus, Madurai",Mechanical Engineering,Professor & Head,hod.mech@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Harikrishnan Kumar,"Anna University Regional Campus, Madurai",Mechanical Engineering,Professor,harikrishnan.kumar.mech@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Indira Aravind,"Anna University Regional Campus, Madurai",Mechanical Engineering,Associate Professor,indira.aravind.mech@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Janakiraman Shankar,"Anna University Regional Campus, Madurai",Mechanical Engineering,Associate Professor,janakiraman.shankar.mech@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Karthik Venkatesh,"Anna University Regional Campus, Madurai",Mechanical Engineering,Assistant Professor,karthik.venkatesh.mech@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Lavanya Rajan,"Anna University Regional Campus, Madurai",Mechanical Engineering,Assistant Professor,lavanya.rajan.mech@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Malathi Ravichandran,"Anna University Regional Campus, Madurai",Mechanical Engineering,Assistant Professor,malathi.ravichandran.mech@autmdu.ac.in,Demo@Pass1234
+HOD,Dr. Nandhini Chandrasekaran,"Anna University Regional Campus, Madurai",Medical Electronics,Professor & Head,hod.mede@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Padma Kumar,"Anna University Regional Campus, Madurai",Medical Electronics,Professor,padma.kumar.mede@autmdu.ac.in,Demo@Pass1234
+STAFF,Dr. Rajeshwari Aravind,"Anna University Regional Campus, Madurai",Medical Electronics,Associate Professor,rajeshwari.aravind.mede@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Senthil Shankar,"Anna University Regional Campus, Madurai",Medical Electronics,Associate Professor,senthil.shankar.mede@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Thirunavukkarasu Venkatesh,"Anna University Regional Campus, Madurai",Medical Electronics,Assistant Professor,thirunavukkarasu.venkatesh.mede@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Usharani Rajan,"Anna University Regional Campus, Madurai",Medical Electronics,Assistant Professor,usharani.rajan.mede@autmdu.ac.in,Demo@Pass1234
+STAFF,Prof. Venkatesan Ravichandran,"Anna University Regional Campus, Madurai",Medical Electronics,Assistant Professor,venkatesan.ravichandran.mede@autmdu.ac.in,Demo@Pass1234
+HOD,Dr. Vidya Chandrasekaran,"Anna University Regional Campus, Tirunelveli",Agricultural Engineering,Professor & Head,hod.agri@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Anitha Kumar,"Anna University Regional Campus, Tirunelveli",Agricultural Engineering,Professor,anitha.kumar.agri@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Divya Aravind,"Anna University Regional Campus, Tirunelveli",Agricultural Engineering,Associate Professor,divya.aravind.agri@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Nithya Shankar,"Anna University Regional Campus, Tirunelveli",Agricultural Engineering,Associate Professor,nithya.shankar.agri@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Suresh Venkatesh,"Anna University Regional Campus, Tirunelveli",Agricultural Engineering,Assistant Professor,suresh.venkatesh.agri@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Swathi Rajan,"Anna University Regional Campus, Tirunelveli",Agricultural Engineering,Assistant Professor,swathi.rajan.agri@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Vignesh Ravichandran,"Anna University Regional Campus, Tirunelveli",Agricultural Engineering,Assistant Professor,vignesh.ravichandran.agri@auttvl.ac.in,Demo@Pass1234
+HOD,Dr. Manikandan Chandrasekaran,"Anna University Regional Campus, Tirunelveli",Artificial Intelligence and Data Science,Professor & Head,hod.aids@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Pushpalatha Kumar,"Anna University Regional Campus, Tirunelveli",Artificial Intelligence and Data Science,Professor,pushpalatha.kumar.aids@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Chinnadurai Aravind,"Anna University Regional Campus, Tirunelveli",Artificial Intelligence and Data Science,Associate Professor,chinnadurai.aravind.aids@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Kamalakannan Shankar,"Anna University Regional Campus, Tirunelveli",Artificial Intelligence and Data Science,Associate Professor,kamalakannan.shankar.aids@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Nithyasri Venkatesh,"Anna University Regional Campus, Tirunelveli",Artificial Intelligence and Data Science,Assistant Professor,nithyasri.venkatesh.aids@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Karthikeyan Rajan,"Anna University Regional Campus, Tirunelveli",Artificial Intelligence and Data Science,Assistant Professor,karthikeyan.rajan.aids@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Meenakshi Ravichandran,"Anna University Regional Campus, Tirunelveli",Artificial Intelligence and Data Science,Assistant Professor,meenakshi.ravichandran.aids@auttvl.ac.in,Demo@Pass1234
+HOD,Dr. Pradeep Chandrasekaran,"Anna University Regional Campus, Tirunelveli",Civil Engineering,Professor & Head,hod.civil@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Kavitha Kumar,"Anna University Regional Campus, Tirunelveli",Civil Engineering,Professor,kavitha.kumar.civil@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Revathi Aravind,"Anna University Regional Campus, Tirunelveli",Civil Engineering,Associate Professor,revathi.aravind.civil@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Saravanan Shankar,"Anna University Regional Campus, Tirunelveli",Civil Engineering,Associate Professor,saravanan.shankar.civil@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Senthilkumar Venkatesh,"Anna University Regional Campus, Tirunelveli",Civil Engineering,Assistant Professor,senthilkumar.venkatesh.civil@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Priya Rajan,"Anna University Regional Campus, Tirunelveli",Civil Engineering,Assistant Professor,priya.rajan.civil@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Murugan Ravichandran,"Anna University Regional Campus, Tirunelveli",Civil Engineering,Assistant Professor,murugan.ravichandran.civil@auttvl.ac.in,Demo@Pass1234
+HOD,Dr. Sivakumar Chandrasekaran,"Anna University Regional Campus, Tirunelveli",Computer Science and Engineering,Professor & Head,hod.cse@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Deepa Kumar,"Anna University Regional Campus, Tirunelveli",Computer Science and Engineering,Professor,deepa.kumar.cse@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Uma Aravind,"Anna University Regional Campus, Tirunelveli",Computer Science and Engineering,Associate Professor,uma.aravind.cse@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Thangaraj Shankar,"Anna University Regional Campus, Tirunelveli",Computer Science and Engineering,Associate Professor,thangaraj.shankar.cse@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Jayaprakash Venkatesh,"Anna University Regional Campus, Tirunelveli",Computer Science and Engineering,Assistant Professor,jayaprakash.venkatesh.cse@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Subashini Rajan,"Anna University Regional Campus, Tirunelveli",Computer Science and Engineering,Assistant Professor,subashini.rajan.cse@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Ramesh Ravichandran,"Anna University Regional Campus, Tirunelveli",Computer Science and Engineering,Assistant Professor,ramesh.ravichandran.cse@auttvl.ac.in,Demo@Pass1234
+HOD,Dr. Sundar Chandrasekaran,"Anna University Regional Campus, Tirunelveli",Cyber Security,Professor & Head,hod.cys@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Lakshmi Kumar,"Anna University Regional Campus, Tirunelveli",Cyber Security,Professor,lakshmi.kumar.cys@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Narayanan Aravind,"Anna University Regional Campus, Tirunelveli",Cyber Security,Associate Professor,narayanan.aravind.cys@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Subramanian Shankar,"Anna University Regional Campus, Tirunelveli",Cyber Security,Associate Professor,subramanian.shankar.cys@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Krishnamoorthy Venkatesh,"Anna University Regional Campus, Tirunelveli",Cyber Security,Assistant Professor,krishnamoorthy.venkatesh.cys@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Chandrasekaran Rajan,"Anna University Regional Campus, Tirunelveli",Cyber Security,Assistant Professor,chandrasekaran.rajan.cys@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Anand Ravichandran,"Anna University Regional Campus, Tirunelveli",Cyber Security,Assistant Professor,anand.ravichandran.cys@auttvl.ac.in,Demo@Pass1234
+HOD,Dr. Bharathi Chandrasekaran,"Anna University Regional Campus, Tirunelveli",Electrical and Electronics Engineering,Professor & Head,hod.eee@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Dinesh Kumar,"Anna University Regional Campus, Tirunelveli",Electrical and Electronics Engineering,Professor,dinesh.kumar.eee@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Gayathri Aravind,"Anna University Regional Campus, Tirunelveli",Electrical and Electronics Engineering,Associate Professor,gayathri.aravind.eee@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Hemalatha Shankar,"Anna University Regional Campus, Tirunelveli",Electrical and Electronics Engineering,Associate Professor,hemalatha.shankar.eee@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Jagadish Venkatesh,"Anna University Regional Campus, Tirunelveli",Electrical and Electronics Engineering,Assistant Professor,jagadish.venkatesh.eee@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Kalpana Rajan,"Anna University Regional Campus, Tirunelveli",Electrical and Electronics Engineering,Assistant Professor,kalpana.rajan.eee@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Logesh Ravichandran,"Anna University Regional Campus, Tirunelveli",Electrical and Electronics Engineering,Assistant Professor,logesh.ravichandran.eee@auttvl.ac.in,Demo@Pass1234
+HOD,Dr. Mohan Chandrasekaran,"Anna University Regional Campus, Tirunelveli",Electronics and Communication Engineering,Professor & Head,hod.ece@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Nirmala Kumar,"Anna University Regional Campus, Tirunelveli",Electronics and Communication Engineering,Professor,nirmala.kumar.ece@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Prakash Aravind,"Anna University Regional Campus, Tirunelveli",Electronics and Communication Engineering,Associate Professor,prakash.aravind.ece@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Radhika Shankar,"Anna University Regional Campus, Tirunelveli",Electronics and Communication Engineering,Associate Professor,radhika.shankar.ece@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Sathish Venkatesh,"Anna University Regional Campus, Tirunelveli",Electronics and Communication Engineering,Assistant Professor,sathish.venkatesh.ece@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Tamilselvi Rajan,"Anna University Regional Campus, Tirunelveli",Electronics and Communication Engineering,Assistant Professor,tamilselvi.rajan.ece@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Vasanth Ravichandran,"Anna University Regional Campus, Tirunelveli",Electronics and Communication Engineering,Assistant Professor,vasanth.ravichandran.ece@auttvl.ac.in,Demo@Pass1234
+HOD,Dr. Yamuna Chandrasekaran,"Anna University Regional Campus, Tirunelveli",Electronics and Instrumentation Engineering,Professor & Head,hod.eie@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Aravind Sivaprakasam,"Anna University Regional Campus, Tirunelveli",Electronics and Instrumentation Engineering,Professor,aravind.sivaprakasam.eie@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Balaji Murugan,"Anna University Regional Campus, Tirunelveli",Electronics and Instrumentation Engineering,Associate Professor,balaji.murugan.eie@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Chitra Iyer,"Anna University Regional Campus, Tirunelveli",Electronics and Instrumentation Engineering,Associate Professor,chitra.iyer.eie@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Deepika Ganesan,"Anna University Regional Campus, Tirunelveli",Electronics and Instrumentation Engineering,Assistant Professor,deepika.ganesan.eie@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Ezhilarasi Balasubramanian,"Anna University Regional Campus, Tirunelveli",Electronics and Instrumentation Engineering,Assistant Professor,ezhilarasi.balasubramanian.eie@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Ganesh Sundaram,"Anna University Regional Campus, Tirunelveli",Electronics and Instrumentation Engineering,Assistant Professor,ganesh.sundaram.eie@auttvl.ac.in,Demo@Pass1234
+HOD,Dr. Harikrishnan Raman,"Anna University Regional Campus, Tirunelveli",Information Technology,Professor & Head,hod.it@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Indira Sivaprakasam,"Anna University Regional Campus, Tirunelveli",Information Technology,Professor,indira.sivaprakasam.it@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Janakiraman Murugan,"Anna University Regional Campus, Tirunelveli",Information Technology,Associate Professor,janakiraman.murugan.it@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Karthik Iyer,"Anna University Regional Campus, Tirunelveli",Information Technology,Associate Professor,karthik.iyer.it@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Lavanya Ganesan,"Anna University Regional Campus, Tirunelveli",Information Technology,Assistant Professor,lavanya.ganesan.it@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Malathi Balasubramanian,"Anna University Regional Campus, Tirunelveli",Information Technology,Assistant Professor,malathi.balasubramanian.it@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Nandhini Sundaram,"Anna University Regional Campus, Tirunelveli",Information Technology,Assistant Professor,nandhini.sundaram.it@auttvl.ac.in,Demo@Pass1234
+HOD,Dr. Padma Raman,"Anna University Regional Campus, Tirunelveli",Mechanical Engineering,Professor & Head,hod.mech@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Rajeshwari Sivaprakasam,"Anna University Regional Campus, Tirunelveli",Mechanical Engineering,Professor,rajeshwari.sivaprakasam.mech@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Senthil Murugan,"Anna University Regional Campus, Tirunelveli",Mechanical Engineering,Associate Professor,senthil.murugan.mech@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Thirunavukkarasu Iyer,"Anna University Regional Campus, Tirunelveli",Mechanical Engineering,Associate Professor,thirunavukkarasu.iyer.mech@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Usharani Ganesan,"Anna University Regional Campus, Tirunelveli",Mechanical Engineering,Assistant Professor,usharani.ganesan.mech@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Venkatesan Balasubramanian,"Anna University Regional Campus, Tirunelveli",Mechanical Engineering,Assistant Professor,venkatesan.balasubramanian.mech@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Vidya Sundaram,"Anna University Regional Campus, Tirunelveli",Mechanical Engineering,Assistant Professor,vidya.sundaram.mech@auttvl.ac.in,Demo@Pass1234
+HOD,Dr. Anitha Raman,"Anna University Regional Campus, Tirunelveli",Medical Electronics,Professor & Head,hod.mede@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Divya Sivaprakasam,"Anna University Regional Campus, Tirunelveli",Medical Electronics,Professor,divya.sivaprakasam.mede@auttvl.ac.in,Demo@Pass1234
+STAFF,Dr. Nithya Murugan,"Anna University Regional Campus, Tirunelveli",Medical Electronics,Associate Professor,nithya.murugan.mede@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Suresh Iyer,"Anna University Regional Campus, Tirunelveli",Medical Electronics,Associate Professor,suresh.iyer.mede@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Swathi Ganesan,"Anna University Regional Campus, Tirunelveli",Medical Electronics,Assistant Professor,swathi.ganesan.mede@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Vignesh Balasubramanian,"Anna University Regional Campus, Tirunelveli",Medical Electronics,Assistant Professor,vignesh.balasubramanian.mede@auttvl.ac.in,Demo@Pass1234
+STAFF,Prof. Manikandan Sundaram,"Anna University Regional Campus, Tirunelveli",Medical Electronics,Assistant Professor,manikandan.sundaram.mede@auttvl.ac.in,Demo@Pass1234
+HOD,Dr. Pushpalatha Raman,"College of Engineering, Guindy (CEG Campus)",Agricultural Engineering,Professor & Head,hod.agri@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Chinnadurai Sivaprakasam,"College of Engineering, Guindy (CEG Campus)",Agricultural Engineering,Professor,chinnadurai.sivaprakasam.agri@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Kamalakannan Murugan,"College of Engineering, Guindy (CEG Campus)",Agricultural Engineering,Associate Professor,kamalakannan.murugan.agri@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Nithyasri Iyer,"College of Engineering, Guindy (CEG Campus)",Agricultural Engineering,Associate Professor,nithyasri.iyer.agri@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Karthikeyan Ganesan,"College of Engineering, Guindy (CEG Campus)",Agricultural Engineering,Assistant Professor,karthikeyan.ganesan.agri@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Meenakshi Balasubramanian,"College of Engineering, Guindy (CEG Campus)",Agricultural Engineering,Assistant Professor,meenakshi.balasubramanian.agri@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Pradeep Sundaram,"College of Engineering, Guindy (CEG Campus)",Agricultural Engineering,Assistant Professor,pradeep.sundaram.agri@ceg.annauniv.edu,Demo@Pass1234
+HOD,Dr. Kavitha Raman,"College of Engineering, Guindy (CEG Campus)",Artificial Intelligence and Data Science,Professor & Head,hod.aids@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Revathi Sivaprakasam,"College of Engineering, Guindy (CEG Campus)",Artificial Intelligence and Data Science,Professor,revathi.sivaprakasam.aids@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Saravanan Murugan,"College of Engineering, Guindy (CEG Campus)",Artificial Intelligence and Data Science,Associate Professor,saravanan.murugan.aids@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Senthilkumar Iyer,"College of Engineering, Guindy (CEG Campus)",Artificial Intelligence and Data Science,Associate Professor,senthilkumar.iyer.aids@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Priya Ganesan,"College of Engineering, Guindy (CEG Campus)",Artificial Intelligence and Data Science,Assistant Professor,priya.ganesan.aids@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Murugan Balasubramanian,"College of Engineering, Guindy (CEG Campus)",Artificial Intelligence and Data Science,Assistant Professor,murugan.balasubramanian.aids@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Sivakumar Sundaram,"College of Engineering, Guindy (CEG Campus)",Artificial Intelligence and Data Science,Assistant Professor,sivakumar.sundaram.aids@ceg.annauniv.edu,Demo@Pass1234
+HOD,Dr. Deepa Raman,"College of Engineering, Guindy (CEG Campus)",Civil Engineering,Professor & Head,hod.civil@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Uma Sivaprakasam,"College of Engineering, Guindy (CEG Campus)",Civil Engineering,Professor,uma.sivaprakasam.civil@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Thangaraj Murugan,"College of Engineering, Guindy (CEG Campus)",Civil Engineering,Associate Professor,thangaraj.murugan.civil@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Jayaprakash Iyer,"College of Engineering, Guindy (CEG Campus)",Civil Engineering,Associate Professor,jayaprakash.iyer.civil@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Subashini Ganesan,"College of Engineering, Guindy (CEG Campus)",Civil Engineering,Assistant Professor,subashini.ganesan.civil@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Ramesh Balasubramanian,"College of Engineering, Guindy (CEG Campus)",Civil Engineering,Assistant Professor,ramesh.balasubramanian.civil@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Sundar Sundaram,"College of Engineering, Guindy (CEG Campus)",Civil Engineering,Assistant Professor,sundar.sundaram.civil@ceg.annauniv.edu,Demo@Pass1234
+HOD,Dr. Lakshmi Raman,"College of Engineering, Guindy (CEG Campus)",Computer Science and Engineering,Professor & Head,hod.cse@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Narayanan Sivaprakasam,"College of Engineering, Guindy (CEG Campus)",Computer Science and Engineering,Professor,narayanan.sivaprakasam.cse@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Subramanian Murugan,"College of Engineering, Guindy (CEG Campus)",Computer Science and Engineering,Associate Professor,subramanian.murugan.cse@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Krishnamoorthy Iyer,"College of Engineering, Guindy (CEG Campus)",Computer Science and Engineering,Associate Professor,krishnamoorthy.iyer.cse@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Chandrasekaran Ganesan,"College of Engineering, Guindy (CEG Campus)",Computer Science and Engineering,Assistant Professor,chandrasekaran.ganesan.cse@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Anand Balasubramanian,"College of Engineering, Guindy (CEG Campus)",Computer Science and Engineering,Assistant Professor,anand.balasubramanian.cse@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Bharathi Sundaram,"College of Engineering, Guindy (CEG Campus)",Computer Science and Engineering,Assistant Professor,bharathi.sundaram.cse@ceg.annauniv.edu,Demo@Pass1234
+HOD,Dr. Dinesh Raman,"College of Engineering, Guindy (CEG Campus)",Cyber Security,Professor & Head,hod.cys@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Gayathri Sivaprakasam,"College of Engineering, Guindy (CEG Campus)",Cyber Security,Professor,gayathri.sivaprakasam.cys@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Hemalatha Murugan,"College of Engineering, Guindy (CEG Campus)",Cyber Security,Associate Professor,hemalatha.murugan.cys@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Jagadish Iyer,"College of Engineering, Guindy (CEG Campus)",Cyber Security,Associate Professor,jagadish.iyer.cys@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Kalpana Ganesan,"College of Engineering, Guindy (CEG Campus)",Cyber Security,Assistant Professor,kalpana.ganesan.cys@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Logesh Balasubramanian,"College of Engineering, Guindy (CEG Campus)",Cyber Security,Assistant Professor,logesh.balasubramanian.cys@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Mohan Sundaram,"College of Engineering, Guindy (CEG Campus)",Cyber Security,Assistant Professor,mohan.sundaram.cys@ceg.annauniv.edu,Demo@Pass1234
+HOD,Dr. Nirmala Raman,"College of Engineering, Guindy (CEG Campus)",Electrical and Electronics Engineering,Professor & Head,hod.eee@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Prakash Sivaprakasam,"College of Engineering, Guindy (CEG Campus)",Electrical and Electronics Engineering,Professor,prakash.sivaprakasam.eee@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Radhika Murugan,"College of Engineering, Guindy (CEG Campus)",Electrical and Electronics Engineering,Associate Professor,radhika.murugan.eee@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Sathish Iyer,"College of Engineering, Guindy (CEG Campus)",Electrical and Electronics Engineering,Associate Professor,sathish.iyer.eee@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Tamilselvi Ganesan,"College of Engineering, Guindy (CEG Campus)",Electrical and Electronics Engineering,Assistant Professor,tamilselvi.ganesan.eee@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Vasanth Balasubramanian,"College of Engineering, Guindy (CEG Campus)",Electrical and Electronics Engineering,Assistant Professor,vasanth.balasubramanian.eee@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Yamuna Sundaram,"College of Engineering, Guindy (CEG Campus)",Electrical and Electronics Engineering,Assistant Professor,yamuna.sundaram.eee@ceg.annauniv.edu,Demo@Pass1234
+HOD,Dr. Aravind Krishnamoorthy,"College of Engineering, Guindy (CEG Campus)",Electronics and Communication Engineering,Professor & Head,hod.ece@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Balaji Annadurai,"College of Engineering, Guindy (CEG Campus)",Electronics and Communication Engineering,Professor,balaji.annadurai.ece@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Chitra Maheswari,"College of Engineering, Guindy (CEG Campus)",Electronics and Communication Engineering,Associate Professor,chitra.maheswari.ece@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Deepika Menon,"College of Engineering, Guindy (CEG Campus)",Electronics and Communication Engineering,Associate Professor,deepika.menon.ece@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Ezhilarasi Muthukumar,"College of Engineering, Guindy (CEG Campus)",Electronics and Communication Engineering,Assistant Professor,ezhilarasi.muthukumar.ece@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Ganesh Srinivasan,"College of Engineering, Guindy (CEG Campus)",Electronics and Communication Engineering,Assistant Professor,ganesh.srinivasan.ece@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Harikrishnan Perumal,"College of Engineering, Guindy (CEG Campus)",Electronics and Communication Engineering,Assistant Professor,harikrishnan.perumal.ece@ceg.annauniv.edu,Demo@Pass1234
+HOD,Dr. Indira Krishnamoorthy,"College of Engineering, Guindy (CEG Campus)",Electronics and Instrumentation Engineering,Professor & Head,hod.eie@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Janakiraman Annadurai,"College of Engineering, Guindy (CEG Campus)",Electronics and Instrumentation Engineering,Professor,janakiraman.annadurai.eie@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Karthik Maheswari,"College of Engineering, Guindy (CEG Campus)",Electronics and Instrumentation Engineering,Associate Professor,karthik.maheswari.eie@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Lavanya Menon,"College of Engineering, Guindy (CEG Campus)",Electronics and Instrumentation Engineering,Associate Professor,lavanya.menon.eie@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Malathi Muthukumar,"College of Engineering, Guindy (CEG Campus)",Electronics and Instrumentation Engineering,Assistant Professor,malathi.muthukumar.eie@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Nandhini Srinivasan,"College of Engineering, Guindy (CEG Campus)",Electronics and Instrumentation Engineering,Assistant Professor,nandhini.srinivasan.eie@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Padma Perumal,"College of Engineering, Guindy (CEG Campus)",Electronics and Instrumentation Engineering,Assistant Professor,padma.perumal.eie@ceg.annauniv.edu,Demo@Pass1234
+HOD,Dr. Rajeshwari Krishnamoorthy,"College of Engineering, Guindy (CEG Campus)",Information Technology,Professor & Head,hod.it@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Senthil Annadurai,"College of Engineering, Guindy (CEG Campus)",Information Technology,Professor,senthil.annadurai.it@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Thirunavukkarasu Maheswari,"College of Engineering, Guindy (CEG Campus)",Information Technology,Associate Professor,thirunavukkarasu.maheswari.it@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Usharani Menon,"College of Engineering, Guindy (CEG Campus)",Information Technology,Associate Professor,usharani.menon.it@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Venkatesan Muthukumar,"College of Engineering, Guindy (CEG Campus)",Information Technology,Assistant Professor,venkatesan.muthukumar.it@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Vidya Srinivasan,"College of Engineering, Guindy (CEG Campus)",Information Technology,Assistant Professor,vidya.srinivasan.it@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Anitha Perumal,"College of Engineering, Guindy (CEG Campus)",Information Technology,Assistant Professor,anitha.perumal.it@ceg.annauniv.edu,Demo@Pass1234
+HOD,Dr. Divya Krishnamoorthy,"College of Engineering, Guindy (CEG Campus)",Mechanical Engineering,Professor & Head,hod.mech@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Nithya Annadurai,"College of Engineering, Guindy (CEG Campus)",Mechanical Engineering,Professor,nithya.annadurai.mech@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Suresh Maheswari,"College of Engineering, Guindy (CEG Campus)",Mechanical Engineering,Associate Professor,suresh.maheswari.mech@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Swathi Menon,"College of Engineering, Guindy (CEG Campus)",Mechanical Engineering,Associate Professor,swathi.menon.mech@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Vignesh Muthukumar,"College of Engineering, Guindy (CEG Campus)",Mechanical Engineering,Assistant Professor,vignesh.muthukumar.mech@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Manikandan Srinivasan,"College of Engineering, Guindy (CEG Campus)",Mechanical Engineering,Assistant Professor,manikandan.srinivasan.mech@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Pushpalatha Perumal,"College of Engineering, Guindy (CEG Campus)",Mechanical Engineering,Assistant Professor,pushpalatha.perumal.mech@ceg.annauniv.edu,Demo@Pass1234
+HOD,Dr. Chinnadurai Krishnamoorthy,"College of Engineering, Guindy (CEG Campus)",Medical Electronics,Professor & Head,hod.mede@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Kamalakannan Annadurai,"College of Engineering, Guindy (CEG Campus)",Medical Electronics,Professor,kamalakannan.annadurai.mede@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Dr. Nithyasri Maheswari,"College of Engineering, Guindy (CEG Campus)",Medical Electronics,Associate Professor,nithyasri.maheswari.mede@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Karthikeyan Menon,"College of Engineering, Guindy (CEG Campus)",Medical Electronics,Associate Professor,karthikeyan.menon.mede@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Meenakshi Muthukumar,"College of Engineering, Guindy (CEG Campus)",Medical Electronics,Assistant Professor,meenakshi.muthukumar.mede@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Pradeep Srinivasan,"College of Engineering, Guindy (CEG Campus)",Medical Electronics,Assistant Professor,pradeep.srinivasan.mede@ceg.annauniv.edu,Demo@Pass1234
+STAFF,Prof. Kavitha Perumal,"College of Engineering, Guindy (CEG Campus)",Medical Electronics,Assistant Professor,kavitha.perumal.mede@ceg.annauniv.edu,Demo@Pass1234
+HOD,Dr. Revathi Krishnamoorthy,Madras Institute of Technology (MIT Campus),Agricultural Engineering,Professor & Head,hod.agri@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Saravanan Annadurai,Madras Institute of Technology (MIT Campus),Agricultural Engineering,Professor,saravanan.annadurai.agri@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Senthilkumar Maheswari,Madras Institute of Technology (MIT Campus),Agricultural Engineering,Associate Professor,senthilkumar.maheswari.agri@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Priya Menon,Madras Institute of Technology (MIT Campus),Agricultural Engineering,Associate Professor,priya.menon.agri@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Murugan Muthukumar,Madras Institute of Technology (MIT Campus),Agricultural Engineering,Assistant Professor,murugan.muthukumar.agri@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Sivakumar Srinivasan,Madras Institute of Technology (MIT Campus),Agricultural Engineering,Assistant Professor,sivakumar.srinivasan.agri@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Deepa Perumal,Madras Institute of Technology (MIT Campus),Agricultural Engineering,Assistant Professor,deepa.perumal.agri@mitindia.edu,Demo@Pass1234
+HOD,Dr. Uma Krishnamoorthy,Madras Institute of Technology (MIT Campus),Artificial Intelligence and Data Science,Professor & Head,hod.aids@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Thangaraj Annadurai,Madras Institute of Technology (MIT Campus),Artificial Intelligence and Data Science,Professor,thangaraj.annadurai.aids@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Jayaprakash Maheswari,Madras Institute of Technology (MIT Campus),Artificial Intelligence and Data Science,Associate Professor,jayaprakash.maheswari.aids@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Subashini Menon,Madras Institute of Technology (MIT Campus),Artificial Intelligence and Data Science,Associate Professor,subashini.menon.aids@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Ramesh Muthukumar,Madras Institute of Technology (MIT Campus),Artificial Intelligence and Data Science,Assistant Professor,ramesh.muthukumar.aids@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Sundar Srinivasan,Madras Institute of Technology (MIT Campus),Artificial Intelligence and Data Science,Assistant Professor,sundar.srinivasan.aids@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Lakshmi Perumal,Madras Institute of Technology (MIT Campus),Artificial Intelligence and Data Science,Assistant Professor,lakshmi.perumal.aids@mitindia.edu,Demo@Pass1234
+HOD,Dr. Narayanan Krishnamoorthy,Madras Institute of Technology (MIT Campus),Civil Engineering,Professor & Head,hod.civil@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Subramanian Annadurai,Madras Institute of Technology (MIT Campus),Civil Engineering,Professor,subramanian.annadurai.civil@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Krishnamoorthy Maheswari,Madras Institute of Technology (MIT Campus),Civil Engineering,Associate Professor,krishnamoorthy.maheswari.civil@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Chandrasekaran Menon,Madras Institute of Technology (MIT Campus),Civil Engineering,Associate Professor,chandrasekaran.menon.civil@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Anand Muthukumar,Madras Institute of Technology (MIT Campus),Civil Engineering,Assistant Professor,anand.muthukumar.civil@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Bharathi Srinivasan,Madras Institute of Technology (MIT Campus),Civil Engineering,Assistant Professor,bharathi.srinivasan.civil@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Dinesh Perumal,Madras Institute of Technology (MIT Campus),Civil Engineering,Assistant Professor,dinesh.perumal.civil@mitindia.edu,Demo@Pass1234
+HOD,Dr. Gayathri Krishnamoorthy,Madras Institute of Technology (MIT Campus),Computer Science and Engineering,Professor & Head,hod.cse@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Hemalatha Annadurai,Madras Institute of Technology (MIT Campus),Computer Science and Engineering,Professor,hemalatha.annadurai.cse@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Jagadish Maheswari,Madras Institute of Technology (MIT Campus),Computer Science and Engineering,Associate Professor,jagadish.maheswari.cse@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Kalpana Menon,Madras Institute of Technology (MIT Campus),Computer Science and Engineering,Associate Professor,kalpana.menon.cse@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Logesh Muthukumar,Madras Institute of Technology (MIT Campus),Computer Science and Engineering,Assistant Professor,logesh.muthukumar.cse@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Mohan Srinivasan,Madras Institute of Technology (MIT Campus),Computer Science and Engineering,Assistant Professor,mohan.srinivasan.cse@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Nirmala Perumal,Madras Institute of Technology (MIT Campus),Computer Science and Engineering,Assistant Professor,nirmala.perumal.cse@mitindia.edu,Demo@Pass1234
+HOD,Dr. Prakash Krishnamoorthy,Madras Institute of Technology (MIT Campus),Cyber Security,Professor & Head,hod.cys@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Radhika Annadurai,Madras Institute of Technology (MIT Campus),Cyber Security,Professor,radhika.annadurai.cys@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Sathish Maheswari,Madras Institute of Technology (MIT Campus),Cyber Security,Associate Professor,sathish.maheswari.cys@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Tamilselvi Menon,Madras Institute of Technology (MIT Campus),Cyber Security,Associate Professor,tamilselvi.menon.cys@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Vasanth Muthukumar,Madras Institute of Technology (MIT Campus),Cyber Security,Assistant Professor,vasanth.muthukumar.cys@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Yamuna Srinivasan,Madras Institute of Technology (MIT Campus),Cyber Security,Assistant Professor,yamuna.srinivasan.cys@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Aravind Venkataraman,Madras Institute of Technology (MIT Campus),Cyber Security,Assistant Professor,aravind.venkataraman.cys@mitindia.edu,Demo@Pass1234
+HOD,Dr. Balaji Tamilarasan,Madras Institute of Technology (MIT Campus),Electrical and Electronics Engineering,Professor & Head,hod.eee@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Chitra Vairamuthu,Madras Institute of Technology (MIT Campus),Electrical and Electronics Engineering,Professor,chitra.vairamuthu.eee@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Deepika Jayaprakash,Madras Institute of Technology (MIT Campus),Electrical and Electronics Engineering,Associate Professor,deepika.jayaprakash.eee@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Ezhilarasi Krishnan,Madras Institute of Technology (MIT Campus),Electrical and Electronics Engineering,Associate Professor,ezhilarasi.krishnan.eee@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Ganesh Subramaniam,Madras Institute of Technology (MIT Campus),Electrical and Electronics Engineering,Assistant Professor,ganesh.subramaniam.eee@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Harikrishnan Gopalan,Madras Institute of Technology (MIT Campus),Electrical and Electronics Engineering,Assistant Professor,harikrishnan.gopalan.eee@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Indira Venkataraman,Madras Institute of Technology (MIT Campus),Electrical and Electronics Engineering,Assistant Professor,indira.venkataraman.eee@mitindia.edu,Demo@Pass1234
+HOD,Dr. Janakiraman Tamilarasan,Madras Institute of Technology (MIT Campus),Electronics and Communication Engineering,Professor & Head,hod.ece@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Karthik Vairamuthu,Madras Institute of Technology (MIT Campus),Electronics and Communication Engineering,Professor,karthik.vairamuthu.ece@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Lavanya Jayaprakash,Madras Institute of Technology (MIT Campus),Electronics and Communication Engineering,Associate Professor,lavanya.jayaprakash.ece@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Malathi Krishnan,Madras Institute of Technology (MIT Campus),Electronics and Communication Engineering,Associate Professor,malathi.krishnan.ece@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Nandhini Subramaniam,Madras Institute of Technology (MIT Campus),Electronics and Communication Engineering,Assistant Professor,nandhini.subramaniam.ece@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Padma Gopalan,Madras Institute of Technology (MIT Campus),Electronics and Communication Engineering,Assistant Professor,padma.gopalan.ece@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Rajeshwari Venkataraman,Madras Institute of Technology (MIT Campus),Electronics and Communication Engineering,Assistant Professor,rajeshwari.venkataraman.ece@mitindia.edu,Demo@Pass1234
+HOD,Dr. Senthil Tamilarasan,Madras Institute of Technology (MIT Campus),Electronics and Instrumentation Engineering,Professor & Head,hod.eie@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Thirunavukkarasu Vairamuthu,Madras Institute of Technology (MIT Campus),Electronics and Instrumentation Engineering,Professor,thirunavukkarasu.vairamuthu.eie@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Usharani Jayaprakash,Madras Institute of Technology (MIT Campus),Electronics and Instrumentation Engineering,Associate Professor,usharani.jayaprakash.eie@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Venkatesan Krishnan,Madras Institute of Technology (MIT Campus),Electronics and Instrumentation Engineering,Associate Professor,venkatesan.krishnan.eie@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Vidya Subramaniam,Madras Institute of Technology (MIT Campus),Electronics and Instrumentation Engineering,Assistant Professor,vidya.subramaniam.eie@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Anitha Gopalan,Madras Institute of Technology (MIT Campus),Electronics and Instrumentation Engineering,Assistant Professor,anitha.gopalan.eie@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Divya Venkataraman,Madras Institute of Technology (MIT Campus),Electronics and Instrumentation Engineering,Assistant Professor,divya.venkataraman.eie@mitindia.edu,Demo@Pass1234
+HOD,Dr. Nithya Tamilarasan,Madras Institute of Technology (MIT Campus),Information Technology,Professor & Head,hod.it@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Suresh Vairamuthu,Madras Institute of Technology (MIT Campus),Information Technology,Professor,suresh.vairamuthu.it@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Swathi Jayaprakash,Madras Institute of Technology (MIT Campus),Information Technology,Associate Professor,swathi.jayaprakash.it@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Vignesh Krishnan,Madras Institute of Technology (MIT Campus),Information Technology,Associate Professor,vignesh.krishnan.it@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Manikandan Subramaniam,Madras Institute of Technology (MIT Campus),Information Technology,Assistant Professor,manikandan.subramaniam.it@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Pushpalatha Gopalan,Madras Institute of Technology (MIT Campus),Information Technology,Assistant Professor,pushpalatha.gopalan.it@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Chinnadurai Venkataraman,Madras Institute of Technology (MIT Campus),Information Technology,Assistant Professor,chinnadurai.venkataraman.it@mitindia.edu,Demo@Pass1234
+HOD,Dr. Kamalakannan Tamilarasan,Madras Institute of Technology (MIT Campus),Mechanical Engineering,Professor & Head,hod.mech@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Nithyasri Vairamuthu,Madras Institute of Technology (MIT Campus),Mechanical Engineering,Professor,nithyasri.vairamuthu.mech@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Karthikeyan Jayaprakash,Madras Institute of Technology (MIT Campus),Mechanical Engineering,Associate Professor,karthikeyan.jayaprakash.mech@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Meenakshi Krishnan,Madras Institute of Technology (MIT Campus),Mechanical Engineering,Associate Professor,meenakshi.krishnan.mech@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Pradeep Subramaniam,Madras Institute of Technology (MIT Campus),Mechanical Engineering,Assistant Professor,pradeep.subramaniam.mech@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Kavitha Gopalan,Madras Institute of Technology (MIT Campus),Mechanical Engineering,Assistant Professor,kavitha.gopalan.mech@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Revathi Venkataraman,Madras Institute of Technology (MIT Campus),Mechanical Engineering,Assistant Professor,revathi.venkataraman.mech@mitindia.edu,Demo@Pass1234
+HOD,Dr. Saravanan Tamilarasan,Madras Institute of Technology (MIT Campus),Medical Electronics,Professor & Head,hod.mede@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Senthilkumar Vairamuthu,Madras Institute of Technology (MIT Campus),Medical Electronics,Professor,senthilkumar.vairamuthu.mede@mitindia.edu,Demo@Pass1234
+STAFF,Dr. Priya Jayaprakash,Madras Institute of Technology (MIT Campus),Medical Electronics,Associate Professor,priya.jayaprakash.mede@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Murugan Krishnan,Madras Institute of Technology (MIT Campus),Medical Electronics,Associate Professor,murugan.krishnan.mede@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Sivakumar Subramaniam,Madras Institute of Technology (MIT Campus),Medical Electronics,Assistant Professor,sivakumar.subramaniam.mede@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Deepa Gopalan,Madras Institute of Technology (MIT Campus),Medical Electronics,Assistant Professor,deepa.gopalan.mede@mitindia.edu,Demo@Pass1234
+STAFF,Prof. Uma Venkataraman,Madras Institute of Technology (MIT Campus),Medical Electronics,Assistant Professor,uma.venkataraman.mede@mitindia.edu,Demo@Pass1234

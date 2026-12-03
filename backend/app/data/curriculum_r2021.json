@@ -1,0 +1,2621 @@
+{
+  "regulation": "R2021",
+  "source": "Anna University R2021 curriculum (affiliated institutions), compiled from published copies of the official curriculum Normalised to 6 theory papers + 3 laboratories per semester (I-VII); added courses are from the R2021 common/elective lists and 'X Laboratory' practical courses for the semester's core subjects.",
+  "departments": {
+    "Agricultural Engineering": {
+      "code": "AGRI",
+      "degree": "B.E.",
+      "semesters": {
+        "1": [
+          {
+            "code": "HS3151",
+            "name": "Professional English - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3151",
+            "name": "Matrices and Calculus",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3151",
+            "name": "Engineering Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CY3151",
+            "name": "Engineering Chemistry",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3151",
+            "name": "Problem Solving and Python Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3152",
+            "name": "Heritage of Tamils",
+            "type": "THEORY"
+          }
+        ],
+        "2": [
+          {
+            "code": "HS3251",
+            "name": "Professional English - II",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3251",
+            "name": "Statistics and Numerical Methods",
+            "type": "THEORY"
+          },
+          {
+            "code": "AI3201",
+            "name": "Principles and Practices of Crop Production",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "BE3252",
+            "name": "Basic Electrical, Electronics and Instrumentation Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3251",
+            "name": "Engineering Graphics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "GE3252",
+            "name": "Tamils and Technology",
+            "type": "THEORY"
+          }
+        ],
+        "3": [
+          {
+            "code": "MA3301",
+            "name": "Fourier Series and Linear Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "AI3301",
+            "name": "Principles of Soil Science and Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "AI3302",
+            "name": "Unit Operations in Agricultural Processing",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "AI3303",
+            "name": "Fluid Mechanics and Pumps",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3491",
+            "name": "Theory of Machines",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3351",
+            "name": "Surveying and Levelling",
+            "type": "THEORY"
+          }
+        ],
+        "4": [
+          {
+            "code": "AI3401",
+            "name": "Tractors and Engine Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "AI3402",
+            "name": "Soil and Water Conservation Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "AI3403",
+            "name": "Strength of Materials for Agricultural Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3691",
+            "name": "Hydrology and Water Resources Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3391",
+            "name": "Engineering Thermodynamics",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3451",
+            "name": "Environmental Sciences and Sustainability",
+            "type": "THEORY"
+          }
+        ],
+        "5": [
+          {
+            "code": "AI3501",
+            "name": "Farm Equipment and Machinery",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-1",
+            "name": "Professional Elective I",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-2",
+            "name": "Professional Elective II",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-3",
+            "name": "Professional Elective III",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-4",
+            "name": "Professional Elective IV",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-8",
+            "name": "Professional Elective VIII",
+            "type": "ELECTIVE"
+          }
+        ],
+        "6": [
+          {
+            "code": "AI3601",
+            "name": "Post-Harvest Technology",
+            "type": "THEORY"
+          },
+          {
+            "code": "AI3602",
+            "name": "Irrigation and Drainage Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-5",
+            "name": "Professional Elective V",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-6",
+            "name": "Professional Elective VI",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-7",
+            "name": "Professional Elective VII",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "OE-1",
+            "name": "Open Elective (OAS351 Autonomous Mobile Robotics / OIE351 Introduction to Industrial Engineering)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OAS351",
+                "name": "Autonomous Mobile Robotics"
+              },
+              {
+                "code": "OIE351",
+                "name": "Introduction to Industrial Engineering"
+              }
+            ]
+          }
+        ],
+        "7": [
+          {
+            "code": "AI3701",
+            "name": "Remote Sensing and Geographical Information System",
+            "type": "THEORY"
+          },
+          {
+            "code": "AI3702",
+            "name": "Renewable Energy in Agricultural Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3791",
+            "name": "Human Values and Ethics",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3752",
+            "name": "Total Quality Management",
+            "type": "THEORY"
+          },
+          {
+            "code": "OE-2",
+            "name": "Open Elective (OCS351 Artificial Intelligence and Machine Learning Fundamentals / OEC351 Signals and Systems for Engineers)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OCS351",
+                "name": "Artificial Intelligence and Machine Learning Fundamentals"
+              },
+              {
+                "code": "OEC351",
+                "name": "Signals and Systems for Engineers"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Artificial Intelligence and Data Science": {
+      "code": "AIDS",
+      "degree": "B.Tech",
+      "semesters": {
+        "1": [
+          {
+            "code": "HS3151",
+            "name": "Professional English - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3151",
+            "name": "Matrices and Calculus",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3151",
+            "name": "Engineering Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CY3151",
+            "name": "Engineering Chemistry",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3151",
+            "name": "Problem Solving and Python Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3152",
+            "name": "Heritage of Tamils",
+            "type": "THEORY"
+          }
+        ],
+        "2": [
+          {
+            "code": "HS3251",
+            "name": "Professional English - II",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3251",
+            "name": "Statistics and Numerical Methods",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3256",
+            "name": "Physics for Information Science",
+            "type": "THEORY"
+          },
+          {
+            "code": "BE3251",
+            "name": "Basic Electrical and Electronics Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3251",
+            "name": "Engineering Graphics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "AD3251",
+            "name": "Data Structures Design",
+            "type": "THEORY"
+          }
+        ],
+        "3": [
+          {
+            "code": "MA3354",
+            "name": "Discrete Mathematics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3351",
+            "name": "Digital Principles and Computer Organization",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "AD3391",
+            "name": "Database Design and Management",
+            "type": "THEORY"
+          },
+          {
+            "code": "AD3351",
+            "name": "Design and Analysis of Algorithms",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "AD3301",
+            "name": "Data Exploration and Visualization",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "AL3391",
+            "name": "Artificial Intelligence",
+            "type": "THEORY"
+          }
+        ],
+        "4": [
+          {
+            "code": "MA3391",
+            "name": "Probability and Statistics",
+            "type": "THEORY"
+          },
+          {
+            "code": "AL3452",
+            "name": "Operating Systems",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "AL3451",
+            "name": "Machine Learning",
+            "type": "THEORY"
+          },
+          {
+            "code": "AD3491",
+            "name": "Fundamentals of Data Science and Analytics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3591",
+            "name": "Computer Networks",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "GE3451",
+            "name": "Environmental Sciences and Sustainability",
+            "type": "THEORY"
+          }
+        ],
+        "5": [
+          {
+            "code": "AD3501",
+            "name": "Deep Learning",
+            "type": "THEORY"
+          },
+          {
+            "code": "CW3551",
+            "name": "Data and Information Security",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3551",
+            "name": "Distributed Computing",
+            "type": "THEORY"
+          },
+          {
+            "code": "CCS334",
+            "name": "Big Data Analytics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "PE-1",
+            "name": "Professional Elective I",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-2",
+            "name": "Professional Elective II",
+            "type": "ELECTIVE"
+          }
+        ],
+        "6": [
+          {
+            "code": "CS3691",
+            "name": "Embedded Systems and IoT",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "OE-1",
+            "name": "Open Elective (OAS351 Autonomous Mobile Robotics / OIE351 Introduction to Industrial Engineering)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OAS351",
+                "name": "Autonomous Mobile Robotics"
+              },
+              {
+                "code": "OIE351",
+                "name": "Introduction to Industrial Engineering"
+              }
+            ]
+          },
+          {
+            "code": "PE-3",
+            "name": "Professional Elective III",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-4",
+            "name": "Professional Elective IV",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-5",
+            "name": "Professional Elective V",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-6",
+            "name": "Professional Elective VI",
+            "type": "ELECTIVE"
+          }
+        ],
+        "7": [
+          {
+            "code": "GE3791",
+            "name": "Human Values and Ethics",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME-1",
+            "name": "Management Elective",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "OE-2",
+            "name": "Open Elective (OCS351 Artificial Intelligence and Machine Learning Fundamentals / OEC351 Signals and Systems for Engineers)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OCS351",
+                "name": "Artificial Intelligence and Machine Learning Fundamentals"
+              },
+              {
+                "code": "OEC351",
+                "name": "Signals and Systems for Engineers"
+              }
+            ]
+          },
+          {
+            "code": "PE-7",
+            "name": "Professional Elective VII",
+            "type": "ELECTIVE"
+          }
+        ]
+      }
+    },
+    "Civil Engineering": {
+      "code": "CIVIL",
+      "degree": "B.E.",
+      "semesters": {
+        "1": [
+          {
+            "code": "HS3151",
+            "name": "Professional English - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3151",
+            "name": "Matrices and Calculus",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3151",
+            "name": "Engineering Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CY3151",
+            "name": "Engineering Chemistry",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3151",
+            "name": "Problem Solving and Python Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3152",
+            "name": "Heritage of Tamils",
+            "type": "THEORY"
+          }
+        ],
+        "2": [
+          {
+            "code": "HS3251",
+            "name": "Professional English - II",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3251",
+            "name": "Statistics and Numerical Methods",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3201",
+            "name": "Physics for Civil Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "BE3252",
+            "name": "Basic Electrical, Electronics and Instrumentation Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3251",
+            "name": "Engineering Graphics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "GE3252",
+            "name": "Tamils and Technology",
+            "type": "THEORY"
+          }
+        ],
+        "3": [
+          {
+            "code": "MA3351",
+            "name": "Transforms and Partial Differential Equations",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3351",
+            "name": "Engineering Mechanics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3301",
+            "name": "Fluid Mechanics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3302",
+            "name": "Construction Materials and Technology",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3303",
+            "name": "Water Supply and Wastewater Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3351",
+            "name": "Surveying and Levelling",
+            "type": "THEORY"
+          }
+        ],
+        "4": [
+          {
+            "code": "CE3401",
+            "name": "Applied Hydraulics Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3402",
+            "name": "Strength of Materials",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3403",
+            "name": "Concrete Technology",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3404",
+            "name": "Soil Mechanics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3405",
+            "name": "Highway and Railway Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3451",
+            "name": "Environmental Sciences and Sustainability",
+            "type": "THEORY"
+          }
+        ],
+        "5": [
+          {
+            "code": "CE3501",
+            "name": "Design of Reinforced Concrete Structural Elements",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3502",
+            "name": "Structural Analysis I",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3503",
+            "name": "Foundation Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-1",
+            "name": "Professional Elective I",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-2",
+            "name": "Professional Elective II",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-3",
+            "name": "Professional Elective III",
+            "type": "ELECTIVE"
+          }
+        ],
+        "6": [
+          {
+            "code": "CE3601",
+            "name": "Design of Steel Structural Elements",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3602",
+            "name": "Structural Analysis II",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3691",
+            "name": "Hydrology and Water Resources Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-4",
+            "name": "Professional Elective IV",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-5",
+            "name": "Professional Elective V",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-6",
+            "name": "Professional Elective VI",
+            "type": "ELECTIVE"
+          }
+        ],
+        "7": [
+          {
+            "code": "CE3701",
+            "name": "Estimation, Costing and Valuation Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3702",
+            "name": "Irrigation Engineering and Drawing",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "GE3791",
+            "name": "Human Values and Ethics",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3752",
+            "name": "Total Quality Management",
+            "type": "THEORY"
+          },
+          {
+            "code": "OE-2",
+            "name": "Open Elective (OCS351 Artificial Intelligence and Machine Learning Fundamentals / OEC351 Signals and Systems for Engineers)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OCS351",
+                "name": "Artificial Intelligence and Machine Learning Fundamentals"
+              },
+              {
+                "code": "OEC351",
+                "name": "Signals and Systems for Engineers"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Computer Science and Engineering": {
+      "code": "CSE",
+      "degree": "B.E.",
+      "semesters": {
+        "1": [
+          {
+            "code": "HS3151",
+            "name": "Professional English - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3151",
+            "name": "Matrices and Calculus",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3151",
+            "name": "Engineering Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CY3151",
+            "name": "Engineering Chemistry",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3151",
+            "name": "Problem Solving and Python Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3152",
+            "name": "Heritage of Tamils",
+            "type": "THEORY"
+          }
+        ],
+        "2": [
+          {
+            "code": "HS3251",
+            "name": "Professional English - II",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3251",
+            "name": "Statistics and Numerical Methods",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3256",
+            "name": "Physics for Information Science",
+            "type": "THEORY"
+          },
+          {
+            "code": "BE3251",
+            "name": "Basic Electrical and Electronics Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3251",
+            "name": "Engineering Graphics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3251",
+            "name": "Programming in C",
+            "type": "THEORY"
+          }
+        ],
+        "3": [
+          {
+            "code": "MA3354",
+            "name": "Discrete Mathematics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3351",
+            "name": "Digital Principles and Computer Organization",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3352",
+            "name": "Foundations of Data Science",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3301",
+            "name": "Data Structures",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3391",
+            "name": "Object Oriented Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3391",
+            "name": "Probability and Statistics",
+            "type": "THEORY"
+          }
+        ],
+        "4": [
+          {
+            "code": "CS3452",
+            "name": "Theory of Computation",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3491",
+            "name": "Artificial Intelligence and Machine Learning",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3492",
+            "name": "Database Management Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3401",
+            "name": "Algorithms",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3451",
+            "name": "Introduction to Operating Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3451",
+            "name": "Environmental Sciences and Sustainability",
+            "type": "THEORY"
+          }
+        ],
+        "5": [
+          {
+            "code": "CS3591",
+            "name": "Computer Networks",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3501",
+            "name": "Compiler Design",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CB3491",
+            "name": "Cryptography and Cyber Security",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3551",
+            "name": "Distributed Computing",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-1",
+            "name": "Professional Elective I",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-2",
+            "name": "Professional Elective II",
+            "type": "ELECTIVE"
+          }
+        ],
+        "6": [
+          {
+            "code": "CCS356",
+            "name": "Object Oriented Software Engineering",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3691",
+            "name": "Embedded Systems and IoT",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "PE-3",
+            "name": "Professional Elective III",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-4",
+            "name": "Professional Elective IV",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-5",
+            "name": "Professional Elective V",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-6",
+            "name": "Professional Elective VI",
+            "type": "ELECTIVE"
+          }
+        ],
+        "7": [
+          {
+            "code": "GE3791",
+            "name": "Human Values and Ethics",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME-1",
+            "name": "Elective - Management",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "OE-2",
+            "name": "Open Elective (OCS351 Artificial Intelligence and Machine Learning Fundamentals / OEC351 Signals and Systems for Engineers)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OCS351",
+                "name": "Artificial Intelligence and Machine Learning Fundamentals"
+              },
+              {
+                "code": "OEC351",
+                "name": "Signals and Systems for Engineers"
+              }
+            ]
+          },
+          {
+            "code": "PE-7",
+            "name": "Professional Elective VII",
+            "type": "ELECTIVE"
+          }
+        ]
+      }
+    },
+    "Cyber Security": {
+      "code": "CYS",
+      "degree": "B.E.",
+      "semesters": {
+        "1": [
+          {
+            "code": "HS3151",
+            "name": "Professional English - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3151",
+            "name": "Matrices and Calculus",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3151",
+            "name": "Engineering Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CY3151",
+            "name": "Engineering Chemistry",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3151",
+            "name": "Problem Solving and Python Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3152",
+            "name": "Heritage of Tamils",
+            "type": "THEORY"
+          }
+        ],
+        "2": [
+          {
+            "code": "HS3251",
+            "name": "Professional English - II",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3251",
+            "name": "Statistics and Numerical Methods",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3256",
+            "name": "Physics for Information Science",
+            "type": "THEORY"
+          },
+          {
+            "code": "BE3251",
+            "name": "Basic Electrical and Electronics Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3251",
+            "name": "Engineering Graphics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3251",
+            "name": "Programming in C",
+            "type": "THEORY"
+          }
+        ],
+        "3": [
+          {
+            "code": "MA3354",
+            "name": "Discrete Mathematics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3351",
+            "name": "Digital Principles and Computer Organization",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3352",
+            "name": "Foundations of Data Science",
+            "type": "THEORY"
+          },
+          {
+            "code": "CD3291",
+            "name": "Data Structures and Algorithms",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3391",
+            "name": "Object Oriented Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3391",
+            "name": "Probability and Statistics",
+            "type": "THEORY"
+          }
+        ],
+        "4": [
+          {
+            "code": "CS3452",
+            "name": "Theory of Computation",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3491",
+            "name": "Artificial Intelligence and Machine Learning",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CB3401",
+            "name": "Database Management Systems and Security",
+            "type": "THEORY"
+          },
+          {
+            "code": "CB3402",
+            "name": "Operating Systems and Security",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CB3491",
+            "name": "Cryptography and Cyber Security",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3451",
+            "name": "Environmental Sciences and Sustainability",
+            "type": "THEORY"
+          }
+        ],
+        "5": [
+          {
+            "code": "CS3551",
+            "name": "Distributed Computing",
+            "type": "THEORY"
+          },
+          {
+            "code": "CB3591",
+            "name": "Engineering Secure Software Systems",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3691",
+            "name": "Embedded Systems and IoT",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3591",
+            "name": "Computer Networks",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "PE-1",
+            "name": "Professional Elective I",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-2",
+            "name": "Professional Elective II",
+            "type": "ELECTIVE"
+          }
+        ],
+        "6": [
+          {
+            "code": "CB3601",
+            "name": "Cyber Forensics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CB3602",
+            "name": "Network Security",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "PE-3",
+            "name": "Professional Elective III",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-4",
+            "name": "Professional Elective IV",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-5",
+            "name": "Professional Elective V",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-6",
+            "name": "Professional Elective VI",
+            "type": "ELECTIVE"
+          }
+        ],
+        "7": [
+          {
+            "code": "GE3791",
+            "name": "Human Values and Ethics",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME-1",
+            "name": "Elective - Management",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "OE-2",
+            "name": "Open Elective (OCS351 Artificial Intelligence and Machine Learning Fundamentals / OEC351 Signals and Systems for Engineers)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OCS351",
+                "name": "Artificial Intelligence and Machine Learning Fundamentals"
+              },
+              {
+                "code": "OEC351",
+                "name": "Signals and Systems for Engineers"
+              }
+            ]
+          },
+          {
+            "code": "PE-7",
+            "name": "Professional Elective VII",
+            "type": "ELECTIVE"
+          }
+        ]
+      }
+    },
+    "Electrical and Electronics Engineering": {
+      "code": "EEE",
+      "degree": "B.E.",
+      "semesters": {
+        "1": [
+          {
+            "code": "HS3151",
+            "name": "Professional English - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3151",
+            "name": "Matrices and Calculus",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3151",
+            "name": "Engineering Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CY3151",
+            "name": "Engineering Chemistry",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3151",
+            "name": "Problem Solving and Python Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3152",
+            "name": "Heritage of Tamils",
+            "type": "THEORY"
+          }
+        ],
+        "2": [
+          {
+            "code": "HS3251",
+            "name": "Professional English - II",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3251",
+            "name": "Statistics and Numerical Methods",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3202",
+            "name": "Physics for Electrical Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "BE3255",
+            "name": "Basic Civil and Mechanical Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3251",
+            "name": "Engineering Graphics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "EE3251",
+            "name": "Electric Circuit Analysis",
+            "type": "THEORY"
+          }
+        ],
+        "3": [
+          {
+            "code": "MA3303",
+            "name": "Probability and Complex Functions",
+            "type": "THEORY"
+          },
+          {
+            "code": "EE3301",
+            "name": "Electromagnetic Fields",
+            "type": "THEORY"
+          },
+          {
+            "code": "EE3302",
+            "name": "Digital Logic Circuits",
+            "type": "THEORY"
+          },
+          {
+            "code": "EC3301",
+            "name": "Electron Devices and Circuits",
+            "type": "THEORY"
+          },
+          {
+            "code": "EE3303",
+            "name": "Electrical Machines - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3353",
+            "name": "C Programming and Data Structures",
+            "type": "THEORY"
+          }
+        ],
+        "4": [
+          {
+            "code": "GE3451",
+            "name": "Environmental Sciences and Sustainability",
+            "type": "THEORY"
+          },
+          {
+            "code": "EE3401",
+            "name": "Transmission and Distribution",
+            "type": "THEORY"
+          },
+          {
+            "code": "EE3402",
+            "name": "Linear Integrated Circuits",
+            "type": "THEORY"
+          },
+          {
+            "code": "EE3403",
+            "name": "Measurements and Instrumentation",
+            "type": "THEORY"
+          },
+          {
+            "code": "EE3404",
+            "name": "Microprocessor and Microcontroller",
+            "type": "THEORY"
+          },
+          {
+            "code": "EE3405",
+            "name": "Electrical Machines - II",
+            "type": "THEORY"
+          }
+        ],
+        "5": [
+          {
+            "code": "EE3501",
+            "name": "Power System Analysis",
+            "type": "THEORY"
+          },
+          {
+            "code": "EE3591",
+            "name": "Power Electronics",
+            "type": "THEORY"
+          },
+          {
+            "code": "EE3503",
+            "name": "Control Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-1",
+            "name": "Professional Elective I",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-2",
+            "name": "Professional Elective II",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-3",
+            "name": "Professional Elective III",
+            "type": "ELECTIVE"
+          }
+        ],
+        "6": [
+          {
+            "code": "EE3601",
+            "name": "Protection and Switchgear",
+            "type": "THEORY"
+          },
+          {
+            "code": "EE3602",
+            "name": "Power System Operation and Control",
+            "type": "THEORY"
+          },
+          {
+            "code": "OE-1",
+            "name": "Open Elective (OAS351 Autonomous Mobile Robotics / OIE351 Introduction to Industrial Engineering)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OAS351",
+                "name": "Autonomous Mobile Robotics"
+              },
+              {
+                "code": "OIE351",
+                "name": "Introduction to Industrial Engineering"
+              }
+            ]
+          },
+          {
+            "code": "PE-4",
+            "name": "Professional Elective IV",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-5",
+            "name": "Professional Elective V",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-6",
+            "name": "Professional Elective VI",
+            "type": "ELECTIVE"
+          }
+        ],
+        "7": [
+          {
+            "code": "EE3701",
+            "name": "High Voltage Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3791",
+            "name": "Human Values and Ethics",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME-1",
+            "name": "Elective - Management",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "OE-2",
+            "name": "Open Elective (OCS351 Artificial Intelligence and Machine Learning Fundamentals / OEC351 Signals and Systems for Engineers)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OCS351",
+                "name": "Artificial Intelligence and Machine Learning Fundamentals"
+              },
+              {
+                "code": "OEC351",
+                "name": "Signals and Systems for Engineers"
+              }
+            ]
+          },
+          {
+            "code": "PE-7",
+            "name": "Professional Elective VII",
+            "type": "ELECTIVE"
+          }
+        ]
+      }
+    },
+    "Electronics and Communication Engineering": {
+      "code": "ECE",
+      "degree": "B.E.",
+      "semesters": {
+        "1": [
+          {
+            "code": "HS3151",
+            "name": "Professional English - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3151",
+            "name": "Matrices and Calculus",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3151",
+            "name": "Engineering Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CY3151",
+            "name": "Engineering Chemistry",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3151",
+            "name": "Problem Solving and Python Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3152",
+            "name": "Heritage of Tamils",
+            "type": "THEORY"
+          }
+        ],
+        "2": [
+          {
+            "code": "HS3251",
+            "name": "Professional English - II",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3251",
+            "name": "Statistics and Numerical Methods",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3254",
+            "name": "Physics for Electronics Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "BE3254",
+            "name": "Electrical and Instrumentation Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3251",
+            "name": "Engineering Graphics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "EC3251",
+            "name": "Circuit Analysis",
+            "type": "THEORY"
+          }
+        ],
+        "3": [
+          {
+            "code": "MA3355",
+            "name": "Random Processes and Linear Algebra",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3353",
+            "name": "C Programming and Data Structures",
+            "type": "THEORY"
+          },
+          {
+            "code": "EC3354",
+            "name": "Signals and Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "EC3353",
+            "name": "Electronic Devices and Circuits",
+            "type": "THEORY"
+          },
+          {
+            "code": "EC3351",
+            "name": "Control Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "EC3352",
+            "name": "Digital Systems Design",
+            "type": "THEORY_LAB"
+          }
+        ],
+        "4": [
+          {
+            "code": "EC3452",
+            "name": "Electromagnetic Fields",
+            "type": "THEORY"
+          },
+          {
+            "code": "EC3401",
+            "name": "Networks and Security",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "EC3451",
+            "name": "Linear Integrated Circuits",
+            "type": "THEORY"
+          },
+          {
+            "code": "EC3492",
+            "name": "Digital Signal Processing",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "EC3491",
+            "name": "Communication Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3451",
+            "name": "Environmental Sciences and Sustainability",
+            "type": "THEORY"
+          }
+        ],
+        "5": [
+          {
+            "code": "EC3501",
+            "name": "Wireless Communication",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "EC3552",
+            "name": "VLSI and Chip Design",
+            "type": "THEORY"
+          },
+          {
+            "code": "EC3551",
+            "name": "Transmission Lines and RF Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-1",
+            "name": "Professional Elective I",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-2",
+            "name": "Professional Elective II",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-3",
+            "name": "Professional Elective III",
+            "type": "ELECTIVE"
+          }
+        ],
+        "6": [
+          {
+            "code": "ET3491",
+            "name": "Embedded Systems and IOT Design",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3491",
+            "name": "Artificial Intelligence and Machine Learning",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "OE-1",
+            "name": "Open Elective (OAS351 Autonomous Mobile Robotics / OIE351 Introduction to Industrial Engineering)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OAS351",
+                "name": "Autonomous Mobile Robotics"
+              },
+              {
+                "code": "OIE351",
+                "name": "Introduction to Industrial Engineering"
+              }
+            ]
+          },
+          {
+            "code": "PE-5",
+            "name": "Professional Elective V",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-6",
+            "name": "Professional Elective VI",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-7",
+            "name": "Professional Elective VII",
+            "type": "ELECTIVE"
+          }
+        ],
+        "7": [
+          {
+            "code": "GE3791",
+            "name": "Human Values and Ethics",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME-1",
+            "name": "Management Elective",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "OE-2",
+            "name": "Open Elective (OCS351 Artificial Intelligence and Machine Learning Fundamentals / OEC351 Signals and Systems for Engineers)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OCS351",
+                "name": "Artificial Intelligence and Machine Learning Fundamentals"
+              },
+              {
+                "code": "OEC351",
+                "name": "Signals and Systems for Engineers"
+              }
+            ]
+          },
+          {
+            "code": "PE-8",
+            "name": "Professional Elective VIII",
+            "type": "ELECTIVE"
+          }
+        ]
+      }
+    },
+    "Electronics and Instrumentation Engineering": {
+      "code": "EIE",
+      "degree": "B.E.",
+      "semesters": {
+        "1": [
+          {
+            "code": "HS3151",
+            "name": "Professional English - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3151",
+            "name": "Matrices and Calculus",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3151",
+            "name": "Engineering Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CY3151",
+            "name": "Engineering Chemistry",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3151",
+            "name": "Problem Solving and Python Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3152",
+            "name": "Heritage of Tamils",
+            "type": "THEORY"
+          }
+        ],
+        "2": [
+          {
+            "code": "HS3251",
+            "name": "Professional English - II",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3251",
+            "name": "Statistics and Numerical Methods",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3255",
+            "name": "Physics for Instrumentation Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "BE3255",
+            "name": "Basic Civil and Mechanical Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3251",
+            "name": "Engineering Graphics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "EE3251",
+            "name": "Electric Circuit Analysis",
+            "type": "THEORY"
+          }
+        ],
+        "3": [
+          {
+            "code": "MA3353",
+            "name": "Transforms and Differential Equations",
+            "type": "THEORY"
+          },
+          {
+            "code": "EI3351",
+            "name": "Analog Electronics",
+            "type": "THEORY"
+          },
+          {
+            "code": "EI3352",
+            "name": "Digital System Design and Applications",
+            "type": "THEORY"
+          },
+          {
+            "code": "EI3353",
+            "name": "Transducers Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "EI3354",
+            "name": "Linear Integrated Circuits and Applications",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3354",
+            "name": "Data Structures and OOPS",
+            "type": "THEORY"
+          }
+        ],
+        "4": [
+          {
+            "code": "EI3451",
+            "name": "Industrial Instrumentation",
+            "type": "THEORY"
+          },
+          {
+            "code": "IC3451",
+            "name": "Automatic Control Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3451",
+            "name": "Environmental Sciences and Sustainability",
+            "type": "THEORY"
+          },
+          {
+            "code": "EI3401",
+            "name": "Embedded Systems",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "OCS352",
+            "name": "IoT Concepts and Applications",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "IC3452",
+            "name": "Electrical Machines and Drives",
+            "type": "THEORY_LAB"
+          }
+        ],
+        "5": [
+          {
+            "code": "EI3551",
+            "name": "Process Control",
+            "type": "THEORY"
+          },
+          {
+            "code": "EI3501",
+            "name": "Signal and Image Processing",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-1",
+            "name": "Professional Elective I",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-2",
+            "name": "Professional Elective II",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-3",
+            "name": "Professional Elective III",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-4",
+            "name": "Professional Elective IV",
+            "type": "ELECTIVE"
+          }
+        ],
+        "6": [
+          {
+            "code": "EI3651",
+            "name": "Industrial Automation Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "EI3652",
+            "name": "Introduction to Industrial Processes, Measurement and Control",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-5",
+            "name": "Professional Elective V",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-6",
+            "name": "Professional Elective VI",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-7",
+            "name": "Professional Elective VII",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-8",
+            "name": "Professional Elective VIII",
+            "type": "ELECTIVE"
+          }
+        ],
+        "7": [
+          {
+            "code": "EI3751",
+            "name": "Industrial Data Communication",
+            "type": "THEORY"
+          },
+          {
+            "code": "EI3752",
+            "name": "Applied Machine Learning",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3791",
+            "name": "Human Values and Ethics",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME-1",
+            "name": "Elective - Management",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "OE-2",
+            "name": "Open Elective (OCS351 Artificial Intelligence and Machine Learning Fundamentals / OEC351 Signals and Systems for Engineers)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OCS351",
+                "name": "Artificial Intelligence and Machine Learning Fundamentals"
+              },
+              {
+                "code": "OEC351",
+                "name": "Signals and Systems for Engineers"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Information Technology": {
+      "code": "IT",
+      "degree": "B.Tech",
+      "semesters": {
+        "1": [
+          {
+            "code": "HS3151",
+            "name": "Professional English - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3151",
+            "name": "Matrices and Calculus",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3151",
+            "name": "Engineering Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CY3151",
+            "name": "Engineering Chemistry",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3151",
+            "name": "Problem Solving and Python Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3152",
+            "name": "Heritage of Tamils",
+            "type": "THEORY"
+          }
+        ],
+        "2": [
+          {
+            "code": "HS3251",
+            "name": "Professional English - II",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3251",
+            "name": "Statistics and Numerical Methods",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3256",
+            "name": "Physics for Information Science",
+            "type": "THEORY"
+          },
+          {
+            "code": "BE3251",
+            "name": "Basic Electrical and Electronics Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3251",
+            "name": "Engineering Graphics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3251",
+            "name": "Programming in C",
+            "type": "THEORY"
+          }
+        ],
+        "3": [
+          {
+            "code": "MA3354",
+            "name": "Discrete Mathematics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3351",
+            "name": "Digital Principles and Computer Organization",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3352",
+            "name": "Foundations of Data Science",
+            "type": "THEORY"
+          },
+          {
+            "code": "CD3291",
+            "name": "Data Structures and Algorithms",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3391",
+            "name": "Object Oriented Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3391",
+            "name": "Probability and Statistics",
+            "type": "THEORY"
+          }
+        ],
+        "4": [
+          {
+            "code": "CS3452",
+            "name": "Theory of Computation",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3491",
+            "name": "Artificial Intelligence and Machine Learning",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3492",
+            "name": "Database Management Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "IT3401",
+            "name": "Web Essentials",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3451",
+            "name": "Introduction to Operating Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3451",
+            "name": "Environmental Sciences and Sustainability",
+            "type": "THEORY"
+          }
+        ],
+        "5": [
+          {
+            "code": "CS3591",
+            "name": "Computer Networks",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "IT3501",
+            "name": "Full Stack Web Development",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3551",
+            "name": "Distributed Computing",
+            "type": "THEORY"
+          },
+          {
+            "code": "CS3691",
+            "name": "Embedded Systems and IoT",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "PE-1",
+            "name": "Professional Elective I",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-2",
+            "name": "Professional Elective II",
+            "type": "ELECTIVE"
+          }
+        ],
+        "6": [
+          {
+            "code": "CCS356",
+            "name": "Object Oriented Software Engineering",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "OE-1",
+            "name": "Open Elective (OAS351 Autonomous Mobile Robotics / OIE351 Introduction to Industrial Engineering)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OAS351",
+                "name": "Autonomous Mobile Robotics"
+              },
+              {
+                "code": "OIE351",
+                "name": "Introduction to Industrial Engineering"
+              }
+            ]
+          },
+          {
+            "code": "PE-3",
+            "name": "Professional Elective III",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-4",
+            "name": "Professional Elective IV",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-5",
+            "name": "Professional Elective V",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-6",
+            "name": "Professional Elective VI",
+            "type": "ELECTIVE"
+          }
+        ],
+        "7": [
+          {
+            "code": "GE3791",
+            "name": "Human Values and Ethics",
+            "type": "THEORY"
+          },
+          {
+            "code": "EM-1",
+            "name": "Elective - Management",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "OE-2",
+            "name": "Open Elective (OCS351 Artificial Intelligence and Machine Learning Fundamentals / OEC351 Signals and Systems for Engineers)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OCS351",
+                "name": "Artificial Intelligence and Machine Learning Fundamentals"
+              },
+              {
+                "code": "OEC351",
+                "name": "Signals and Systems for Engineers"
+              }
+            ]
+          },
+          {
+            "code": "PE-7",
+            "name": "Professional Elective VII",
+            "type": "ELECTIVE"
+          }
+        ]
+      }
+    },
+    "Mechanical Engineering": {
+      "code": "MECH",
+      "degree": "B.E.",
+      "semesters": {
+        "1": [
+          {
+            "code": "HS3151",
+            "name": "Professional English - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3151",
+            "name": "Matrices and Calculus",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3151",
+            "name": "Engineering Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CY3151",
+            "name": "Engineering Chemistry",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3151",
+            "name": "Problem Solving and Python Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3152",
+            "name": "Heritage of Tamils",
+            "type": "THEORY"
+          }
+        ],
+        "2": [
+          {
+            "code": "HS3251",
+            "name": "Professional English - II",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3251",
+            "name": "Statistics and Numerical Methods",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3251",
+            "name": "Materials Science",
+            "type": "THEORY"
+          },
+          {
+            "code": "BE3251",
+            "name": "Basic Electrical and Electronics Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3251",
+            "name": "Engineering Graphics",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "GE3252",
+            "name": "Tamils and Technology",
+            "type": "THEORY"
+          }
+        ],
+        "3": [
+          {
+            "code": "MA3351",
+            "name": "Transforms and Partial Differential Equations",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3351",
+            "name": "Engineering Mechanics",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3391",
+            "name": "Engineering Thermodynamics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3391",
+            "name": "Fluid Mechanics and Machinery",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3392",
+            "name": "Engineering Materials and Metallurgy",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3393",
+            "name": "Manufacturing Processes",
+            "type": "THEORY"
+          }
+        ],
+        "4": [
+          {
+            "code": "ME3491",
+            "name": "Theory of Machines",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3451",
+            "name": "Thermal Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3492",
+            "name": "Hydraulics and Pneumatics",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3493",
+            "name": "Manufacturing Technology",
+            "type": "THEORY"
+          },
+          {
+            "code": "CE3491",
+            "name": "Strength of Materials",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3451",
+            "name": "Environmental Sciences and Sustainability",
+            "type": "THEORY"
+          }
+        ],
+        "5": [
+          {
+            "code": "ME3591",
+            "name": "Design of Machine Elements",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3592",
+            "name": "Metrology and Measurements",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-1",
+            "name": "Professional Elective I",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-2",
+            "name": "Professional Elective II",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-3",
+            "name": "Professional Elective III",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-8",
+            "name": "Professional Elective VIII",
+            "type": "ELECTIVE"
+          }
+        ],
+        "6": [
+          {
+            "code": "ME3691",
+            "name": "Heat and Mass Transfer",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-4",
+            "name": "Professional Elective IV",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-5",
+            "name": "Professional Elective V",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-6",
+            "name": "Professional Elective VI",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-7",
+            "name": "Professional Elective VII",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "OE-1",
+            "name": "Open Elective (OAS351 Autonomous Mobile Robotics / OIE351 Introduction to Industrial Engineering)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OAS351",
+                "name": "Autonomous Mobile Robotics"
+              },
+              {
+                "code": "OIE351",
+                "name": "Introduction to Industrial Engineering"
+              }
+            ]
+          }
+        ],
+        "7": [
+          {
+            "code": "ME3791",
+            "name": "Mechatronics and IoT",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME3792",
+            "name": "Computer Integrated Manufacturing",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3791",
+            "name": "Human Values and Ethics",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3792",
+            "name": "Industrial Management",
+            "type": "THEORY"
+          },
+          {
+            "code": "OE-2",
+            "name": "Open Elective (OCS351 Artificial Intelligence and Machine Learning Fundamentals / OEC351 Signals and Systems for Engineers)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OCS351",
+                "name": "Artificial Intelligence and Machine Learning Fundamentals"
+              },
+              {
+                "code": "OEC351",
+                "name": "Signals and Systems for Engineers"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Medical Electronics": {
+      "code": "MDE",
+      "degree": "B.E.",
+      "semesters": {
+        "1": [
+          {
+            "code": "HS3151",
+            "name": "Professional English - I",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3151",
+            "name": "Matrices and Calculus",
+            "type": "THEORY"
+          },
+          {
+            "code": "PH3151",
+            "name": "Engineering Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "CY3151",
+            "name": "Engineering Chemistry",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3151",
+            "name": "Problem Solving and Python Programming",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3152",
+            "name": "Heritage of Tamils",
+            "type": "THEORY"
+          }
+        ],
+        "2": [
+          {
+            "code": "HS3251",
+            "name": "Professional English - II",
+            "type": "THEORY"
+          },
+          {
+            "code": "MA3251",
+            "name": "Statistics and Numerical Methods",
+            "type": "THEORY"
+          },
+          {
+            "code": "BM3251",
+            "name": "Biosciences for Medical Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "BE3251",
+            "name": "Basic Electrical and Electronics Engineering",
+            "type": "THEORY"
+          },
+          {
+            "code": "BM3252",
+            "name": "Medical Physics",
+            "type": "THEORY"
+          },
+          {
+            "code": "GE3251",
+            "name": "Engineering Graphics",
+            "type": "THEORY_LAB"
+          }
+        ],
+        "3": [
+          {
+            "code": "MA3351",
+            "name": "Transforms and Partial Differential Equations",
+            "type": "THEORY"
+          },
+          {
+            "code": "EC3354",
+            "name": "Signals and Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "BM3352",
+            "name": "Electric Circuit Analysis",
+            "type": "THEORY"
+          },
+          {
+            "code": "BM3353",
+            "name": "Fundamentals of Electronic Devices and Circuits",
+            "type": "THEORY"
+          },
+          {
+            "code": "BM3351",
+            "name": "Anatomy and Human Physiology",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "CS3391",
+            "name": "Object Oriented Programming",
+            "type": "THEORY"
+          }
+        ],
+        "4": [
+          {
+            "code": "MA3355",
+            "name": "Random Processes and Linear Algebra",
+            "type": "THEORY"
+          },
+          {
+            "code": "MD3401",
+            "name": "Analog and Digital Electronics",
+            "type": "THEORY"
+          },
+          {
+            "code": "BM3451",
+            "name": "Bio Control Systems",
+            "type": "THEORY"
+          },
+          {
+            "code": "MD3402",
+            "name": "Biomedical Sensors and Instrumentation",
+            "type": "THEORY"
+          },
+          {
+            "code": "EC3491",
+            "name": "Digital Signal Processing",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "GE3451",
+            "name": "Environmental Sciences and Sustainability",
+            "type": "THEORY"
+          }
+        ],
+        "5": [
+          {
+            "code": "BM3551",
+            "name": "Embedded Systems and IOMT",
+            "type": "THEORY"
+          },
+          {
+            "code": "BM3591",
+            "name": "Diagnostic and Therapeutic Equipment",
+            "type": "THEORY"
+          },
+          {
+            "code": "PE-1",
+            "name": "Professional Elective I",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-2",
+            "name": "Professional Elective II",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-3",
+            "name": "Professional Elective III",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-8",
+            "name": "Professional Elective VIII",
+            "type": "ELECTIVE"
+          }
+        ],
+        "6": [
+          {
+            "code": "CS3491",
+            "name": "Artificial Intelligence and Machine Learning",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "BM3651",
+            "name": "Fundamentals of Healthcare Analytics",
+            "type": "THEORY"
+          },
+          {
+            "code": "BM3652",
+            "name": "Medical Image Processing",
+            "type": "THEORY_LAB"
+          },
+          {
+            "code": "PE-5",
+            "name": "Professional Elective V",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-6",
+            "name": "Professional Elective VI",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "PE-7",
+            "name": "Professional Elective VII",
+            "type": "ELECTIVE"
+          }
+        ],
+        "7": [
+          {
+            "code": "GE3791",
+            "name": "Human Values and Ethics",
+            "type": "THEORY"
+          },
+          {
+            "code": "ME-1",
+            "name": "Management Elective",
+            "type": "ELECTIVE"
+          },
+          {
+            "code": "OE-2",
+            "name": "Open Elective (OCS351 Artificial Intelligence and Machine Learning Fundamentals / OEC351 Signals and Systems for Engineers)",
+            "type": "OPEN_ELECTIVE",
+            "options": [
+              {
+                "code": "OCS351",
+                "name": "Artificial Intelligence and Machine Learning Fundamentals"
+              },
+              {
+                "code": "OEC351",
+                "name": "Signals and Systems for Engineers"
+              }
+            ]
+          },
+          {
+            "code": "PE-9",
+            "name": "Professional Elective IX",
+            "type": "ELECTIVE"
+          }
+        ]
+      }
+    }
+  }
+}
